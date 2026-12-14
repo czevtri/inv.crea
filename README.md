@@ -1,4 +1,4 @@
-# Revistas que reciben investigación-creación
+# I+C en revistas académicas indexadas (Dic. 2026)
 
 Visualizador para el taller de investigación-creación de la Facultad de Arte y Diseño de la PUCP. Muestra 17 revistas indexadas de arte y diseño y 118 artículos de ejemplo en los que los autores parten de su propia obra, oficio o proyecto.
 
