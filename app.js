@@ -84,6 +84,27 @@
     return h + "</div>";
   }
 
+  function miles(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " "); }
+
+  function bloquePdf(a) {
+    var p = a.pdf;
+    if (!p) return "";
+    var ext = (p.paginas ? p.paginas + " páginas, " : "") + "unas " + miles(p.palabras) + " palabras sin contar referencias";
+    return '<dl class="pdf">' +
+      "<dt>Método que declara</dt><dd>" + esc(p.metodo) + "</dd>" +
+      "<dt>Autores y conceptos que cita</dt><dd>" + esc(p.referentes) + "</dd>" +
+      "<dt>Extensión</dt><dd>" + ext + "</dd>" +
+      "<dt>De la lectura</dt><dd>" + esc(p.nota) + "</dd></dl>";
+  }
+
+  function resumenExtension(arts) {
+    var w = arts.filter(function (a) { return a.pdf; }).map(function (a) { return a.pdf.palabras; }).sort(function (x, y) { return x - y; });
+    if (w.length < 3) return "";
+    var med = w.length % 2 ? w[(w.length - 1) / 2] : Math.round((w[w.length / 2 - 1] + w[w.length / 2]) / 200) * 100;
+    return '<p class="bajada">Extensión de los ' + w.length + " ejemplos leídos en PDF: entre " + miles(w[0]) + " y " + miles(w[w.length - 1]) +
+      " palabras, con la mitad por debajo de " + miles(med) + ". Son conteos automáticos sin referencias, aproximados.</p>";
+  }
+
   function itemArticulo(a, conRevista) {
     var enlace = /^https:\/\/doi\.org\//.test(a.enlace) ? "Abrir por DOI" : "Abrir en la revista";
     var h = '<li class="articulo"><div class="letra t' + a.teoria + '" title="' + esc(D.teoria[a.teoria]) + '">' + ver(a.teoria) + "</div><div>" +
@@ -93,10 +114,11 @@
       " · " + esc(a.medio) + "</p>" +
       "<p>" + esc(a.que_hace) + "</p>" +
       (a.observaciones ? '<p class="obs">Nota: ' + esc(a.observaciones) + "</p>" : "") +
+      bloquePdf(a) +
       '<div class="marcas">' +
       '<span class="marca m-neutra">' + ver(a.teoria) + ". " + esc(D.teoria[a.teoria]) + "</span>" +
-      '<span class="marca ' + (a.lectura === "C" ? "m-completo" : a.lectura === "T" ? "m-aviso" : "m-neutra") + '">' +
-      (a.lectura === "C" ? "Leído completo" : a.lectura === "T" ? "Sin resumen: solo título y sección" : "Clasificado por el resumen") + "</span>" +
+      '<span class="marca ' + (a.lectura === "C" ? "m-completo" : a.lectura === "P" ? "m-parcial" : a.lectura === "T" ? "m-aviso" : "m-neutra") + '">' +
+      (a.lectura === "C" ? "Leído completo" : a.lectura === "P" ? "Leído en el PDF: resumen, método y cierre" : a.lectura === "T" ? "Sin resumen: solo título y sección" : "Clasificado por el resumen") + "</span>" +
       '<span class="marca ' + (a.acceso === "A" ? "m-abierta" : "m-pago") + '">' + (a.acceso === "A" ? "Abierto" : "De pago") + "</span>" +
       '<span class="marca m-neutra">' + esc(a.idioma) + "</span>" +
       '<a href="' + esc(a.enlace) + '" target="_blank" rel="noopener">' + enlace + "</a>" +
@@ -198,6 +220,7 @@
       "</div>" + fichaAmpliada(r) +
       "<h3>" + arts.length + (arts.length === 1 ? " artículo de ejemplo" : " artículos de ejemplo") + "</h3>" +
       barraTeoria(arts) +
+      resumenExtension(arts) +
       '<ul class="articulos">' + arts.map(function (a) { return itemArticulo(a, false); }).join("") + "</ul>";
     cont.innerHTML = h;
     window.scrollTo(0, 0);
@@ -217,7 +240,7 @@
       chips("Cómo entra la teoría", fa, "teoria", LETRAS.map(function (l) { return [l, ver(l) + ". " + D.teoria[l]]; }), true) +
       chips("Acceso", fa, "acceso", [["A", "Abierto"], ["P", "De pago"]]) +
       chips("Idioma del artículo", fa, "idioma", [["ES", "Español"], ["EN", "Inglés"], ["PT", "Portugués"]]) +
-      chips("Qué se leyó", fa, "lectura", [["C", "Texto completo"], ["R", "Solo el resumen"], ["T", "Sin resumen"]]) +
+      chips("Qué se leyó", fa, "lectura", [["C", "Texto completo"], ["P", "Resumen, método y cierre"], ["R", "Solo el resumen"], ["T", "Sin resumen"]]) +
       "</div>" +
       '<p class="conteo">' + lista.length + " de " + D.articulos.length + " artículos" +
       (hayFiltro(fa) ? '<button class="limpiar" type="button">Quitar filtros</button>' : "") + "</p>";
@@ -250,6 +273,7 @@
       "<li>De los " + D.articulos.length + " artículos, " + completos.length + " se leyeron completos: " +
       completos.map(function (a) { return esc(a.autores.split(",")[0]) + " (" + a.anio + ")"; }).join(", ") + ".</li>" +
       "<li>" + D.articulos.filter(function (a) { return a.lectura === "T"; }).length + " son ensayos visuales de la revista ARS que no tienen resumen. Están porque los firma el artista y la revista los publica en una sección propia, pero no se pudo clasificar cómo entra la teoría: llevan un signo de interrogación.</li>" +
+      "<li>" + D.articulos.filter(function (a) { return a.lectura === "P"; }).length + " se leyeron en el PDF de forma parcial: resumen, pasajes de método y cierre. De ellos se anotó el método que declaran, los autores y conceptos que más citan, la extensión y una observación. La extensión y los autores citados salen de un conteo automático sobre el PDF y son aproximados; en los textos bilingües se contó la mitad.</li>" +
       "<li>El resto se clasificó leyendo solo el resumen, con una lectura automatizada. La letra de cada artículo es una primera aproximación: conviene abrirlo antes de usarlo como ejemplo.</li>" +
       "<li>La indexación se tomó de la lista oficial de Scopus (noviembre de 2026) y de Clarivate (14 de diciembre de 2026).</li>" +
       "<li>El bloque «Qué dice la revista de sí misma» de cada ficha se tomó de las páginas de la propia revista (enfoque y alcance, normas de envío) y de Scimago, el 14 de diciembre de 2026, con lectura automatizada. Donde una página no se dejó leer, la ficha lo dice como «sin verificar». Las normas cambian: antes de enviar un texto hay que abrir la página de la revista.</li>" +

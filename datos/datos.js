@@ -928,9 +928,16 @@ window.DATOS = {
    "que_hace": "Presenta dos proyectos propios (Scanning Hands y Non-Standard Bodies) para discutir las normas antropométricas impuestas a cuerpos individuales",
    "teoria": "A",
    "enlace": "https://doi.org/10.7559/citarj.v6i1.126",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 10,
+    "palabras": 6500,
+    "metodo": "Presentación de dos proyectos propios con talleres",
+    "referentes": "Latour, estudios sobre estándares y medición (Busch), Zuboff",
+    "nota": "Cierra con una tesis sobre cuerpos locales atrapados en estándares globales."
+   }
   },
   {
    "revista": "jsta",
@@ -942,9 +949,16 @@ window.DATOS = {
    "que_hace": "Presenta su propia investigación artística con tecnologías de red de código abierto",
    "teoria": "D",
    "enlace": "https://doi.org/10.34632/jsta.2020.8205",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 6,
+    "palabras": 3600,
+    "metodo": "Se declara «artistic research»; talleres y exposición en un jardín botánico",
+    "referentes": "Haraway, Steyerl, Kull (biosemiótica)",
+    "nota": "La conclusión es breve y describe el montaje más que un hallazgo."
+   }
   },
   {
    "revista": "jsta",
@@ -956,9 +970,16 @@ window.DATOS = {
    "que_hace": "Presentan su obra Degenerative Cultures, hecha con un organismo vivo, y de ella sacan un método que cruza saber humano, microbiológico y de IA",
    "teoria": "B",
    "enlace": "https://doi.org/10.34632/jsta.2020.8201",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 9,
+    "palabras": 6300,
+    "metodo": "Relato de una obra del colectivo Cesar & Lois con un organismo vivo",
+    "referentes": "Haraway, Shaviro, Simondon",
+    "nota": "Acuñan un término propio, «bhiobrid» (inteligencia híbrida bio-digital); B se sostiene."
+   }
   },
   {
    "revista": "jsta",
@@ -970,9 +991,16 @@ window.DATOS = {
    "que_hace": "Proyecto propio que une simulaciones del flujo sanguíneo con trabajo de artistas",
    "teoria": "D",
    "enlace": "https://doi.org/10.34632/jsta.2020.8185",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 8,
+    "palabras": 5900,
+    "metodo": "Proyecto de laboratorio entre ingeniería biomédica y artistas; estudio de caso",
+    "referentes": "Literatura de ingeniería biomédica; historia de la imagen anatómica (Vesalio)",
+    "nota": "Casi todas las referencias son de ciencia; D se sostiene."
+   }
   },
   {
    "revista": "jsta",
@@ -984,9 +1012,16 @@ window.DATOS = {
    "que_hace": "Presenta una obra propia sobre sonido oceánico y ruido humano; usa nociones de apego al lugar y conexión con la naturaleza",
    "teoria": "D",
    "enlace": "https://doi.org/10.34632/jsta.2021.9631",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 26,
+    "palabras": 9000,
+    "metodo": "Se declara «practice-based research»; detalla una instalación propia",
+    "referentes": "Thibaud (ambientes), Helmreich, ecoacústica",
+    "nota": "Admite que no hizo encuestas al público y que el efecto sobre la audiencia es una suposición."
+   }
   },
   {
    "revista": "jsta",
@@ -998,9 +1033,16 @@ window.DATOS = {
    "que_hace": "Presenta su serie fotográfica con un argumento escrito sobre el paisaje contemporáneo; se sitúa frente a Atget, Evans y Guidi",
    "teoria": "C",
    "enlace": "https://doi.org/10.34632/jsta.2022.11515",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 37,
+    "palabras": 10000,
+    "metodo": "Serie fotográfica propia (76 imágenes) más argumento escrito",
+    "referentes": "W. J. T. Mitchell (paisaje como construcción cultural), Nesbit, Tagg; Atget, Evans, Guidi",
+    "nota": "Más de la mitad de las páginas son fotografías; C se sostiene."
+   }
   },
   {
    "revista": "jsta",
@@ -1026,9 +1068,16 @@ window.DATOS = {
    "que_hace": "Ensayo audiovisual en forma de manifiesto sobre sus propias prácticas de producción; el manifiesto como método",
    "teoria": "B",
    "enlace": "https://doi.org/10.34632/jsta.2023.11736",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Colectivo"
+   "observaciones": "Colectivo",
+   "pdf": {
+    "paginas": 15,
+    "palabras": 2500,
+    "metodo": "Ensayo audiovisual; «manifiesto como método»",
+    "referentes": "Teoría queer (fracaso, vergüenza); trabajos previos del mismo grupo",
+    "nota": "Texto corto (unas 2500 palabras) que acompaña una película-manifiesto; B se sostiene."
+   }
   },
   {
    "revista": "jsta",
@@ -1068,9 +1117,16 @@ window.DATOS = {
    "que_hace": "Presenta un prototipo web propio para consultar colecciones de museos con un asistente de IA",
    "teoria": "E",
    "enlace": "https://doi.org/10.34632/jsta.2025.17743",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 6600,
+    "metodo": "Presentación de un prototipo de software propio",
+    "referentes": "Humanidades digitales (Whitelaw, Villaespesa)",
+    "nota": "No hay práctica artística: es desarrollo de una herramienta para curadores; E se sostiene."
+   }
   },
   {
    "revista": "jsta",
@@ -1110,9 +1166,16 @@ window.DATOS = {
    "que_hace": "Propone y documenta la identidad visual de una librería centenaria de Oporto",
    "teoria": "E",
    "enlace": "https://convergencias.ipcb.pt/index.php/convergences/article/view/17",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 10,
+    "palabras": 4600,
+    "metodo": "Proyecto de identidad visual documentado paso a paso",
+    "referentes": "Frutiger, Mollerup, Raposo, Costa",
+    "nota": "Formato de proyecto de diseño gráfico; E se sostiene."
+   }
   },
   {
    "revista": "form",
@@ -1124,9 +1187,16 @@ window.DATOS = {
    "que_hace": "Investigación-acción en su propio curso de arte, con dibujos colaborativos antes y después de una función de ballet",
    "teoria": "D",
    "enlace": "https://doi.org/10.7577/formakademisk.679",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 16,
+    "palabras": 6000,
+    "metodo": "Investigación-acción en un curso propio; dibujos colaborativos («rich pictures») antes y después, y entrevistas",
+    "referentes": "Checkland (metodología de sistemas blandos), Polkinghorne",
+    "nota": "Estructura clásica con dos preguntas de investigación que la conclusión responde una por una."
+   }
   },
   {
    "revista": "form",
@@ -1138,9 +1208,16 @@ window.DATOS = {
    "que_hace": "Ensayo sobre su propia fotografía de plantas e insectos muertos y la empatía hacia lo no humano",
    "teoria": "C",
    "enlace": "https://doi.org/10.7577/formakademisk.3539",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 12,
+    "palabras": 5500,
+    "metodo": "Ensayo en primera persona sobre una serie fotográfica propia",
+    "referentes": "Abram (ecofenomenología), Sontag",
+    "nota": "Cierra con un epílogo narrativo, un recuerdo de infancia, en lugar de conclusiones."
+   }
   },
   {
    "revista": "form",
@@ -1152,9 +1229,16 @@ window.DATOS = {
    "que_hace": "La autora, tallista, reflexiona sobre su propio trabajo con la madera durante una enfermedad terminal; autoetnografía reflexiva de la que saca tres lecciones",
    "teoria": "D",
    "enlace": "https://doi.org/10.7577/formakademisk.5378",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 10,
+    "palabras": 3700,
+    "metodo": "Autoetnografía reflexiva",
+    "referentes": "Literatura sobre oficio y bienestar (Reynolds, Collier, Huotilainen); trabajos previos de la autora",
+    "nota": "Dice cómo su caso apoya, cuestiona y amplía estudios anteriores: buen modelo de conclusión que conversa con lo publicado."
+   }
   },
   {
    "revista": "form",
@@ -1166,9 +1250,16 @@ window.DATOS = {
    "que_hace": "Desarrolla una técnica nueva de grabado trabajando con un colectivo y analiza las conversaciones de taller para ver cómo se transmite el saber tácito",
    "teoria": "B",
    "enlace": "https://doi.org/10.7577/formakademisk.5449",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 11,
+    "palabras": 4000,
+    "metodo": "Se declara «practice-led»; grabó 43 conversaciones de taller y las analizó con análisis de conversación",
+    "referentes": "Saber tácito (Polanyi, Collins); etnografía",
+    "nota": "Nombra una técnica propia, Hartland Hanga; da un dato contable (10 de 43 conversaciones con humor). B se sostiene."
+   }
   },
   {
    "revista": "form",
@@ -1180,9 +1271,16 @@ window.DATOS = {
    "que_hace": "Reflexiona sobre un proyecto escolar propio de teñido shibori; usa teorías posthumanas",
    "teoria": "C",
    "enlace": "https://doi.org/10.7577/formakademisk.4896",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 22,
+    "palabras": 7700,
+    "metodo": "A/r/tografía; proyecto de arte en una escuela",
+    "referentes": "Barad, Bourriaud, Atkinson",
+    "nota": "El texto completo está en noruego (solo el resumen en inglés)."
+   }
   },
   {
    "revista": "form",
@@ -1192,11 +1290,18 @@ window.DATOS = {
    "idioma": "EN",
    "medio": "Cerámica",
    "que_hace": "Investigación desde la práctica sobre extrusión cerámica, en ciclos que combinan saber tácito y conocimiento teórico del material",
-   "teoria": "E",
+   "teoria": "D",
    "enlace": "https://doi.org/10.7577/formakademisk.5423",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 11,
+    "palabras": 4400,
+    "metodo": "Se declara «practice-based research»; ciclos iterativos cercanos a la investigación-acción",
+    "referentes": "Reología de la arcilla (comportamiento no newtoniano); trabajos previos de Jorgensen",
+    "nota": "La discusión vuelve a la pregunta de investigación. Cambio de E a D: el saber que guía las decisiones viene de la ciencia de materiales."
+   }
   },
   {
    "revista": "form",
@@ -1208,9 +1313,16 @@ window.DATOS = {
    "que_hace": "Presenta un método que usa desde 2006 y prueba sus efectos en diseños de patrones",
    "teoria": "B",
    "enlace": "https://doi.org/10.7577/formakademisk.5435",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 17,
+    "palabras": 4600,
+    "metodo": "Documenta un método de oficio que usa desde 2006; entrevistas en talleres de papel tapiz",
+    "referentes": "Historia del papel tapiz (Hidemark); trabajos previos de la autora",
+    "nota": "Reconoce el límite de su propuesta: los clientes no quieren elegir entre varias formas de empalme."
+   }
   },
   {
    "revista": "form",
@@ -1222,9 +1334,16 @@ window.DATOS = {
    "que_hace": "Describe una instalación propia tejida en un telar de cintura modificado; sostiene que cuerpo, herramienta y material se transforman entre sí",
    "teoria": "A",
    "enlace": "https://doi.org/10.7577/formakademisk.5411",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 6,
+    "palabras": 2000,
+    "metodo": "Relato de una instalación propia de tejido performativo",
+    "referentes": "Clark y Chalmers (mente extendida), Ingold, Malafouris, Neimanis",
+    "nota": "Unas 2000 palabras y cuatro referencias: muestra que basta una idea que haya decidido algo. A se sostiene."
+   }
   },
   {
    "revista": "form",
@@ -1236,9 +1355,16 @@ window.DATOS = {
    "que_hace": "Exploración material y artística con alumnos de segundo grado; investigación colaborativa y a/r/tografía",
    "teoria": "D",
    "enlace": "https://doi.org/10.7577/formakademisk.5933",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 29,
+    "palabras": 9500,
+    "metodo": "Colaboración entre investigadores y docentes («research-practice partnership») con alumnos de segundo grado",
+    "referentes": "Dewey, Papert; aprendizaje «maker»",
+    "nota": "El texto completo está en noruego. La práctica es docente, no obra propia."
+   }
   },
   {
    "revista": "craft",
@@ -1306,9 +1432,16 @@ window.DATOS = {
    "que_hace": "Usa la antropología para pensar su práctica de muralista",
    "teoria": "D",
    "enlace": "https://doi.org/10.1080/14702029.2017.1381009",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "P",
-   "observaciones": "PDF en la carpeta Artículos del taller"
+   "observaciones": "PDF en la carpeta Artículos del taller",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 9100,
+    "metodo": "Etnografía reflexiva de su propia pintura mural",
+    "referentes": "Foster (el artista como etnógrafo), Geertz, Cate",
+    "nota": "Concluye que pintar un mural es «etnografía en proceso»; la clasificación D se sostiene."
+   }
   },
   {
    "revista": "jvap",
@@ -1334,9 +1467,16 @@ window.DATOS = {
    "que_hace": "De 30 años de oficio saca una tesis, con fotos propias como evidencia",
    "teoria": "B",
    "enlace": "https://doi.org/10.1080/14702029.2018.1488927",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "P",
-   "observaciones": "PDF en la carpeta Artículos del taller"
+   "observaciones": "PDF en la carpeta Artículos del taller",
+   "pdf": {
+    "paginas": 28,
+    "palabras": 8600,
+    "metodo": "Argumento a partir de 30 años de oficio, con 23 fotografías propias como evidencia",
+    "referentes": "Sekula, Barthes, Phillips",
+    "nota": "Propone pensar la fotografía como colaboración con el medio y no como «toma»; B se sostiene."
+   }
   },
   {
    "revista": "jvap",
@@ -1348,9 +1488,16 @@ window.DATOS = {
    "que_hace": "Del trabajo de un colectivo, escrito desde adentro, extrae un marco propio",
    "teoria": "B",
    "enlace": "https://doi.org/10.1080/14702029.2020.1728049",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "P",
-   "observaciones": "PDF en la carpeta Artículos del taller"
+   "observaciones": "PDF en la carpeta Artículos del taller",
+   "pdf": {
+    "paginas": 16,
+    "palabras": 7400,
+    "metodo": "Relato reflexivo desde dentro de un colectivo (Critical Practice)",
+    "referentes": "Raunig (prácticas instituyentes), Jarry (patafísica), Levitas",
+    "nota": "Acuña un marco propio, «para/pata-instituir»; B se sostiene."
+   }
   },
   {
    "revista": "jvap",
@@ -1362,9 +1509,16 @@ window.DATOS = {
    "que_hace": "Presenta una serie de dibujos y el método que salió de ellos",
    "teoria": "B",
    "enlace": "https://doi.org/10.1080/14702029.2021.1951585",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "P",
-   "observaciones": "Texto corto, de 7 páginas. PDF en la carpeta Artículos del taller"
+   "observaciones": "Texto corto, de 7 páginas. PDF en la carpeta Artículos del taller",
+   "pdf": {
+    "paginas": 8,
+    "palabras": 1300,
+    "metodo": "Ensayo breve con cuatro dibujos; «dibujo relacional de procesos» desarrollado con un biólogo y un filósofo",
+    "referentes": "Borges, Dupré",
+    "nota": "Formato muy corto (unas 1300 palabras): muestra que una revista Q1 publica textos breves que acompañan obra."
+   }
   },
   {
    "revista": "jvap",
@@ -1376,9 +1530,16 @@ window.DATOS = {
    "que_hace": "El concepto de montaje blando describe y guía el procedimiento de un video propio",
    "teoria": "A",
    "enlace": "https://doi.org/10.1080/14702029.2021.1917858",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "P",
-   "observaciones": "Ensayo visual. PDF en la carpeta Artículos del taller"
+   "observaciones": "Ensayo visual. PDF en la carpeta Artículos del taller",
+   "pdf": {
+    "paginas": 16,
+    "palabras": 4300,
+    "metodo": "Ensayo visual; se declara «practice-led»",
+    "referentes": "Farocki (montaje blando), Lury, Pantenburg",
+    "nota": "Dicen expresamente que no buscan «teorizar» su video sino presentar las superficies que aparecen en él; A se sostiene."
+   }
   },
   {
    "revista": "jvap",
@@ -1390,9 +1551,16 @@ window.DATOS = {
    "que_hace": "Estudia a dos pintoras y usa lo hallado para guiar su propia pintura",
    "teoria": "A",
    "enlace": "https://doi.org/10.1080/14702029.2021.1925856",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "P",
-   "observaciones": "Estructura replicable: referentes, hallazgos, práctica propia. PDF en la carpeta Artículos del taller"
+   "observaciones": "Estructura replicable: referentes, hallazgos, práctica propia. PDF en la carpeta Artículos del taller",
+   "pdf": {
+    "paginas": 19,
+    "palabras": 7100,
+    "metodo": "Investigación «practice-based»: analiza a dos pintoras (Mehretu, Calame) y lleva lo hallado a su pintura en sitio",
+    "referentes": "Nuevo materialismo (Bennett), Schwabsky",
+    "nota": "El nuevo materialismo aparece como contexto y como lente al final; la guía de las decisiones viene más de las dos pintoras que del concepto. A con reparo."
+   }
   },
   {
    "revista": "jvap",
@@ -1474,9 +1642,16 @@ window.DATOS = {
    "que_hace": "La forma del ensayo repite la relación entre imagen y texto que la obra explora",
    "teoria": "A",
    "enlace": "https://doi.org/10.1080/14702029.2024.2361220",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "P",
-   "observaciones": "Ensayo visual derivado de una tesis por práctica. PDF en la carpeta Artículos del taller"
+   "observaciones": "Ensayo visual derivado de una tesis por práctica. PDF en la carpeta Artículos del taller",
+   "pdf": {
+    "paginas": 17,
+    "palabras": 2100,
+    "metodo": "Ensayo visual bilingüe (inglés y chino) derivado de una tesis doctoral «practice-based»",
+    "referentes": "Derrida, Damisch, Ghilardi",
+    "nota": "Unas 2000 palabras y 7 imágenes con textos poéticos; A se sostiene por la forma."
+   }
   },
   {
    "revista": "jvap",
@@ -1523,30 +1698,44 @@ window.DATOS = {
   {
    "revista": "disena",
    "autores": "Alonso, P. I.; Palmarola, H.",
-   "anio": 2018,
+   "anio": 2017,
    "titulo": "Choreographies",
    "idioma": "EN/ES",
    "medio": "Video",
    "que_hace": "Obra audiovisual propia presentada en la Trienal de Arquitectura de Lisboa",
    "teoria": "E",
    "enlace": "https://doi.org/10.7764/disena.11.160-161",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Dos páginas: pieza breve"
+   "observaciones": "Dos páginas: pieza breve",
+   "pdf": {
+    "paginas": null,
+    "palabras": 1900,
+    "metodo": "Presentación de obra: texto breve y créditos de dos videos",
+    "referentes": "Sin aparato teórico visible en lo leído",
+    "nota": "Publicado en español e inglés a doble columna. E se sostiene."
+   }
   },
   {
    "revista": "disena",
    "autores": "Fantini van Ditmar, D.",
-   "anio": 2018,
+   "anio": 2017,
    "titulo": "Design Research: The Idiot's Role in the 'Smart' Home",
    "idioma": "EN/ES",
    "medio": "Diseño especulativo",
    "que_hace": "Investigación práctica sobre la casa inteligente; usa una figura conceptual (el IdIoT) para cuestionarla",
    "teoria": "A",
    "enlace": "https://doi.org/10.7764/disena.11.122-133",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": null,
+    "palabras": 4400,
+    "metodo": "Investigación desde la práctica con diseño especulativo y entrevistas (sección «Dossier»)",
+    "referentes": "Stengers (la figura del idiota), Glanville (cibernética), Sterling",
+    "nota": "Bilingüe a doble columna. La conclusión mira el Internet de las Cosas «bajo la mirada de un idiota»: A se sostiene."
+   }
   },
   {
    "revista": "disena",
@@ -1565,30 +1754,44 @@ window.DATOS = {
   {
    "revista": "disena",
    "autores": "Lenskjold, T. U.; Jönsson, L.",
-   "anio": 2018,
+   "anio": 2017,
    "titulo": "Speculative Prototypes and Alien Ethnographies: Experimenting with Relations Beyond the Human",
    "idioma": "EN/ES",
    "medio": "Prototipos especulativos",
    "que_hace": "Intervienen la vida cotidiana con prototipos propios para explorar relaciones entre humanos y no humanos",
    "teoria": "A",
    "enlace": "https://doi.org/10.7764/disena.11.134-147",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": null,
+    "palabras": 5000,
+    "metodo": "Prototipos especulativos y «etnografías exógenas» (sección «Dossier»)",
+    "referentes": "Kohn, Haraway, Jiménez",
+    "nota": "Bilingüe a doble columna. No leí una conclusión separada."
+   }
   },
   {
    "revista": "disena",
    "autores": "Lindström, K.; Ståhl, Å.",
-   "anio": 2018,
+   "anio": 2017,
    "titulo": "Politics of Inviting: Co-Articulations of Issues in Designerly Public Engagement",
    "idioma": "EN/ES",
    "medio": "Diseño participativo",
    "que_hace": "Analizan dos proyectos propios de participación pública",
    "teoria": "B",
    "enlace": "https://doi.org/10.7764/disena.11.110-121",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": null,
+    "palabras": 5300,
+    "metodo": "Análisis de dos proyectos propios de participación pública (sección «Dossier»)",
+    "referentes": "Latour, Marres, Michael",
+    "nota": "Bilingüe. Propone cambiar a qué y cuándo se invita a participar; B se sostiene."
+   }
   },
   {
    "revista": "disena",
@@ -1600,9 +1803,16 @@ window.DATOS = {
    "que_hace": "Sistematiza técnicas de diseño probadas en su propio laboratorio",
    "teoria": "B",
    "enlace": "https://doi.org/10.7764/disena.14.68-99",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 32,
+    "palabras": 7900,
+    "metodo": "Antología comentada de técnicas probadas en talleres de su laboratorio («Artículo de investigación original»)",
+    "referentes": "Latour, Marres",
+    "nota": "Bilingüe; es el texto más largo del lote (32 páginas)."
+   }
   },
   {
    "revista": "disena",
@@ -1614,9 +1824,16 @@ window.DATOS = {
    "que_hace": "De la experiencia de diseñar una estructura para un festival saca un marco y un método",
    "teoria": "B",
    "enlace": "https://doi.org/10.7764/disena.14.138-157",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 5200,
+    "metodo": "Relato de un proyecto propio de estructura para un festival («Artículo de investigación original»)",
+    "referentes": "Latour, Barad, DeLanda, Bennett, Ingold, Farías",
+    "nota": "Bilingüe. Mucha carga teórica para un solo proyecto."
+   }
   },
   {
    "revista": "disena",
@@ -1628,9 +1845,16 @@ window.DATOS = {
    "que_hace": "Proyecto propio que lleva técnicas de magia al diseño y desarrolla una técnica nueva",
    "teoria": "B",
    "enlace": "https://doi.org/10.7764/disena.14.210-223",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 14,
+    "palabras": 3700,
+    "metodo": "Sección «Proyecto»: lleva técnicas de magia al diseño y las prueba en talleres",
+    "referentes": "Norman (diseño), Macknik y Martinez-Conde (neurociencia de la magia)",
+    "nota": "Bilingüe. Las fuentes son de psicología y neurociencia, no de teoría del arte."
+   }
   },
   {
    "revista": "disena",
@@ -1642,9 +1866,16 @@ window.DATOS = {
    "que_hace": "Analiza un curso propio de arquitectura y los proyectos de estudiantes; cita a Puig de la Bellacasa",
    "teoria": "C",
    "enlace": "https://doi.org/10.7764/disena.27.Article.4",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 21,
+    "palabras": 6100,
+    "metodo": "Reflexión sobre un curso propio de arquitectura con codiseño",
+    "referentes": "Puig de la Bellacasa (cuidado), Haraway, Stengers",
+    "nota": "Cierra con una «coda» narrativa, no con conclusiones. Práctica docente."
+   }
   },
   {
    "revista": "disena",
@@ -1656,9 +1887,16 @@ window.DATOS = {
    "que_hace": "Reflexiona sobre su enseñanza de proyectos con enfoque decolonial y los trabajos finales de estudiantes",
    "teoria": "A",
    "enlace": "https://doi.org/10.7764/disena.27.Article.5",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 19,
+    "palabras": 5900,
+    "metodo": "Reflexión sobre su docencia y trabajos de fin de grado; entrevistas",
+    "referentes": "Viveiros de Castro, Célia Xakriabá, pensamiento afro-indígena",
+    "nota": "Práctica docente. Tiene «Reflexiones finales»."
+   }
   },
   {
    "revista": "disena",
@@ -1668,11 +1906,18 @@ window.DATOS = {
    "idioma": "ES/EN",
    "medio": "Diseño",
    "que_hace": "Diseño de encuentros y espacios de escucha tras la erupción de La Palma; investigación situada y participativa",
-   "teoria": "E",
+   "teoria": "D",
    "enlace": "https://doi.org/10.7764/disena.26.Article.6",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 6900,
+    "metodo": "Investigación-acción participativa y codiseño tras la erupción de La Palma",
+    "referentes": "Gilligan (ética del cuidado), Haraway, Braidotti, Despret",
+    "nota": "Los mismos autores publicaron en 2021 otro artículo sobre su trabajo de codiseño (en REAPI). Cambio de E a D: el método declarado, investigación-acción participativa, viene de las ciencias sociales."
+   }
   },
   {
    "revista": "disena",
@@ -1684,9 +1929,16 @@ window.DATOS = {
    "que_hace": "Ensayo situado desde su propia práctica textil; el textil como conocimiento corporizado, con epistemología feminista",
    "teoria": "C",
    "enlace": "https://doi.org/10.7764/disena.27.Article.2",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 17,
+    "palabras": 5500,
+    "metodo": "Ensayo situado («texto-textil») desde un taller textil propio",
+    "referentes": "Federici, Calderón, Bustos; epistemología feminista",
+    "nota": "C se sostiene."
+   }
   },
   {
    "revista": "disena",
@@ -1698,9 +1950,16 @@ window.DATOS = {
    "que_hace": "Trabajo con migrantes entre México y EE. UU., con faldas como artefactos; propone una metodología de diseño basada en historias orales",
    "teoria": "B",
    "enlace": "https://doi.org/10.7764/disena.26.Article.8",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 19,
+    "palabras": 6300,
+    "metodo": "Estudio de caso con prototipado iterativo y talleres de codiseño",
+    "referentes": "Tuhiwai Smith (metodologías decoloniales), Rivera Cusicanqui, Sanders y Stappers",
+    "nota": "Explica cómo los problemas del primer prototipo cambiaron la herramienta: decisión de proceso bien contada. B se sostiene."
+   }
   },
   {
    "revista": "disena",
@@ -1710,11 +1969,18 @@ window.DATOS = {
    "idioma": "ES/EN",
    "medio": "Diseño",
    "que_hace": "Analiza dos arquitecturas defensivas hechas en un proyecto colectivo de 2022 frente a la renovación urbana",
-   "teoria": "E",
+   "teoria": "C",
    "enlace": "https://doi.org/10.7764/disena.26.Article.5",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Proyecto colectivo"
+   "observaciones": "Proyecto colectivo",
+   "pdf": {
+    "paginas": 15,
+    "palabras": 5000,
+    "metodo": "Sección «Proyecto»: relato de un taller colectivo de arquitectura (República Portátil)",
+    "referentes": "Tschumi, Simondon, Haraway; la noción de cosmotécnica",
+    "nota": "Cambio de E a C: usa conceptos nombrados para leer lo construido (confianza media, leído resumen y cierre)."
+   }
   },
   {
    "revista": "mavae",
@@ -1726,9 +1992,16 @@ window.DATOS = {
    "que_hace": "Describe su investigación-performance doctoral, que terminó en una obra de teatro etnográfico presentada a las comunidades",
    "teoria": "D",
    "enlace": "https://doi.org/10.11144/javeriana.mavae18-1.cmya",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 22,
+    "palabras": 10900,
+    "metodo": "«Performance-investigación» colaborativa: de una etnografía doctoral a una obra de teatro etnográfico",
+    "referentes": "Citro, Desjarlais, Adorno; trabajos previos de la autora",
+    "nota": "Describe una espiral: indagación social, indagación artística y vuelta a la comunidad. D se sostiene."
+   }
   },
   {
    "revista": "mavae",
@@ -1740,9 +2013,16 @@ window.DATOS = {
    "que_hace": "Presentación de una instalación propia con adobe, tierra y ceniza",
    "teoria": "E",
    "enlace": "https://revistas.javeriana.edu.co/index.php/cma/article/view/36750",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Parece presentación de obra, no artículo; revisar"
+   "observaciones": "Parece presentación de obra, no artículo; revisar",
+   "pdf": {
+    "paginas": 13,
+    "palabras": 1600,
+    "metodo": "Sección «Presentación de obra»: ficha de la instalación, imágenes y un texto breve",
+    "referentes": "Sin referencias",
+    "nota": "Unas 1500 palabras. Muestra un formato que la revista publica sin aparato académico."
+   }
   },
   {
    "revista": "mavae",
@@ -1754,9 +2034,16 @@ window.DATOS = {
    "que_hace": "Presentación de un tapiz de las propias tejedoras",
    "teoria": "E",
    "enlace": "https://revistas.javeriana.edu.co/index.php/cma/article/view/36752",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Parece presentación de obra, no artículo; revisar"
+   "observaciones": "Parece presentación de obra, no artículo; revisar",
+   "pdf": {
+    "paginas": 2,
+    "palabras": 700,
+    "metodo": "Sección «Iconotopía»: una imagen de tapiz con un texto de dos páginas",
+    "referentes": "Sin referencias",
+    "nota": "El texto lo firma una escritora invitada, con testimonio de las tejedoras."
+   }
   },
   {
    "revista": "mavae",
@@ -1768,9 +2055,16 @@ window.DATOS = {
    "que_hace": "Sistematiza un taller de grabado con Mafapo mediante relatos autobiográficos",
    "teoria": "D",
    "enlace": "https://doi.org/10.11144/javeriana.mavae20-2.mgmf",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 9100,
+    "metodo": "«Artículo de reflexión»: sistematización de experiencias con cinco relatos autobiográficos",
+    "referentes": "Jelin (trabajos de la memoria), Cole (psicología cultural)",
+    "nota": "Los relatos ocupan casi todo el texto; la teoría llega al final."
+   }
   },
   {
    "revista": "mavae",
@@ -1782,9 +2076,16 @@ window.DATOS = {
    "que_hace": "De un proyecto de investigación-creación con obra teatral propia sale la «maraña» como noción y método",
    "teoria": "B",
    "enlace": "https://doi.org/10.11144/javeriana.mavae20-2.pcmh",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 18,
+    "palabras": 10300,
+    "metodo": "«Artículo de investigación» de un proyecto de investigación-creación en curso (el término aparece 18 veces)",
+    "referentes": "Haraway, Harney y Moten, Manning",
+    "nota": "Proponen la «maraña» como noción, práctica y método; titulan el cierre «conclusión de un proyecto inacabado». B se sostiene."
+   }
   },
   {
    "revista": "mavae",
@@ -1796,9 +2097,16 @@ window.DATOS = {
    "que_hace": "Laboratorio de creación-investigación en teatralidades; fiesta y lucha popular",
    "teoria": "E",
    "enlace": "https://doi.org/10.11144/javeriana.mavae20-2.fgpm",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 16,
+    "palabras": 9000,
+    "metodo": "«Artículo de investigación y reflexión» de un laboratorio de creación-investigación con más de veinte participantes",
+    "referentes": "Simas y Rufino, Mombaça, Diana Taylor, Galeano",
+    "nota": "Los autores son docentes de la PUCP: ejemplo cercano para el taller. Cita bastante, así que la E es discutible."
+   }
   },
   {
    "revista": "mavae",
@@ -1810,9 +2118,16 @@ window.DATOS = {
    "que_hace": "Reflexiona sobre laboratorios virtuales de creación que coordinó; usa sesiones y entrevistas",
    "teoria": "E",
    "enlace": "https://doi.org/10.11144/javeriana.mavae20-2.salp",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Coordinación"
+   "observaciones": "Coordinación",
+   "pdf": {
+    "paginas": 16,
+    "palabras": 7400,
+    "metodo": "«Artículo de reflexión»: laboratorios virtuales de creación participativa, con entrevistas",
+    "referentes": "Rivera Cusicanqui, Noguera, Negroni",
+    "nota": "Parte de la experiencia personal de coordinar los laboratorios."
+   }
   },
   {
    "revista": "mavae",
@@ -1824,9 +2139,16 @@ window.DATOS = {
    "que_hace": "Autoetnografía de una residencia artística en Mompox",
    "teoria": "D",
    "enlace": "https://doi.org/10.11144/javeriana.mavae20-2.pomc",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 12,
+    "palabras": 7100,
+    "metodo": "«Artículo de reflexión» derivado de una tesis de maestría; autoetnografía de una residencia",
+    "referentes": "Didi-Huberman, Le Guin (teoría de la bolsa), Benjamin y Warburg",
+    "nota": "La imagen que organiza el texto, crear como recolectar semillas, viene de Le Guin."
+   }
   },
   {
    "revista": "mavae",
@@ -1838,9 +2160,16 @@ window.DATOS = {
    "que_hace": "Ensayo-narrativa del autor: escritura performativa y disidente frente a la catástrofe",
    "teoria": "E",
    "enlace": "https://doi.org/10.11144/javeriana.mavae20-2.cehd",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 22,
+    "palabras": 9900,
+    "metodo": "«Artículo de investigación» escrito como conjuro: escritura performativa en primera persona",
+    "referentes": "Preciado (15 citas), Cavarero, Mbembe",
+    "nota": "El cierre se titula «¿Conclusión?» y es una escena, no un resumen. Tiene muchas referencias: la E describe mal el texto, sería más justo decir que la teoría se usa como material de escritura."
+   }
   },
   {
    "revista": "ausart",
@@ -1852,9 +2181,16 @@ window.DATOS = {
    "que_hace": "Presenta su proyecto con luz polarizada sobre plásticos en tensión; cita a Merleau-Ponty",
    "teoria": "C",
    "enlace": "https://doi.org/10.1387/ausart.28468",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 21,
+    "palabras": 5700,
+    "metodo": "«Proceso experimental basado en la práctica artística» con luz polarizada",
+    "referentes": "Merleau-Ponty; física de la birrefringencia",
+    "nota": "Las conclusiones se anuncian como una lista de lo extraído de las exploraciones."
+   }
   },
   {
    "revista": "ausart",
@@ -1866,9 +2202,16 @@ window.DATOS = {
    "que_hace": "Proyecto de dibujo con alumnos de secundaria en La Palma; investigación educativa basada en artes",
    "teoria": "D",
    "enlace": "https://doi.org/10.1387/ausart.28267",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 17,
+    "palabras": 4700,
+    "metodo": "Investigación educativa basada en artes; dibujo performativo con alumnos de secundaria",
+    "referentes": "Butler, Haraway, Barad (intra-acción), Hundertwasser (las pieles)",
+    "nota": "Práctica docente. D se sostiene."
+   }
   },
   {
    "revista": "ausart",
@@ -1880,9 +2223,16 @@ window.DATOS = {
    "que_hace": "Parte de su proyecto con un archivo científico de Tenerife; propone el dibujo expandido como método y la idea de contraarchivo gráfico",
    "teoria": "B",
    "enlace": "https://doi.org/10.1387/ausart.28471",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 13,
+    "palabras": 4100,
+    "metodo": "Estudio de caso (Casa Amarilla, Tenerife) con un proyecto propio, «Memorabilia»; ensayo visual",
+    "referentes": "Ingold; Köhler como objeto histórico",
+    "nota": "Propone el «contraarchivo gráfico». B se sostiene."
+   }
   },
   {
    "revista": "ausart",
@@ -1894,9 +2244,16 @@ window.DATOS = {
    "que_hace": "Compara dibujo y narración escrita en una actividad de observación botánica con futuros docentes",
    "teoria": "D",
    "enlace": "https://doi.org/10.1387/ausart.28455",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 19,
+    "palabras": 5400,
+    "metodo": "Estudio comparativo con futuros docentes que replica una investigación de 2015",
+    "referentes": "Eisner, Cope y Kalantzis (multiliteracidades)",
+    "nota": "Las conclusiones responden las preguntas iniciales una por una. No es obra propia sino didáctica del dibujo."
+   }
   },
   {
    "revista": "inmat",
@@ -1908,9 +2265,16 @@ window.DATOS = {
    "que_hace": "Proponen investigar creando objetos de diseño, con técnicas y tácticas propias",
    "teoria": "B",
    "enlace": "https://doi.org/10.46516/inmaterial.v1.15",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 32,
+    "palabras": 9600,
+    "metodo": "Propuesta metodológica a partir de cuatro objetos propios (Germaqueta, rampa, tostadora, cabina)",
+    "referentes": "Gaver, Dunne y Raby, Moragas",
+    "nota": "Defiende investigar «con» el diseño y no «sobre» el diseño; ofrece una caja de técnicas. B se sostiene."
+   }
   },
   {
    "revista": "inmat",
@@ -1920,11 +2284,18 @@ window.DATOS = {
    "idioma": "ES/EN",
    "medio": "Proyecto artístico experimental",
    "que_hace": "Proyecto artístico propio sobre el pensamiento abismal",
-   "teoria": "A",
+   "teoria": "E",
    "enlace": "https://doi.org/10.46516/inmaterial.v1.18",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 15,
+    "palabras": 900,
+    "metodo": "Texto poético en versos, sin prosa argumentativa",
+    "referentes": "Sin referencias; el «pensamiento abismal» del título viene de Sousa Santos",
+    "nota": "Unas 900 palabras en 15 páginas. Cambio de A a E: el concepto está en el título pero el texto no lo expone ni lo cita."
+   }
   },
   {
    "revista": "inmat",
@@ -1936,9 +2307,16 @@ window.DATOS = {
    "que_hace": "Su equipo inventaría tres artefactos 3D sobre representación de cuerpos y propone una investigación-acción «desobediente»",
    "teoria": "B",
    "enlace": "https://doi.org/10.46516/inmaterial.v2.29",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 18,
+    "palabras": 5800,
+    "metodo": "Inventario colectivo de tres artefactos 3D («inventariar» como método)",
+    "referentes": "Ahmed (desorientación), Steyerl",
+    "nota": "Afirma que el texto prueba cómo el inventario puede funcionar como método; B se sostiene."
+   }
   },
   {
    "revista": "inmat",
@@ -1950,9 +2328,16 @@ window.DATOS = {
    "que_hace": "Describen un mazo de cartas que diseñaron para activar la conciencia corporal en el aprendizaje",
    "teoria": "E",
    "enlace": "https://doi.org/10.46516/inmaterial.v2.31",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 27,
+    "palabras": 5700,
+    "metodo": "Relato de un grupo de trabajo de artistas y educadores que termina en un mazo de cartas",
+    "referentes": "Sin citas en el texto",
+    "nota": "E se sostiene."
+   }
   },
   {
    "revista": "inmat",
@@ -1964,9 +2349,16 @@ window.DATOS = {
    "que_hace": "Experimento pedagógico propio en un curso de proyectos",
    "teoria": "A",
    "enlace": "https://doi.org/10.46516/inmaterial.v3.52",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 30,
+    "palabras": 8800,
+    "metodo": "Experimento pedagógico de un semestre en primer año de arquitectura",
+    "referentes": "Barad, Latour",
+    "nota": "Práctica docente. Concluye sobre competencias que ganaron los estudiantes."
+   }
   },
   {
    "revista": "inmat",
@@ -1978,9 +2370,16 @@ window.DATOS = {
    "que_hace": "La autora presenta su exposición con pantallas táctiles desechadas; se apoya en el nuevo materialismo",
    "teoria": "C",
    "enlace": "https://doi.org/10.46516/inmaterial.v10.238",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 22,
+    "palabras": 3000,
+    "metodo": "Se declara «practice-led» y «artistic research»; exposición propia",
+    "referentes": "Barrett y Bolt, Damasio, Classen",
+    "nota": "Publicado en inglés y español a doble columna. La propia autora dice que el texto arranca muy cargado de neurofilosofía."
+   }
   },
   {
    "revista": "inmat",
@@ -1992,9 +2391,16 @@ window.DATOS = {
    "que_hace": "Describe una metodología docente de diseño especulativo aplicada en una carrera de diseño gráfico en Ecuador",
    "teoria": "D",
    "enlace": "https://doi.org/10.46516/inmaterial.v9.221",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 31,
+    "palabras": 8200,
+    "metodo": "Descripción de una metodología docente aplicada dos años en una carrera de diseño gráfico",
+    "referentes": "Candy (futuros), Dunne y Raby",
+    "nota": "Práctica docente en Ecuador (PUCE)."
+   }
   },
   {
    "revista": "inmat",
@@ -2006,9 +2412,16 @@ window.DATOS = {
    "que_hace": "Documenta una colaboración entre artista y científicos sobre bacterias cable, con performance y cartas",
    "teoria": "C",
    "enlace": "https://doi.org/10.46516/inmaterial.v10.241",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Colectivo"
+   "observaciones": "Colectivo",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 2400,
+    "metodo": "Colaboración entre una artista y dos científicos; performance y cartas",
+    "referentes": "Arendt (amor mundi, en el título); literatura de microbiología",
+    "nota": "Inglés y español a doble columna. Cierra defendiendo la colaboración arte-ciencia."
+   }
   },
   {
    "revista": "inmat",
@@ -2020,9 +2433,16 @@ window.DATOS = {
    "que_hace": "Prototipo de generación de imágenes con IA hecho con personas mayores; se enmarca en el diseño especulativo",
    "teoria": "A",
    "enlace": "https://doi.org/10.46516/inmaterial.v9.199",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Taller de codiseño"
+   "observaciones": "Taller de codiseño",
+   "pdf": {
+    "paginas": 32,
+    "palabras": 8000,
+    "metodo": "Codiseño con personas mayores (el término aparece más de 40 veces) y prototipo con IA",
+    "referentes": "Yuk Hui; Camnitzer en el cierre",
+    "nota": "«Reflexiones finales» en lugar de conclusiones."
+   }
   },
   {
    "revista": "cubic",
@@ -2034,9 +2454,16 @@ window.DATOS = {
    "que_hace": "Codiseño con una cooperativa de costura rural usando fotovoz, pintura y appliqué",
    "teoria": "D",
    "enlace": "https://doi.org/10.31182/cubic.2018.1.002",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 18,
+    "palabras": 5800,
+    "metodo": "Investigación-acción participativa con métodos basados en artes (fotovoz, pintura, appliqué) y codiseño",
+    "referentes": "Manzini (diseño social), Spinuzzi, Reason y Bradbury",
+    "nota": "Informa qué pasó después: la cooperativa sigue funcionando sola años después del proyecto."
+   }
   },
   {
    "revista": "cubic",
@@ -2048,9 +2475,16 @@ window.DATOS = {
    "que_hace": "Dibujos propios de espacios imposibles para explorar relaciones sociales domésticas",
    "teoria": "A",
    "enlace": "https://doi.org/10.31182/cubic.2018.1.005",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 18,
+    "palabras": 3000,
+    "metodo": "«Ensayo pictórico»: seis dibujos propios con texto",
+    "referentes": "Foucault (el espejo heterotópico), Lefebvre (producción del espacio), Tafuri",
+    "nota": "Dice que el mecanismo para traducir relaciones sociales en dibujos se basó en Lefebvre: A se sostiene."
+   }
   },
   {
    "revista": "cubic",
@@ -2062,9 +2496,16 @@ window.DATOS = {
    "que_hace": "Experimentos propios de fermentación con residuos humanos, hechos con legos, científicos y artistas",
    "teoria": "E",
    "enlace": "https://doi.org/10.31182/cubic.2018.1.013",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 4,
+    "palabras": 800,
+    "metodo": "Nota breve de cuatro páginas sobre experimentos de fermentación con participantes",
+    "referentes": "DuPuis",
+    "nota": "Unas 800 palabras; acuña «upcrafting». Formato de reseña de proyecto."
+   }
   },
   {
    "revista": "cubic",
@@ -2076,9 +2517,16 @@ window.DATOS = {
    "que_hace": "Intervenciones espaciales propias en Nueva Delhi con una coalición local",
    "teoria": "E",
    "enlace": "https://doi.org/10.31182/cubic.2019.2.019",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 24,
+    "palabras": 5200,
+    "metodo": "Proyecto de diseño urbano con talleres comunitarios",
+    "referentes": "Sintaxis espacial (van Nes), Hayden",
+    "nota": "Concluye con una agenda: el diseñador coordina actores y propone soluciones físicas."
+   }
   },
   {
    "revista": "cubic",
@@ -2090,9 +2538,16 @@ window.DATOS = {
    "que_hace": "Prueban tubería de polietileno como encofrado flexible para concreto",
    "teoria": "E",
    "enlace": "https://doi.org/10.31182/cubic.2020.3.031",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 3500,
+    "metodo": "Investigación de diseño que alterna modelado digital y fabricación física",
+    "referentes": "Sin citas en el texto",
+    "nota": "Veinte páginas, casi todas de imágenes. E se sostiene."
+   }
   },
   {
    "revista": "cubic",
@@ -2104,9 +2559,16 @@ window.DATOS = {
    "que_hace": "Proyectos experimentales de diseño y construcción con estudiantes",
    "teoria": "E",
    "enlace": "https://doi.org/10.31182/cubic.2020.3.030",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 16,
+    "palabras": 3700,
+    "metodo": "«Declaración de posición» sobre proyectos de diseño y construcción con estudiantes",
+    "referentes": "Evans, Pallasmaa (la mano que piensa), Salter",
+    "nota": "Pone el trabajo frente a citas de arquitectos; práctica docente."
+   }
   },
   {
    "revista": "cubic",
@@ -2118,9 +2580,16 @@ window.DATOS = {
    "que_hace": "Cuenta el proceso creativo de Letters to José, narrativa híbrida física y digital",
    "teoria": "B",
    "enlace": "https://doi.org/10.31182/cubic.2020.3.032",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 6,
+    "palabras": 1800,
+    "metodo": "Reflexión breve (seis páginas) sobre el proceso de una narrativa interactiva propia",
+    "referentes": "Análisis multimodal",
+    "nota": "Unas 1700 palabras."
+   }
   },
   {
    "revista": "cubic",
@@ -2132,9 +2601,16 @@ window.DATOS = {
    "que_hace": "Mejora herramientas para conformar metal de doble curvatura con poco capital",
    "teoria": "E",
    "enlace": "https://doi.org/10.31182/cubic.2020.3.028",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Título abreviado: completar"
+   "observaciones": "Título abreviado: completar",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 7100,
+    "metodo": "Desarrollo y prueba de herramientas de conformado de metal",
+    "referentes": "Turner (vivienda autogestionada), Ayres y Sheil",
+    "nota": "Se llama a sí mismo «maker-researcher» y concluye que ceder control a otros es parte de la investigación."
+   }
   },
   {
    "revista": "cubic",
@@ -2146,9 +2622,16 @@ window.DATOS = {
    "que_hace": "Talleres y pequeñas intervenciones arquitectónicas para sostener la carpintería de una aldea",
    "teoria": "E",
    "enlace": "https://doi.org/10.31182/cubic.2020.3.027",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "No queda claro en el resumen cuánto es proyecto propio"
+   "observaciones": "No queda claro en el resumen cuánto es proyecto propio",
+   "pdf": {
+    "paginas": 12,
+    "palabras": 2900,
+    "metodo": "Relato de talleres e intervenciones en una aldea desde 2015",
+    "referentes": "Casi sin citas",
+    "nota": "E se sostiene."
+   }
   },
   {
    "revista": "cubic",
@@ -2160,9 +2643,16 @@ window.DATOS = {
    "que_hace": "Diseños especulativos propios de componentes modulares, del modelado digital a la fabricación",
    "teoria": "E",
    "enlace": "https://doi.org/10.31182/cubic.2020.3.025",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 30,
+    "palabras": 5300,
+    "metodo": "Muestra comentada de proyectos del estudio (32 figuras)",
+    "referentes": "Sin citas en el texto",
+    "nota": "Treinta páginas, sobre todo de imágenes. E se sostiene."
+   }
   },
   {
    "revista": "cubic",
@@ -2174,9 +2664,16 @@ window.DATOS = {
    "que_hace": "Piezas propias hechas a mano (tiradores de puerta) para pensar el tacto en el entorno construido",
    "teoria": "A",
    "enlace": "https://doi.org/10.31182/cubic.2020.3.022",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 20,
+    "palabras": 3000,
+    "metodo": "«Ensayo fotográfico» sobre objetos hechos a mano por su estudio",
+    "referentes": "Pallasmaa, Sennett (el artesano), Ruskin, Sheil",
+    "nota": "Veinte páginas con unas 3000 palabras."
+   }
   },
   {
    "revista": "jvad",
@@ -2244,9 +2741,16 @@ window.DATOS = {
    "que_hace": "Trabajo colaborativo sobre identidad y migración dentro de un proyecto internacional",
    "teoria": "E",
    "enlace": "https://doi.org/10.17561/rtc.extra5.5727",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 8,
+    "palabras": 1200,
+    "metodo": "Recorrido breve por un proyecto colaborativo en línea",
+    "referentes": "Psicogeografía, mencionada en nota",
+    "nota": "Unas 1100 palabras en ocho páginas. E se sostiene."
+   }
   },
   {
    "revista": "tercio",
@@ -2258,9 +2762,16 @@ window.DATOS = {
    "que_hace": "Obra digital propia a partir de la Dama de Elche",
    "teoria": "E",
    "enlace": "https://doi.org/10.17561/rtc.extra5.5769",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 24,
+    "palabras": 4700,
+    "metodo": "Se declara Investigación Basada en las Artes Visuales y a/r/tografía; obra digital propia",
+    "referentes": "Literatura de a/r/tografía e investigación artística",
+    "nota": "La conclusión informa que el proyecto se logró y qué técnicas se exploraron, sin discutir una idea."
+   }
   },
   {
    "revista": "tercio",
@@ -2272,9 +2783,16 @@ window.DATOS = {
    "que_hace": "Proyecto audiovisual y fotográfico propio sobre observación terrestre",
    "teoria": "E",
    "enlace": "https://doi.org/10.17561/rtc.extra5.5799",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 46,
+    "palabras": 1600,
+    "metodo": "Proceso de «investigación artística de código abierto»; casi todo imágenes",
+    "referentes": "Steyerl",
+    "nota": "46 páginas con unas 1500 palabras: funciona como ensayo visual."
+   }
   },
   {
    "revista": "tercio",
@@ -2286,9 +2804,16 @@ window.DATOS = {
    "que_hace": "Video propio con imágenes grabadas durante el confinamiento",
    "teoria": "E",
    "enlace": "https://doi.org/10.17561/rtc.extra5.5719",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 12,
+    "palabras": 3900,
+    "metodo": "Presenta un cortometraje propio hecho en el confinamiento",
+    "referentes": "Dos referencias",
+    "nota": "La conclusión habla de la época y del video corto, no de la obra. E se sostiene."
+   }
   },
   {
    "revista": "tercio",
@@ -2300,9 +2825,16 @@ window.DATOS = {
    "que_hace": "Proyecto propio con un instituto, una escuela de arte y una biblioteca",
    "teoria": "E",
    "enlace": "https://doi.org/10.17561/rtc.extra5.5802",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 16,
+    "palabras": 4000,
+    "metodo": "Presenta planteamiento, metodología y resultado de un proyecto de arte y educación",
+    "referentes": "Conceptos propios de trabajo: «límite/conexión»",
+    "nota": "No leí una conclusión separada."
+   }
   },
   {
    "revista": "tercio",
@@ -2314,9 +2846,16 @@ window.DATOS = {
    "que_hace": "Investigación basada en artes sobre una vida trans",
    "teoria": "D",
    "enlace": "https://doi.org/10.17561/rtc.extra6.6017",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 15,
+    "palabras": 5600,
+    "metodo": "Investigación Basada en Artes con estudio de caso: ensayos visuales y audiovisuales sobre una persona",
+    "referentes": "Literatura de investigación basada en artes",
+    "nota": "La conclusión se limita a decir que «se confirman los objetivos»: sirve en el taller como ejemplo de cierre débil."
+   }
   },
   {
    "revista": "tercio",
@@ -2328,9 +2867,16 @@ window.DATOS = {
    "que_hace": "Proyecto propio con escolares de primaria a partir de un libro de Ruscha",
    "teoria": "E",
    "enlace": "https://doi.org/10.17561/rtc.extra6.6514",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 14,
+    "palabras": 1200,
+    "metodo": "A/r/tografía con escolares a partir de un libro de artista",
+    "referentes": "Ruscha como referente",
+    "nota": "Unas 1100 palabras en 14 páginas; predomina la imagen."
+   }
   },
   {
    "revista": "tercio",
@@ -2342,9 +2888,16 @@ window.DATOS = {
    "que_hace": "Experiencia artístico-educativa de retratos con 109 estudiantes",
    "teoria": "E",
    "enlace": "https://doi.org/10.17561/rtc.extra8.5708",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Docencia"
+   "observaciones": "Docencia",
+   "pdf": {
+    "paginas": 21,
+    "palabras": 5400,
+    "metodo": "Investigación educativa basada en las artes: retratos hechos por 109 estudiantes",
+    "referentes": "Estudios de género y enfoque interseccional; Ewald, Wex",
+    "nota": "La conclusión sí discute una idea (el retrato frente al binarismo). Práctica docente."
+   }
   },
   {
    "revista": "tercio",
@@ -2384,9 +2937,16 @@ window.DATOS = {
    "que_hace": "Película participativa propia (2022-2023) con personas mayores; estudios de memoria",
    "teoria": "C",
    "enlace": "https://doi.org/10.17561/rtc.29.9803",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 14,
+    "palabras": 5900,
+    "metodo": "Se declara investigación artística basada en la práctica; mediación artística y video participativo con talleres y entrevistas",
+    "referentes": "Estudios de memoria (Radstone)",
+    "nota": "La conclusión defiende llevar la experiencia práctica al discurso académico. C se sostiene."
+   }
   },
   {
    "revista": "calle14",
@@ -2398,9 +2958,16 @@ window.DATOS = {
    "que_hace": "El autor es el artista de la performance (2022); combina etnografía, autoetnografía y arte relacional",
    "teoria": "D",
    "enlace": "https://doi.org/10.14483/21450706.22014",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 13,
+    "palabras": 4700,
+    "metodo": "Performance propia; etnografía, autoetnografía y arte relacional",
+    "referentes": "Lotman, Pollock",
+    "nota": "Ejemplo colombiano de performance con comunidad."
+   }
   },
   {
    "revista": "calle14",
@@ -2412,9 +2979,16 @@ window.DATOS = {
    "que_hace": "Documenta el proceso de investigación-creación de una serie documental propia; las danzas son de otros maestros",
    "teoria": "D",
    "enlace": "https://doi.org/10.14483/21450706.21167",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Práctica propia solo en parte"
+   "observaciones": "Práctica propia solo en parte",
+   "pdf": {
+    "paginas": 22,
+    "palabras": 10500,
+    "metodo": "Investigación-creación (15 menciones) con sistematización de entrevistas para una serie documental",
+    "referentes": "Literatura sobre danza folclórica e identidad",
+    "nota": "Usa el término «investigación-creación» como nombre del método."
+   }
   },
   {
    "revista": "jill",
@@ -2538,9 +3112,16 @@ window.DATOS = {
    "que_hace": "Proyecto propio: tres platos hechos con restos de alfarería hallados en campos, como crítica a la agricultura industrial",
    "teoria": "E",
    "enlace": "https://doi.org/10.6018/reapi.506281",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Título abreviado: completar"
+   "observaciones": "Título abreviado: completar",
+   "pdf": {
+    "paginas": 21,
+    "palabras": 8500,
+    "metodo": "Proyecto cerámico propio; menciona a/r/tografía e investigación artística",
+    "referentes": "Irwin (a/r/tografía)",
+    "nota": "Las conclusiones hablan de «reflexión filosófica sobre los materiales», pero sin nombrar autores."
+   }
   },
   {
    "revista": "reapi",
@@ -2552,9 +3133,16 @@ window.DATOS = {
    "que_hace": "Describen su trabajo de codiseño desde 2016 con un barrio de Tenerife; investigación-acción participativa",
    "teoria": "D",
    "enlace": "https://doi.org/10.6018/reapi.506211",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": "Título abreviado: completar"
+   "observaciones": "Título abreviado: completar",
+   "pdf": {
+    "paginas": 22,
+    "palabras": 7400,
+    "metodo": "Investigación-acción participativa y codiseño con un barrio desde 2016",
+    "referentes": "Manzini, Bourriaud, Whyte",
+    "nota": "Las conclusiones enumeran logros del proceso en lista. D se sostiene."
+   }
   },
   {
    "revista": "reapi",
@@ -2566,9 +3154,16 @@ window.DATOS = {
    "que_hace": "Incluye dos acciones propias que examinan la vestimenta como reparación simbólica de la memoria",
    "teoria": "C",
    "enlace": "https://doi.org/10.6018/reapi.484761",
-   "lectura": "R",
+   "lectura": "P",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf": {
+    "paginas": 23,
+    "palabras": 10000,
+    "metodo": "Repaso de obras históricas de performance más dos acciones propias",
+    "referentes": "Ricoeur (memoria), Barthes (sistema de la moda)",
+    "nota": "La obra propia ocupa una parte menor; C se sostiene."
+   }
   },
   {
    "revista": "ars",

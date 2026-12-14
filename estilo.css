@@ -119,3 +119,10 @@ td, th { text-align: left; padding: .35rem .9rem .35rem 0; border-bottom: 1px so
 .fuentes { font-size: .82rem; color: var(--gris); }
 @media (max-width: 700px) { .tabla-ficha th, .tabla-ficha td { display: block; width: auto; border: 0; padding-bottom: 0; } .tabla-ficha td { padding-bottom: .5rem; border-bottom: 1px solid var(--linea); } }
 .tN { background: #c9c9c9; color: #1a1a1a !important; }
+
+/* Datos sacados de la lectura del PDF */
+.m-parcial { color: var(--verde); border-color: var(--verde); font-weight: 600; }
+.articulo dl.pdf { margin: .5rem 0 .2rem; padding: .5rem .7rem; border-left: 3px solid var(--verde); background: #fff; display: grid; grid-template-columns: 11rem 1fr; gap: .2rem .8rem; font-size: .9rem; }
+.articulo dl.pdf dt { color: var(--gris); }
+.articulo dl.pdf dd { margin: 0; }
+@media (max-width: 640px) { .articulo dl.pdf { grid-template-columns: 1fr; } .articulo dl.pdf dt { margin-top: .3rem; } }

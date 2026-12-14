@@ -21,6 +21,7 @@ TEORIA = {
     "N": "Sin clasificar: el texto no tiene resumen",
 }
 LECTURA = {"R": "Solo el resumen, con lectura automatizada", "C": "Texto completo leído",
+           "P": "Resumen, método y cierre leídos en el PDF",
            "T": "Solo título y sección: no tiene resumen"}
 ACCESO = {"A": "Abierto", "P": "De pago"}
 
@@ -69,6 +70,22 @@ nombres = {r["id"]: r["nombre"] for r in revistas}
 for a in articulos:
     a["anio"] = int(a["anio"])
 
+# Datos sacados de leer los PDF (resumen, método y cierre). Se enlazan por título.
+lecturas = {x["titulo"]: x for x in leer("lecturas.psv")}
+titulos = {a["titulo"] for a in articulos}
+assert set(lecturas) <= titulos, set(lecturas) - titulos
+for a in articulos:
+    x = lecturas.get(a["titulo"])
+    assert (x is not None) == (a["lectura"] == "P") or a["lectura"] == "C", a["titulo"]
+    if x:
+        a["pdf"] = {
+            "paginas": int(x["paginas"]) if x["paginas"] else None,
+            "palabras": int(x["palabras"]),
+            "metodo": x["metodo"],
+            "referentes": x["referentes"],
+            "nota": x["nota"],
+        }
+
 datos = {
     "fecha": "14 de diciembre de 2026",
     "teoria": TEORIA,
@@ -89,11 +106,16 @@ escribir_csv(
     RAIZ / "datos" / "articulos.csv",
     [
         {
-            **a,
+            **{k: v for k, v in a.items() if k != "pdf"},
             "revista": nombres[a["revista"]],
             "teoria": f'{a["teoria"]}. {TEORIA[a["teoria"]]}',
             "lectura": LECTURA[a["lectura"]],
             "acceso": ACCESO[a["acceso"]],
+            "pdf_paginas": (a.get("pdf") or {}).get("paginas") or "",
+            "pdf_palabras_aprox": (a.get("pdf") or {}).get("palabras", ""),
+            "metodo_declarado": (a.get("pdf") or {}).get("metodo", ""),
+            "autores_y_conceptos": (a.get("pdf") or {}).get("referentes", ""),
+            "nota_de_lectura": (a.get("pdf") or {}).get("nota", ""),
         }
         for a in articulos
     ],
