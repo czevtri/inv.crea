@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+"""Genera datos/revistas.csv, datos/articulos.csv y datos/datos.js
+a partir de los archivos de datos/fuente/ (campos separados por «|»).
+
+Uso:  python3 herramientas/generar_datos.py
+"""
+import csv
+import json
+from collections import Counter
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+FUENTE = RAIZ / "datos" / "fuente"
+
+TEORIA = {
+    "A": "Un concepto orienta decisiones del hacer",
+    "B": "Concepto o método propuesto desde la práctica",
+    "C": "Marco para leer lo ya hecho",
+    "D": "Método tomado de otra disciplina",
+    "E": "Sin marco teórico explícito",
+}
+LECTURA = {"R": "Solo el resumen, con lectura automatizada", "C": "Texto completo leído"}
+ACCESO = {"A": "Abierto", "P": "De pago"}
+
+
+def leer(nombre):
+    lineas = (FUENTE / nombre).read_text(encoding="utf-8").splitlines()
+    campos = lineas[0].split("|")
+    filas = []
+    for n, linea in enumerate(lineas[1:], start=2):
+        if not linea.strip():
+            continue
+        partes = linea.split("|")
+        assert len(partes) == len(campos), f"{nombre}, línea {n}: {len(partes)} campos"
+        filas.append(dict(zip(campos, partes)))
+    return filas
+
+
+def escribir_csv(ruta, filas):
+    with open(ruta, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(filas[0].keys()))
+        w.writeheader()
+        w.writerows(filas)
+
+
+revistas = leer("revistas.psv")
+articulos = leer("articulos.psv")
+
+ids = {r["id"] for r in revistas}
+cuenta = Counter(a["revista"] for a in articulos)
+for a in articulos:
+    assert a["revista"] in ids, a["revista"]
+    assert a["teoria"] in TEORIA and a["lectura"] in LECTURA and a["acceso"] in ACCESO
+for r in revistas:
+    r["ejemplos"] = int(r["ejemplos"])
+    assert cuenta[r["id"]] == r["ejemplos"], (r["id"], cuenta[r["id"]], r["ejemplos"])
+    r["idiomas_cod"] = r["idiomas_cod"].split(",")
+
+nombres = {r["id"]: r["nombre"] for r in revistas}
+for a in articulos:
+    a["anio"] = int(a["anio"])
+
+datos = {
+    "fecha": "14 de diciembre de 2026",
+    "teoria": TEORIA,
+    "revistas": revistas,
+    "articulos": articulos,
+}
+(RAIZ / "datos" / "datos.js").write_text(
+    "// Archivo generado por herramientas/generar_datos.py. No editar a mano.\n"
+    "window.DATOS = " + json.dumps(datos, ensure_ascii=False, indent=1) + ";\n",
+    encoding="utf-8",
+)
+
+escribir_csv(
+    RAIZ / "datos" / "revistas.csv",
+    [{**r, "idiomas_cod": ",".join(r["idiomas_cod"])} for r in revistas],
+)
+escribir_csv(
+    RAIZ / "datos" / "articulos.csv",
+    [
+        {
+            **a,
+            "revista": nombres[a["revista"]],
+            "teoria": f'{a["teoria"]}. {TEORIA[a["teoria"]]}',
+            "lectura": LECTURA[a["lectura"]],
+            "acceso": ACCESO[a["acceso"]],
+        }
+        for a in articulos
+    ],
+)
+print(f"{len(revistas)} revistas, {len(articulos)} artículos")
+print("Teoría:", dict(sorted(Counter(a["teoria"] for a in articulos).items())))

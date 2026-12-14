@@ -1,0 +1,31 @@
+# Revistas que reciben investigación-creación
+
+Visualizador para el taller de investigación-creación de la Facultad de Arte y Diseño de la PUCP. Muestra 17 revistas indexadas de arte y diseño y 118 artículos de ejemplo en los que los autores parten de su propia obra, oficio o proyecto.
+
+## Cómo abrirlo
+
+Abre `index.html` en un navegador. No necesita servidor ni conexión. También se puede publicar con GitHub Pages desde la raíz del repositorio.
+
+## Qué muestra
+
+- **Revistas**: las 17 revistas con filtros por índice, acceso, idioma, especialidad y por si la revista declara que recibe investigación-creación o si eso se infiere de lo que publica.
+- **Ficha de cada revista**: evidencia de respaldo, indexación, acceso, reparos y sus artículos de ejemplo.
+- **Artículos de ejemplo**: los 118 artículos con filtros por cómo entra la teoría (A a E), acceso, idioma y qué se leyó.
+- **Cómo leer estos datos**: criterios y límites.
+
+## Límites de los datos
+
+- Casi todos los artículos se clasificaron leyendo solo el resumen, con lectura automatizada. Solo Graham (2017), Sarkar (2022) y Bracey (2026) se leyeron completos.
+- «Inferido» es una lectura nuestra de lo que la revista publica, no una política declarada por la revista.
+- Algunos registros están incompletos (falta DOI, autor o el título está abreviado). La nota de cada artículo lo indica.
+- Datos al 14 de diciembre de 2026.
+
+## Cómo actualizar los datos
+
+Los datos se copiaron de las hojas de cálculo del taller y viven en `datos/fuente/` (un registro por línea, campos separados por `|`). Después de editarlos:
+
+```
+python3 herramientas/generar_datos.py
+```
+
+Eso regenera `datos/datos.js` (lo que lee el sitio) y las copias `datos/revistas.csv` y `datos/articulos.csv`. El script falla si el número de artículos de una revista no coincide con el declarado.
