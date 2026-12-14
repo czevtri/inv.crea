@@ -1401,12 +1401,12 @@ window.DATOS = {
    "titulo": "From Dirca to design: printmaking with leatherwood (Dirca mexicana) bark paper",
    "idioma": "EN",
    "medio": "Grabado y papel hecho a mano",
-   "que_hace": "Prueba un material nuevo y evalúa cómo responde a la impresión y al plegado",
+   "que_hace": "Hacen papel a mano con la corteza de un arbusto norteamericano y piden a grabadores y artistas de origami que lo prueben y lo comparen con papel japonés",
    "teoria": "E",
    "enlace": "https://doi.org/10.1080/14702029.2021.1981633",
-   "lectura": "R",
+   "lectura": "C",
    "acceso": "P",
-   "observaciones": "Muestra que una investigación de taller se publica sin gran aparato teórico. PDF en la carpeta Artículos del taller"
+   "observaciones": "Escrito como artículo científico (materiales y métodos, resultados), sin teoría del arte: muestra que una investigación de taller se publica así. Casi todas las estampas son de artistas invitados. PDF en la carpeta Artículos del taller"
   },
   {
    "revista": "jvap",
@@ -1429,12 +1429,12 @@ window.DATOS = {
    "titulo": "Good form: visual and textual notes on an archive activation",
    "idioma": "EN",
    "medio": "Fotografía y archivo",
-   "que_hace": "Explica cómo intervino fotos de archivo de 1934",
+   "que_hace": "Reencuadra tres fotos coloniales de 1934, tomadas en Sierra Leona, con imágenes propias y trabajo con gente del lugar; una idea de Rancière le sirve para definir su práctica como método",
    "teoria": "A",
    "enlace": "https://doi.org/10.1080/14702029.2023.2170074",
-   "lectura": "R",
+   "lectura": "C",
    "acceso": "P",
-   "observaciones": "Formato breve. PDF en la carpeta Artículos del taller"
+   "observaciones": "Formato breve: notas e imágenes, con cuatro referencias. Las decisiones concretas (dar color, buscar sonido) las dispara un interlocutor, no el concepto. Acuña términos propios («good forms»). PDF en la carpeta Artículos del taller"
   },
   {
    "revista": "jvap",
@@ -1443,12 +1443,12 @@ window.DATOS = {
    "titulo": "Earthly Observatory: situated knowledges and curating in the Anthropocene",
    "idioma": "EN",
    "medio": "Curaduría",
-   "que_hace": "Un concepto de Haraway organiza los cinco ejes de la exposición que curaron",
+   "que_hace": "Un concepto de Haraway (saberes situados) organiza los cinco ejes de la exposición que curaron y varias decisiones: qué mostrar, cómo tratar lo vivo, poner objetos no artísticos junto a las obras",
    "teoria": "A",
    "enlace": "https://doi.org/10.1080/14702029.2024.2417553",
-   "lectura": "R",
+   "lectura": "C",
    "acceso": "P",
-   "observaciones": "Curaduría escrita como investigación. PDF en la carpeta Artículos del taller"
+   "observaciones": "Curaduría propia con obra de 30 artistas, contada después de la exposición. PDF en la carpeta Artículos del taller"
   },
   {
    "revista": "jvap",
@@ -1457,12 +1457,12 @@ window.DATOS = {
    "titulo": "Painting matters: new materialism and new knowledge",
    "idioma": "EN",
    "medio": "Pintura",
-   "que_hace": "Dos proyectos de investigación-creación definen el acto de pintar como ensamblaje; escrito a dos voces",
+   "que_hace": "El nuevo materialismo las lleva a dejar la abstracción geométrica planificada: una abre zonas de gesto improvisado y la otra incorpora hilos y gesto repetitivo; definen el acto de pintar como ensamblaje",
    "teoria": "A",
    "enlace": "https://doi.org/10.1080/14702029.2024.2376788",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": "Modelo general del grupo; tiene algo de relato retrospectivo. PDF en la carpeta Artículos del taller"
+   "lectura": "C",
+   "acceso": "A",
+   "observaciones": "Modelo general del grupo, con un reparo: la mayor parte del texto expone teoría y las decisiones de taller ocupan poco. Usa el término «research-creation». Este artículo es de acceso abierto. PDF en la carpeta Artículos del taller"
   },
   {
    "revista": "jvap",
