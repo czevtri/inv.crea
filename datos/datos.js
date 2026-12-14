@@ -6,7 +6,8 @@ window.DATOS = {
   "B": "Concepto o método propuesto desde la práctica",
   "C": "Marco para leer lo ya hecho",
   "D": "Método tomado de otra disciplina",
-  "E": "Sin marco teórico explícito"
+  "E": "Sin marco teórico explícito",
+  "N": "Sin clasificar: el texto no tiene resumen"
  },
  "revistas": [
   {
@@ -853,6 +854,64 @@ window.DATOS = {
      [
       "Envíos",
       "https://revistas.um.es/reapi/about/submissions"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ars",
+   "nombre": "ARS (São Paulo)",
+   "corto": "ARS",
+   "editor": "Programa de Pós-Graduação em Artes Visuais, ECA, Universidade de São Paulo, Brasil",
+   "especialidad": "Artes visuales; historia, teoría y crítica de arte",
+   "area": "artes",
+   "indice": "Scopus",
+   "indice_detalle": "Scopus, cobertura 2019-2025 según Scimago (consultado el 14-12-2026)",
+   "recibe": "Inferido",
+   "evidencia": "Tiene una sección fija de «Ensaios Visuais», hechos por artistas para la revista, y dice recibir colaboraciones de artistas. Su alcance prioriza historia, teoría y crítica",
+   "acceso": "Abierta",
+   "acceso_detalle": "Abierta",
+   "idiomas": "Portugués, inglés, español y francés",
+   "idiomas_cod": [
+    "pt",
+    "en",
+    "es",
+    "otros"
+   ],
+   "observaciones": "Los ensayos visuales no tienen resumen, así que no se pudo clasificar cómo entra la teoría. La mayor parte de sus artículos es historia y crítica de arte. Se revisaron 12 números de 2020 a 2026",
+   "ejemplos": 12,
+   "ficha": {
+    "alcance": "Revista del posgrado en Artes Visuales de la USP. Publica trabajo sobre arte contemporáneo hecho dentro y fuera de la universidad, valora la teoría y la historia del arte y prioriza material original e inédito. Dice que cerca del 80 % de sus artículos y ensayos visuales viene de investigaciones nuevas de posgrado.",
+    "cita": "os ensaios visuais especialmente concebidos para a revista",
+    "tipos": "Artículo original, ensayo, entrevista y traducción. En cada número revisado hay además una sección «Ensaios Visuais», aunque las normas de envío no la describen.",
+    "extension": "Artículos: entre 4000 y 10 000 palabras, sin título, resúmenes ni referencias. Traducciones: hasta 9000. Resumen de 120 palabras como máximo.",
+    "idioma_envio": "Portugués, inglés, español y francés.",
+    "periodicidad": "Anual, en publicación continua. Hasta 2023 publicaba tres números al año.",
+    "costos": null,
+    "revision": "Filtro editorial y luego evaluación ciega por pares. No indica plazos.",
+    "no_textual": "Sí: publica ensayos visuales de artistas en una sección propia. En los artículos, hasta 10 imágenes, de preferencia en color, a 300 dpi como mínimo, en JPEG, TIFF o PNG.",
+    "editorial": "Programa de Pós-Graduação em Artes Visuais, Escola de Comunicações e Artes, Universidade de São Paulo, Brasil",
+    "issn": "1678-5320 (impreso), 2178-0447 (en línea)",
+    "scimago": {
+     "cuartil": "Q4 en Artes visuales y escénicas (2025)",
+     "sjr": "0,100",
+     "cobertura": "2019-2025",
+     "url": "https://www.scimagojr.com/journalsearch.php?q=21101174185&tip=sid&clean=0"
+    },
+    "aviso": null,
+    "no_verificado": "Las páginas leídas no hablan de costos para el autor ni explican cómo se envía o se evalúa un ensayo visual.",
+    "fuentes": [
+     [
+      "Acerca de la revista",
+      "https://www.revistas.usp.br/ars/about"
+     ],
+     [
+      "Envíos",
+      "https://www.revistas.usp.br/ars/about/submissions"
+     ],
+     [
+      "Archivo de números",
+      "https://www.revistas.usp.br/ars/issue/archive"
      ]
     ]
    }
@@ -2510,6 +2569,174 @@ window.DATOS = {
    "lectura": "R",
    "acceso": "A",
    "observaciones": ""
+  },
+  {
+   "revista": "ars",
+   "autores": "Montanari, M. da R.; Sordi, C.",
+   "anio": 2023,
+   "titulo": "Processos de criação em arte generativa como metodologia de atravessamento: pesquisa colaborativa transdisciplinar com comunidades Guarani e Kaiowá",
+   "idioma": "PT",
+   "medio": "Arte generativa; realidad virtual",
+   "que_hace": "Discuten sus propios experimentos de arte generativa en realidad virtual, hechos con comunidades Guarani y Kaiowá, y proponen la creación artística como método de investigación colaborativa; usan la noción de cosmotécnica",
+   "teoria": "B",
+   "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2023.207142",
+   "lectura": "R",
+   "acceso": "A",
+   "observaciones": "Proyecto colectivo"
+  },
+  {
+   "revista": "ars",
+   "autores": "Basbaum, R.",
+   "anio": 2025,
+   "titulo": "Em duplo eixo: entre a sensação e o conceito",
+   "idioma": "PT",
+   "medio": "Ensayo de artista",
+   "que_hace": "Ordena problemas de la crítica y la teoría del arte desde su posición de artista y desde las relaciones materiales del hacer",
+   "teoria": "C",
+   "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2025.235214",
+   "lectura": "R",
+   "acceso": "A",
+   "observaciones": "Práctica propia solo en parte: es sobre todo un ensayo sobre la crítica"
+  },
+  {
+   "revista": "ars",
+   "autores": "Musa, J. L.; Jardim, E. C.",
+   "anio": 2025,
+   "titulo": "Sem título",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2025.242080",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Abrir antes de usar"
+  },
+  {
+   "revista": "ars",
+   "autores": "Basbaum, R.",
+   "anio": 2025,
+   "titulo": "É a questão, é questão ou não?",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://revistas.usp.br/ars/pt_BR/article/view/242087",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Solo visto en el índice del número"
+  },
+  {
+   "revista": "ars",
+   "autores": "Jandir Jr",
+   "anio": 2024,
+   "titulo": "Carta à n-1 edições",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://revistas.usp.br/ars/pt_BR/article/view/232944",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Solo visto en el índice del número"
+  },
+  {
+   "revista": "ars",
+   "autores": "Lacaz, G.",
+   "anio": 2023,
+   "titulo": "Pequenas grandes ações",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2023.215347",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Abrir antes de usar"
+  },
+  {
+   "revista": "ars",
+   "autores": "Gouveia, J.",
+   "anio": 2022,
+   "titulo": "Coisinhas",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://revistas.usp.br/ars/pt_BR/article/view/194214",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Solo visto en el índice del número"
+  },
+  {
+   "revista": "ars",
+   "autores": "Perrone, A.",
+   "anio": 2022,
+   "titulo": "Pomar dos ossos",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2022.197146",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Abrir antes de usar"
+  },
+  {
+   "revista": "ars",
+   "autores": "Coelho, A. L.",
+   "anio": 2021,
+   "titulo": "Estão mais perto do que parecem",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://revistas.usp.br/ars/pt_BR/article/view/186218",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Solo visto en el índice del número"
+  },
+  {
+   "revista": "ars",
+   "autores": "Soato, C.",
+   "anio": 2021,
+   "titulo": "Arregaça: uma possível fuleragem pictórica",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2021.185230",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Abrir antes de usar"
+  },
+  {
+   "revista": "ars",
+   "autores": "Linnemann, A.",
+   "anio": 2020,
+   "titulo": ": Invertida, cortada, dobrada",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2020.180481",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Abrir antes de usar"
+  },
+  {
+   "revista": "ars",
+   "autores": "van Langendonck, A.",
+   "anio": 2020,
+   "titulo": "margem",
+   "idioma": "PT",
+   "medio": "Ensayo visual",
+   "que_hace": "Ensayo visual de artista hecho para la revista, en su sección «Ensaios Visuais»",
+   "teoria": "N",
+   "enlace": "https://revistas.usp.br/ars/pt_BR/article/view/174321",
+   "lectura": "T",
+   "acceso": "A",
+   "observaciones": "Sin resumen. Solo visto en el índice del número"
   }
  ]
 };

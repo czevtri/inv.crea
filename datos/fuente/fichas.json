@@ -12,10 +12,24 @@
   "no_textual": "Sí. Ensayo audiovisual en MP4 (H264), máximo 15 minutos y 500 MB. Tras la aceptación, el autor entrega una versión imprimible con unos 20 fotogramas.",
   "editorial": "Universidade Católica Portuguesa",
   "issn": "1646-9798 (impreso), 2183-0088 (en línea)",
-  "scimago": {"cuartil": "Q3 en Artes visuales y escénicas (2025); Q4 en otras cuatro categorías", "sjr": "0,107", "cobertura": "2016-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21100788880&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q3 en Artes visuales y escénicas (2025); Q4 en otras cuatro categorías",
+   "sjr": "0,107",
+   "cobertura": "2016-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21100788880&tip=sid&clean=0"
+  },
   "aviso": "Al 14-12-2026 la página dice que no recibe envíos espontáneos de artículos; mantiene una convocatoria permanente para ensayos audiovisuales.",
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://journals.ucp.pt/index.php/jsta/about"], ["Envíos", "https://journals.ucp.pt/index.php/jsta/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://journals.ucp.pt/index.php/jsta/about"
+   ],
+   [
+    "Envíos",
+    "https://journals.ucp.pt/index.php/jsta/about/submissions"
+   ]
+  ]
  },
  "conv": {
   "alcance": "Foro internacional para investigadores, académicos y practicantes de diseño, artes visuales y música. Recibe investigación teórica, metodológica, empírica y basada en la práctica.",
@@ -29,10 +43,24 @@
   "no_textual": "Solo imágenes dentro del artículo: PNG a 150 dpi, incluidas en el Word y también como archivos aparte. No menciona video ni ensayo visual.",
   "editorial": "Instituto Politécnico de Castelo Branco, Portugal",
   "issn": "2184-0180 (impreso), 1646-9054 (en línea)",
-  "scimago": {"cuartil": "Q3 en Artes y humanidades, misceláneas (2025)", "sjr": "0,129", "cobertura": "2022-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21101169016&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q3 en Artes y humanidades, misceláneas (2025)",
+   "sjr": "0,129",
+   "cobertura": "2022-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101169016&tip=sid&clean=0"
+  },
   "aviso": null,
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://convergencias.ipcb.pt/index.php/convergences/about"], ["Envíos", "https://convergencias.ipcb.pt/index.php/convergences/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://convergencias.ipcb.pt/index.php/convergences/about"
+   ],
+   [
+    "Envíos",
+    "https://convergencias.ipcb.pt/index.php/convergences/about/submissions"
+   ]
+  ]
  },
  "form": {
   "alcance": "Investigación en diseño y educación en diseño, desde una idea amplia del diseño que une arte y oficio. Quiere ser el principal foro nórdico de investigación en diseño y didáctica del diseño.",
@@ -46,10 +74,24 @@
   "no_textual": "Figuras e ilustraciones dentro del texto, cada una con texto alternativo. Admite archivos complementarios. No menciona video ni ensayo visual.",
   "editorial": "OsloMet (la gestiona la biblioteca universitaria), Noruega",
   "issn": "1890-9515 (en línea)",
-  "scimago": {"cuartil": "Q2 en Artes visuales y escénicas (2025); Q3 en Estudios urbanos", "sjr": "0,164", "cobertura": "2018-2026", "url": "https://www.scimagojr.com/journalsearch.php?q=21100881003&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q2 en Artes visuales y escénicas (2025); Q3 en Estudios urbanos",
+   "sjr": "0,164",
+   "cobertura": "2018-2026",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21100881003&tip=sid&clean=0"
+  },
   "aviso": null,
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://journals.oslomet.no/index.php/formakademisk/about"], ["Envíos", "https://journals.oslomet.no/index.php/formakademisk/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://journals.oslomet.no/index.php/formakademisk/about"
+   ],
+   [
+    "Envíos",
+    "https://journals.oslomet.no/index.php/formakademisk/about/submissions"
+   ]
+  ]
  },
  "craft": {
   "alcance": "Revista arbitrada que promueve la práctica y la teoría de la artesanía contemporánea mediante la investigación. Abarca materiales, procesos, métodos, conceptos, estética y enseñanza en las artes aplicadas y los oficios.",
@@ -63,10 +105,20 @@
   "no_textual": null,
   "editorial": "Intellect, Reino Unido",
   "issn": "2040-4689 (impreso), 2040-4697 (en línea)",
-  "scimago": {"cuartil": "Q2 en Artes visuales y escénicas (2025)", "sjr": "0,157", "cobertura": "2014-2026", "url": "https://www.scimagojr.com/journalsearch.php?q=19700201036&tip=sid"},
+  "scimago": {
+   "cuartil": "Q2 en Artes visuales y escénicas (2025)",
+   "sjr": "0,157",
+   "cobertura": "2014-2026",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=19700201036&tip=sid"
+  },
   "aviso": null,
   "no_verificado": "Tipos de contribución, extensión e imágenes están en un PDF de normas para autores que no se pudo leer. La página no dice si ofrece acceso abierto ni cuánto cuesta.",
-  "fuentes": [["Página de la revista", "https://www.intellectbooks.com/craft-research"]]
+  "fuentes": [
+   [
+    "Página de la revista",
+    "https://www.intellectbooks.com/craft-research"
+   ]
+  ]
  },
  "jcp": {
   "alcance": "Publica investigación arbitrada, en especial la que sale de trabajo basado en la práctica, junto con escritura nueva y ensayos visuales. Trata la pintura en sentido amplio, como contexto de discusión. Cada número combina un tema con convocatoria abierta.",
@@ -80,10 +132,20 @@
   "no_textual": "Sí: el ensayo visual figura entre sus tipos de contribución. Los requisitos están en un PDF de normas que no se pudo leer.",
   "editorial": "Intellect, Reino Unido",
   "issn": "2052-6695 (impreso), 2052-6709 (en línea)",
-  "scimago": {"cuartil": "Q4 en Artes visuales y escénicas (2025)", "sjr": "0,101", "cobertura": "2019-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21100936534&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q4 en Artes visuales y escénicas (2025)",
+   "sjr": "0,101",
+   "cobertura": "2019-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21100936534&tip=sid&clean=0"
+  },
   "aviso": null,
   "no_verificado": "Extensión y requisitos de imagen están en un PDF de normas que no se pudo leer. La página no dice si ofrece acceso abierto ni cuánto cuesta.",
-  "fuentes": [["Página de la revista", "https://www.intellectbooks.com/journal-of-contemporary-painting"]]
+  "fuentes": [
+   [
+    "Página de la revista",
+    "https://www.intellectbooks.com/journal-of-contemporary-painting"
+   ]
+  ]
  },
  "jvap": {
   "alcance": null,
@@ -97,10 +159,20 @@
   "no_textual": null,
   "editorial": "Routledge (Taylor & Francis), Reino Unido",
   "issn": "1470-2029 (impreso), 1758-9185 (en línea)",
-  "scimago": {"cuartil": "Q1 en Artes visuales y escénicas (2025)", "sjr": "0,223", "cobertura": "2001-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=6000153092&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q1 en Artes visuales y escénicas (2025)",
+   "sjr": "0,223",
+   "cobertura": "2001-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=6000153092&tip=sid&clean=0"
+  },
   "aviso": null,
   "no_verificado": "El sitio de Taylor & Francis no se dejó leer: enfoque y alcance, tipos de contribución, extensión, periodicidad y costos quedan sin verificar. Solo se confirmaron los datos de Scimago.",
-  "fuentes": [["Página de la revista (no se pudo leer)", "https://www.tandfonline.com/journals/rjvp20"]]
+  "fuentes": [
+   [
+    "Página de la revista (no se pudo leer)",
+    "https://www.tandfonline.com/journals/rjvp20"
+   ]
+  ]
  },
  "draw": {
   "alcance": "Difunde investigación sobre dibujo centrada en la práctica contemporánea y su teoría. Trata el dibujo como disciplina propia en arte, arquitectura, diseño y ciencia, e incluye trabajo tradicional y experimental.",
@@ -114,10 +186,20 @@
   "no_textual": "Fija cuántas imágenes admite cada tipo de contribución. El «dibujo destacado» es una pieza breve centrada en la imagen.",
   "editorial": "Intellect, Reino Unido",
   "issn": "2057-0384 (impreso), 2057-0392 (en línea)",
-  "scimago": {"cuartil": "Q3 en Artes visuales y escénicas (2025)", "sjr": "0,114", "cobertura": "2019-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21101039667&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q3 en Artes visuales y escénicas (2025)",
+   "sjr": "0,114",
+   "cobertura": "2019-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101039667&tip=sid&clean=0"
+  },
   "aviso": "Solo acepta textos enviados a sus convocatorias temáticas; no recibe envíos de tema libre.",
   "no_verificado": "La página no dice si ofrece acceso abierto ni cuánto cuesta.",
-  "fuentes": [["Página de la revista", "https://www.intellectbooks.com/drawing-research-theory-practice"]]
+  "fuentes": [
+   [
+    "Página de la revista",
+    "https://www.intellectbooks.com/drawing-research-theory-practice"
+   ]
+  ]
  },
  "disena": {
   "alcance": "Promueve la investigación en todas las áreas del diseño, con atención al examen crítico de métodos, herramientas y prácticas de investigación y de proyecto. Valora el pensamiento latinoamericano y los enfoques etnográficos, decoloniales, feministas y de estudios de ciencia y tecnología. Dice promover la experimentación textual.",
@@ -131,10 +213,24 @@
   "no_textual": "Sí. La sección «más que textual» recibe contribuciones visuales, acompañadas de un texto con resumen y referencias en APA 7.",
   "editorial": "Escuela de Diseño, Pontificia Universidad Católica de Chile",
   "issn": "0718-8447 (impreso), 2452-4298 (en línea)",
-  "scimago": {"cuartil": "Q2 en Artes y humanidades, misceláneas (2025); Q3 en otras tres categorías", "sjr": "0,237", "cobertura": "2019-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21101142418&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q2 en Artes y humanidades, misceláneas (2025); Q3 en otras tres categorías",
+   "sjr": "0,237",
+   "cobertura": "2019-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101142418&tip=sid&clean=0"
+  },
   "aviso": "Los artículos de investigación responden al tema de cada número.",
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://revistadisena.uc.cl/index.php/Disena/about"], ["Envíos", "https://revistadisena.uc.cl/index.php/Disena/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://revistadisena.uc.cl/index.php/Disena/about"
+   ],
+   [
+    "Envíos",
+    "https://revistadisena.uc.cl/index.php/Disena/about/submissions"
+   ]
+  ]
  },
  "mavae": {
   "alcance": "Busca impulsar la investigación, la reflexión y la crítica sobre las expresiones artísticas, entendidas como espacios de pensamiento, creación y diálogo entre métodos y perspectivas diversas.",
@@ -148,10 +244,24 @@
   "no_textual": "Material gráfico en TIF o JPG a 300 dpi como mínimo, en archivos aparte. Hasta 14 elementos entre tablas, figuras y gráficos. No menciona video ni ensayo visual.",
   "editorial": "Facultad de Artes, Pontificia Universidad Javeriana, Colombia",
   "issn": "1794-6670, 2215-9959 (según Scimago; la página consultada no los da)",
-  "scimago": {"cuartil": "Q3 en Artes visuales y escénicas y en Música (2025); Q4 en Lingüística y lenguaje", "sjr": "0,113", "cobertura": "2012-2026", "url": "https://www.scimagojr.com/journalsearch.php?q=21100203943&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q3 en Artes visuales y escénicas y en Música (2025); Q4 en Lingüística y lenguaje",
+   "sjr": "0,113",
+   "cobertura": "2012-2026",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21100203943&tip=sid&clean=0"
+  },
   "aviso": null,
   "no_verificado": "Las páginas leídas no hablan de costos para el autor.",
-  "fuentes": [["Acerca de la revista", "https://revistas.javeriana.edu.co/index.php/cma/about"], ["Envíos", "https://revistas.javeriana.edu.co/index.php/cma/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://revistas.javeriana.edu.co/index.php/cma/about"
+   ],
+   [
+    "Envíos",
+    "https://revistas.javeriana.edu.co/index.php/cma/about/submissions"
+   ]
+  ]
  },
  "ausart": {
   "alcance": "Se presenta como revista de investigación en arte contemporáneo que reúne trabajo teórico y procesos creativos, con atención a los cambios culturales y tecnológicos. Publica números monográficos.",
@@ -165,10 +275,24 @@
   "no_textual": null,
   "editorial": "Servicio Editorial de la Universidad del País Vasco (UPV/EHU), España",
   "issn": "2340-8510 (impreso), 2340-9134 (en línea)",
-  "scimago": {"cuartil": "Q3 en Artes visuales y escénicas (2025)", "sjr": "0,115", "cobertura": "2019-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21101128569&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q3 en Artes visuales y escénicas (2025)",
+   "sjr": "0,115",
+   "cobertura": "2019-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101128569&tip=sid&clean=0"
+  },
   "aviso": null,
   "no_verificado": "Las páginas «Acerca de» y «Envíos» no se dejaron leer. El alcance viene de la portada de la revista; tipos de contribución, extensión, periodicidad y requisitos de imagen quedan sin verificar.",
-  "fuentes": [["Portada de la revista", "https://ojs.ehu.eus/index.php/ausart/index"], ["Ficha en DOAJ", "https://doaj.org/toc/2340-9134"]]
+  "fuentes": [
+   [
+    "Portada de la revista",
+    "https://ojs.ehu.eus/index.php/ausart/index"
+   ],
+   [
+    "Ficha en DOAJ",
+    "https://doaj.org/toc/2340-9134"
+   ]
+  ]
  },
  "inmat": {
   "alcance": "Revista sobre diseño, arte y sociedad para investigadores, profesionales y docentes. Quiere cruzar fronteras entre disciplinas, entiende a artistas y diseñadores como actores materiales e intelectuales, y da la bienvenida a la innovación epistemológica y metodológica.",
@@ -182,10 +306,24 @@
   "no_textual": "Sí. La sección «Proyectos» debe incluir material visual o audiovisual de apoyo. Video y audio se envían como enlaces anonimizados. Imágenes en JPG o TIFF a 300 ppi como mínimo.",
   "editorial": "BAU Centre Universitari d'Arts i Disseny de Barcelona (UVic-UCC), España",
   "issn": "2462-5892",
-  "scimago": {"cuartil": "Q2 en Artes visuales y escénicas (2025); Q3 en Artes y humanidades, misceláneas", "sjr": "0,124", "cobertura": "2019-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21101155953&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q2 en Artes visuales y escénicas (2025); Q3 en Artes y humanidades, misceláneas",
+   "sjr": "0,124",
+   "cobertura": "2019-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101155953&tip=sid&clean=0"
+  },
   "aviso": null,
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://www.inmaterialdesign.com/INM/about"], ["Envíos", "https://www.inmaterialdesign.com/INM/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://www.inmaterialdesign.com/INM/about"
+   ],
+   [
+    "Envíos",
+    "https://www.inmaterialdesign.com/INM/about/submissions"
+   ]
+  ]
  },
  "cubic": {
   "alcance": "Plataforma académica de la Escuela de Diseño de PolyU para difundir investigación relacionada con el diseño. Organiza su contenido en tres ámbitos: Design Social, Design Economies y Design Making.",
@@ -199,10 +337,24 @@
   "no_textual": "Sí. Acepta «pictorials» y video como tipos de contribución propios.",
   "editorial": "Jap Sam Books (impreso) y SOAP, Stichting OpenAccess Platforms (en línea), Países Bajos; la dirige PolyU Design, Hong Kong",
   "issn": "2589-7098 (impreso), 2589-7101 (en línea)",
-  "scimago": {"cuartil": "Q3 en Artes visuales y escénicas (2025); Q4 en Arquitectura y en Artes y humanidades, misceláneas", "sjr": "0,104", "cobertura": "2018-2024", "url": "https://www.scimagojr.com/journalsearch.php?q=21101089619&tip=sid&clean=0"},
+  "scimago": {
+   "cuartil": "Q3 en Artes visuales y escénicas (2025); Q4 en Arquitectura y en Artes y humanidades, misceláneas",
+   "sjr": "0,104",
+   "cobertura": "2018-2024",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101089619&tip=sid&clean=0"
+  },
   "aviso": "La cobertura en Scimago llega hasta 2024.",
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://cubicjournal.org/index.php/cubic/about"], ["Envíos", "https://cubicjournal.org/index.php/cubic/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://cubicjournal.org/index.php/cubic/about"
+   ],
+   [
+    "Envíos",
+    "https://cubicjournal.org/index.php/cubic/about/submissions"
+   ]
+  ]
  },
  "jvad": {
   "alcance": "Recibe investigación original, obra de arte visual y diseño, y discurso crítico sobre temas tradicionales y contemporáneos de diseño, arte visual y artesanía.",
@@ -216,10 +368,24 @@
   "no_textual": "Las figuras se imprimen en blanco y negro; el color solo sale en línea. No menciona video ni ensayo visual.",
   "editorial": "Institut Teknologi Bandung, Indonesia",
   "issn": "2337-5795 (impreso), 2338-5480 (en línea)",
-  "scimago": {"cuartil": "Q2 en Artes visuales y escénicas (2025)", "sjr": "0,129", "cobertura": "2022-2025", "url": "https://www.scimagojr.com/journalsearch.php?q=21101196043&tip=sid"},
+  "scimago": {
+   "cuartil": "Q2 en Artes visuales y escénicas (2025)",
+   "sjr": "0,129",
+   "cobertura": "2022-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101196043&tip=sid"
+  },
   "aviso": "Es de lectura abierta, pero cobra al autor por publicar.",
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://journals.itb.ac.id/index.php/jvad/about"], ["Envíos", "https://journals.itb.ac.id/index.php/jvad/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://journals.itb.ac.id/index.php/jvad/about"
+   ],
+   [
+    "Envíos",
+    "https://journals.itb.ac.id/index.php/jvad/about/submissions"
+   ]
+  ]
  },
  "tercio": {
   "alcance": "Revista electrónica dedicada sobre todo a las artes visuales y plásticas. Cubre investigación artística, educación artística, gestión cultural y cruces con danza, música y literatura.",
@@ -236,7 +402,20 @@
   "scimago": null,
   "aviso": null,
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://revistaselectronicas.ujaen.es/index.php/RTC/about"], ["Envíos", "https://revistaselectronicas.ujaen.es/index.php/RTC/about/submissions"], ["Ficha en DOAJ", "https://doaj.org/toc/2340-9096"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://revistaselectronicas.ujaen.es/index.php/RTC/about"
+   ],
+   [
+    "Envíos",
+    "https://revistaselectronicas.ujaen.es/index.php/RTC/about/submissions"
+   ],
+   [
+    "Ficha en DOAJ",
+    "https://doaj.org/toc/2340-9096"
+   ]
+  ]
  },
  "calle14": {
   "alcance": "Medio de circulación del conocimiento de las comunidades académicas de las artes. Publica artículos originales e inéditos que dan cuenta de proyectos de investigación-creación.",
@@ -253,7 +432,16 @@
   "scimago": null,
   "aviso": null,
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://revistas.udistrital.edu.co/index.php/c14/about"], ["Envíos", "https://revistas.udistrital.edu.co/index.php/c14/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://revistas.udistrital.edu.co/index.php/c14/about"
+   ],
+   [
+    "Envíos",
+    "https://revistas.udistrital.edu.co/index.php/c14/about/submissions"
+   ]
+  ]
  },
  "jill": {
   "alcance": "Foro internacional para la investigación sobre ilustración en sus dimensiones cultural, política, filosófica, histórica y contemporánea. Le interesa el ilustrador como visualizador y pensador, y la ilustración como práctica de autor y como profesión.",
@@ -270,7 +458,12 @@
   "scimago": null,
   "aviso": null,
   "no_verificado": "La página no dice si ofrece acceso abierto ni cuánto cuesta.",
-  "fuentes": [["Página de la revista", "https://www.intellectbooks.com/journal-of-illustration"]]
+  "fuentes": [
+   [
+    "Página de la revista",
+    "https://www.intellectbooks.com/journal-of-illustration"
+   ]
+  ]
  },
  "reapi": {
   "alcance": "Revista de investigación sobre arte contemporáneo, estudios visuales, estudios de género y políticas de identidad cultural. Da peso a los métodos feministas y poscoloniales y a los estudios LGTBIQ+.",
@@ -287,6 +480,50 @@
   "scimago": null,
   "aviso": null,
   "no_verificado": null,
-  "fuentes": [["Acerca de la revista", "https://revistas.um.es/reapi/about"], ["Envíos", "https://revistas.um.es/reapi/about/submissions"]]
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://revistas.um.es/reapi/about"
+   ],
+   [
+    "Envíos",
+    "https://revistas.um.es/reapi/about/submissions"
+   ]
+  ]
+ },
+ "ars": {
+  "alcance": "Revista del posgrado en Artes Visuales de la USP. Publica trabajo sobre arte contemporáneo hecho dentro y fuera de la universidad, valora la teoría y la historia del arte y prioriza material original e inédito. Dice que cerca del 80 % de sus artículos y ensayos visuales viene de investigaciones nuevas de posgrado.",
+  "cita": "os ensaios visuais especialmente concebidos para a revista",
+  "tipos": "Artículo original, ensayo, entrevista y traducción. En cada número revisado hay además una sección «Ensaios Visuais», aunque las normas de envío no la describen.",
+  "extension": "Artículos: entre 4000 y 10 000 palabras, sin título, resúmenes ni referencias. Traducciones: hasta 9000. Resumen de 120 palabras como máximo.",
+  "idioma_envio": "Portugués, inglés, español y francés.",
+  "periodicidad": "Anual, en publicación continua. Hasta 2023 publicaba tres números al año.",
+  "costos": null,
+  "revision": "Filtro editorial y luego evaluación ciega por pares. No indica plazos.",
+  "no_textual": "Sí: publica ensayos visuales de artistas en una sección propia. En los artículos, hasta 10 imágenes, de preferencia en color, a 300 dpi como mínimo, en JPEG, TIFF o PNG.",
+  "editorial": "Programa de Pós-Graduação em Artes Visuais, Escola de Comunicações e Artes, Universidade de São Paulo, Brasil",
+  "issn": "1678-5320 (impreso), 2178-0447 (en línea)",
+  "scimago": {
+   "cuartil": "Q4 en Artes visuales y escénicas (2025)",
+   "sjr": "0,100",
+   "cobertura": "2019-2025",
+   "url": "https://www.scimagojr.com/journalsearch.php?q=21101174185&tip=sid&clean=0"
+  },
+  "aviso": null,
+  "no_verificado": "Las páginas leídas no hablan de costos para el autor ni explican cómo se envía o se evalúa un ensayo visual.",
+  "fuentes": [
+   [
+    "Acerca de la revista",
+    "https://www.revistas.usp.br/ars/about"
+   ],
+   [
+    "Envíos",
+    "https://www.revistas.usp.br/ars/about/submissions"
+   ],
+   [
+    "Archivo de números",
+    "https://www.revistas.usp.br/ars/issue/archive"
+   ]
+  ]
  }
 }

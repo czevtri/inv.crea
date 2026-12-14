@@ -7,7 +7,8 @@
   var porId = {};
   D.revistas.forEach(function (r) { porId[r.id] = r; });
 
-  var LETRAS = ["A", "B", "C", "D", "E"];
+  var LETRAS = ["A", "B", "C", "D", "E", "N"];
+  function ver(l) { return l === "N" ? "?" : l; }
 
   // Estado de los filtros (se conserva al cambiar de vista)
   var fr = { indice: null, acceso: null, recibe: null, idioma: null, area: null };
@@ -64,27 +65,28 @@
   }
 
   function cuentaTeoria(arts) {
-    var c = { A: 0, B: 0, C: 0, D: 0, E: 0 };
+    var c = {};
+    LETRAS.forEach(function (l) { c[l] = 0; });
     arts.forEach(function (a) { c[a.teoria]++; });
     return c;
   }
 
   function barraTeoria(arts) {
     var c = cuentaTeoria(arts), h = '<div class="barra" role="img" aria-label="Cómo entra la teoría: ' +
-      LETRAS.map(function (l) { return l + " " + c[l]; }).join(", ") + '">';
+      LETRAS.map(function (l) { return ver(l) + " " + c[l]; }).join(", ") + '">';
     LETRAS.forEach(function (l) {
       if (c[l]) h += '<div class="t' + l + '" style="flex:' + c[l] + '">' + c[l] + "</div>";
     });
     h += '</div><div class="leyenda">';
     LETRAS.forEach(function (l) {
-      h += '<span><i class="t' + l + '"></i>' + l + ". " + esc(D.teoria[l]) + "</span>";
+      h += '<span><i class="t' + l + '"></i>' + ver(l) + ". " + esc(D.teoria[l]) + "</span>";
     });
     return h + "</div>";
   }
 
   function itemArticulo(a, conRevista) {
     var enlace = /^https:\/\/doi\.org\//.test(a.enlace) ? "Abrir por DOI" : "Abrir en la revista";
-    var h = '<li class="articulo"><div class="letra t' + a.teoria + '" title="' + esc(D.teoria[a.teoria]) + '">' + a.teoria + "</div><div>" +
+    var h = '<li class="articulo"><div class="letra t' + a.teoria + '" title="' + esc(D.teoria[a.teoria]) + '">' + ver(a.teoria) + "</div><div>" +
       "<h3>" + esc(a.titulo) + "</h3>" +
       '<p class="meta">' + esc(a.autores) + " (" + a.anio + ")" +
       (conRevista ? " · <a href=\"#revista/" + a.revista + "\">" + esc(porId[a.revista].corto) + "</a>" : "") +
@@ -92,9 +94,9 @@
       "<p>" + esc(a.que_hace) + "</p>" +
       (a.observaciones ? '<p class="obs">Nota: ' + esc(a.observaciones) + "</p>" : "") +
       '<div class="marcas">' +
-      '<span class="marca m-neutra">' + a.teoria + ". " + esc(D.teoria[a.teoria]) + "</span>" +
-      '<span class="marca ' + (a.lectura === "C" ? "m-completo" : "m-neutra") + '">' +
-      (a.lectura === "C" ? "Leído completo" : "Clasificado por el resumen") + "</span>" +
+      '<span class="marca m-neutra">' + ver(a.teoria) + ". " + esc(D.teoria[a.teoria]) + "</span>" +
+      '<span class="marca ' + (a.lectura === "C" ? "m-completo" : a.lectura === "T" ? "m-aviso" : "m-neutra") + '">' +
+      (a.lectura === "C" ? "Leído completo" : a.lectura === "T" ? "Sin resumen: solo título y sección" : "Clasificado por el resumen") + "</span>" +
       '<span class="marca ' + (a.acceso === "A" ? "m-abierta" : "m-pago") + '">' + (a.acceso === "A" ? "Abierto" : "De pago") + "</span>" +
       '<span class="marca m-neutra">' + esc(a.idioma) + "</span>" +
       '<a href="' + esc(a.enlace) + '" target="_blank" rel="noopener">' + enlace + "</a>" +
@@ -212,10 +214,10 @@
     var h = "<h2>¿Qué artículos reciben?</h2>" +
       '<p class="bajada">Artículos en los que los autores parten de su propia obra, oficio o proyecto. La letra indica cómo entra la teoría. Para el taller, A y B son los mejores ejemplos.</p>' +
       '<div class="filtros">' +
-      chips("Cómo entra la teoría", fa, "teoria", LETRAS.map(function (l) { return [l, l + ". " + D.teoria[l]]; }), true) +
+      chips("Cómo entra la teoría", fa, "teoria", LETRAS.map(function (l) { return [l, ver(l) + ". " + D.teoria[l]]; }), true) +
       chips("Acceso", fa, "acceso", [["A", "Abierto"], ["P", "De pago"]]) +
       chips("Idioma del artículo", fa, "idioma", [["ES", "Español"], ["EN", "Inglés"], ["PT", "Portugués"]]) +
-      chips("Qué se leyó", fa, "lectura", [["C", "Texto completo"], ["R", "Solo el resumen"]]) +
+      chips("Qué se leyó", fa, "lectura", [["C", "Texto completo"], ["R", "Solo el resumen"], ["T", "Sin resumen"]]) +
       "</div>" +
       '<p class="conteo">' + lista.length + " de " + D.articulos.length + " artículos" +
       (hayFiltro(fa) ? '<button class="limpiar" type="button">Quitar filtros</button>' : "") + "</p>";
@@ -242,11 +244,12 @@
       "<li><b>Inferido</b>: la revista no lo nombra, pero publica artículos de este tipo. Es una lectura nuestra, no una política de la revista.</li></ul>" +
       "<h3>Cómo entra la teoría</h3><table>" +
       LETRAS.map(function (l) {
-        return '<tr><td><span class="letra t' + l + '">' + l + "</span></td><td>" + esc(D.teoria[l]) + "</td><td><b>" + c[l] + "</b></td></tr>";
+        return '<tr><td><span class="letra t' + l + '">' + ver(l) + "</span></td><td>" + esc(D.teoria[l]) + "</td><td><b>" + c[l] + "</b></td></tr>";
       }).join("") + "</table>" +
       "<h3>Qué se leyó</h3><ul>" +
       "<li>De los " + D.articulos.length + " artículos, " + completos.length + " se leyeron completos: " +
       completos.map(function (a) { return esc(a.autores.split(",")[0]) + " (" + a.anio + ")"; }).join(", ") + ".</li>" +
+      "<li>" + D.articulos.filter(function (a) { return a.lectura === "T"; }).length + " son ensayos visuales de la revista ARS que no tienen resumen. Están porque los firma el artista y la revista los publica en una sección propia, pero no se pudo clasificar cómo entra la teoría: llevan un signo de interrogación.</li>" +
       "<li>El resto se clasificó leyendo solo el resumen, con una lectura automatizada. La letra de cada artículo es una primera aproximación: conviene abrirlo antes de usarlo como ejemplo.</li>" +
       "<li>La indexación se tomó de la lista oficial de Scopus (noviembre de 2026) y de Clarivate (14 de diciembre de 2026).</li>" +
       "<li>El bloque «Qué dice la revista de sí misma» de cada ficha se tomó de las páginas de la propia revista (enfoque y alcance, normas de envío) y de Scimago, el 14 de diciembre de 2026, con lectura automatizada. Donde una página no se dejó leer, la ficha lo dice como «sin verificar». Las normas cambian: antes de enviar un texto hay que abrir la página de la revista.</li>" +

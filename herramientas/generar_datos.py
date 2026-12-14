@@ -18,8 +18,10 @@ TEORIA = {
     "C": "Marco para leer lo ya hecho",
     "D": "Método tomado de otra disciplina",
     "E": "Sin marco teórico explícito",
+    "N": "Sin clasificar: el texto no tiene resumen",
 }
-LECTURA = {"R": "Solo el resumen, con lectura automatizada", "C": "Texto completo leído"}
+LECTURA = {"R": "Solo el resumen, con lectura automatizada", "C": "Texto completo leído",
+           "T": "Solo título y sección: no tiene resumen"}
 ACCESO = {"A": "Abierto", "P": "De pago"}
 
 

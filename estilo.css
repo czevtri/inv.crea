@@ -118,3 +118,4 @@ td, th { text-align: left; padding: .35rem .9rem .35rem 0; border-bottom: 1px so
 .noverif b { color: var(--ambar); }
 .fuentes { font-size: .82rem; color: var(--gris); }
 @media (max-width: 700px) { .tabla-ficha th, .tabla-ficha td { display: block; width: auto; border: 0; padding-bottom: 0; } .tabla-ficha td { padding-bottom: .5rem; border-bottom: 1px solid var(--linea); } }
+.tN { background: #c9c9c9; color: #1a1a1a !important; }
