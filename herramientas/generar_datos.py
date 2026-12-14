@@ -70,6 +70,14 @@ nombres = {r["id"]: r["nombre"] for r in revistas}
 for a in articulos:
     a["anio"] = int(a["anio"])
 
+# PDF de cada artículo en la carpeta de Drive del taller.
+CARPETA_PDF = "https://drive.google.com/drive/folders/1GVQnV4OZ7LMfoLIF0tbS0X20G15k-FNX"
+pdfs = {x["titulo"]: x["drive_id"] for x in leer("pdf.psv")}
+assert set(pdfs) <= {a["titulo"] for a in articulos}
+for a in articulos:
+    if a["titulo"] in pdfs:
+        a["pdf_url"] = "https://drive.google.com/file/d/" + pdfs[a["titulo"]] + "/view"
+
 # Datos sacados de leer los PDF (resumen, método y cierre). Se enlazan por título.
 lecturas = {x["titulo"]: x for x in leer("lecturas.psv")}
 titulos = {a["titulo"] for a in articulos}
@@ -89,6 +97,7 @@ for a in articulos:
 datos = {
     "fecha": "14 de diciembre de 2026",
     "teoria": TEORIA,
+    "carpeta_pdf": CARPETA_PDF,
     "revistas": revistas,
     "articulos": articulos,
 }

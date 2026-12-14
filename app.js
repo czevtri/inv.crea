@@ -128,6 +128,7 @@
       '<span class="marca m-neutra">' + ver(a.teoria) + ". " + esc(D.teoria[a.teoria]) + "</span>" +
       '<span class="marca ' + (a.acceso === "A" ? "m-abierta" : "m-pago") + '">' + (a.acceso === "A" ? "Abierto" : "De pago") + "</span>" +
       '<span class="marca m-neutra">' + esc(a.idioma) + "</span>" +
+      (a.pdf_url ? '<a class="leer-pdf" href="' + esc(a.pdf_url) + '" target="_blank" rel="noopener">Leer PDF</a>' : "") +
       '<a href="' + esc(a.enlace) + '" target="_blank" rel="noopener">' + enlace + "</a>" +
       "</div></div></li>";
     return h;
@@ -240,7 +241,7 @@
         (!fa.idioma || a.idioma.split("/").indexOf(fa.idioma) >= 0);
     });
     var h = "<h2>¿Qué artículos reciben?</h2>" +
-      '<p class="bajada">Artículos en los que los autores parten de su propia obra, oficio o proyecto. La letra indica cómo entra la teoría. Para el taller, A y B son los mejores ejemplos.</p>' +
+      '<p class="bajada">Artículos en los que los autores parten de su propia obra, oficio o proyecto. La letra indica cómo entra la teoría. Para el taller, A y B son los mejores ejemplos. Los que dicen «Leer PDF» están en la <a href="' + esc(D.carpeta_pdf) + '" target="_blank" rel="noopener">carpeta de PDF del taller</a>.</p>' +
       '<div class="filtros">' +
       chips("Cómo entra la teoría", fa, "teoria", LETRAS.map(function (l) { return [l, ver(l) + ". " + D.teoria[l]]; }), true) +
       chips("Acceso", fa, "acceso", [["A", "Abierto"], ["P", "De pago"]]) +

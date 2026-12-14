@@ -9,6 +9,7 @@ window.DATOS = {
   "E": "Sin marco teórico explícito",
   "N": "Ensayo visual, sin clasificar"
  },
+ "carpeta_pdf": "https://drive.google.com/drive/folders/1GVQnV4OZ7LMfoLIF0tbS0X20G15k-FNX",
  "revistas": [
   {
    "id": "jsta",
@@ -935,6 +936,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1j_8E-GX7dxVa8xWfoNNpngvBL4x08-pD/view",
    "pdf": {
     "paginas": 10,
     "palabras": 6500,
@@ -956,6 +958,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1X-LfdFkvRU5LikTGTcaapIgiWmMEjulP/view",
    "pdf": {
     "paginas": 6,
     "palabras": 3600,
@@ -977,6 +980,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1Ng-wGwhDQQmREvsNLI5PDPWzElAXnnOB/view",
    "pdf": {
     "paginas": 9,
     "palabras": 6300,
@@ -998,6 +1002,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1fx9quWDvdmV6FgiM9WaCI-nV5txi8lf6/view",
    "pdf": {
     "paginas": 8,
     "palabras": 5900,
@@ -1019,6 +1024,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1DqC1LP1EOrpJq8TUKbldXMiDBJRWWxI6/view",
    "pdf": {
     "paginas": 26,
     "palabras": 9000,
@@ -1040,6 +1046,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1Pel1u4qro3Q0kBenQ5sZM9lEvfo23UdU/view",
    "pdf": {
     "paginas": 37,
     "palabras": 10000,
@@ -1060,7 +1067,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.34632/jsta.2022.11039",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1GdYHw8ICHc4ghb0DAnnjRu_VV-ENZc1A/view"
   },
   {
    "revista": "jsta",
@@ -1075,6 +1083,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Colectivo",
+   "pdf_url": "https://drive.google.com/file/d/1BG8mZG6hqSCqw7-qp_nS6I64h1g1nI-3/view",
    "pdf": {
     "paginas": 15,
     "palabras": 2500,
@@ -1109,7 +1118,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.34632/jsta.2025.17640",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1e1D-VnIySL5VeLRR3gcdbPuVVnyai-Sh/view"
   },
   {
    "revista": "jsta",
@@ -1124,6 +1134,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1Il2wgfIo00meW_tJGjyCGINXW6Qbjho-/view",
    "pdf": {
     "paginas": 20,
     "palabras": 6600,
@@ -1144,7 +1155,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.34632/jsta.2025.17643",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": "Probable"
+   "observaciones": "Probable",
+   "pdf_url": "https://drive.google.com/file/d/1L2onkWsQf2PWfGLKfWhh96k8zJhaqBrZ/view"
   },
   {
    "revista": "jsta",
@@ -1158,7 +1170,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.34632/jsta.2025.17634",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": ""
+   "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1QyGjXGKddBOanilFQcFQhrEZcS29s0ZN/view"
   },
   {
    "revista": "conv",
@@ -1173,6 +1186,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1PpiSnc3BQ7T99g-k96hRP7RppSoEO6Lx/view",
    "pdf": {
     "paginas": 10,
     "palabras": 4600,
@@ -1194,6 +1208,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1YCf73FbI09KmdqW5B7Gk1WJvOiFvo2lb/view",
    "pdf": {
     "paginas": 16,
     "palabras": 6000,
@@ -1215,6 +1230,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1qW1gvWqRwAvAU53a7zGY7Dp3ic7cpwwg/view",
    "pdf": {
     "paginas": 12,
     "palabras": 5500,
@@ -1236,6 +1252,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/14bo_VI6t1M_idDS2mwE71-iFrbBphCOd/view",
    "pdf": {
     "paginas": 10,
     "palabras": 3700,
@@ -1257,6 +1274,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1tKjTZT1DJcIxS2a1XDiNXPpWnlJK6ftQ/view",
    "pdf": {
     "paginas": 11,
     "palabras": 4000,
@@ -1278,6 +1296,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1UwAIkx7JDvt7rMIxeYD4-R91RvHfxNGR/view",
    "pdf": {
     "paginas": 22,
     "palabras": 7700,
@@ -1299,6 +1318,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1VJDB8e-9tE76-EVt6fs1CeJC-JjllxVa/view",
    "pdf": {
     "paginas": 11,
     "palabras": 4400,
@@ -1320,6 +1340,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1FZilqAogt5_W3fZ3-5DhnTZ3SVqQx4u2/view",
    "pdf": {
     "paginas": 17,
     "palabras": 4600,
@@ -1341,6 +1362,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1Wmd9pmmKV0WV9J7CRW9EHb2CkKWx_mgd/view",
    "pdf": {
     "paginas": 6,
     "palabras": 2000,
@@ -1362,6 +1384,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1S-YHIElgtoM8R2o1zJqVX3mK4ubThYWH/view",
    "pdf": {
     "paginas": 29,
     "palabras": 9500,
@@ -1439,6 +1462,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "P",
    "observaciones": "PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1TJA3tOICok_HNQUV8uZH10cLhVupDr0q/view",
    "pdf": {
     "paginas": 20,
     "palabras": 9100,
@@ -1474,6 +1498,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "P",
    "observaciones": "PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1hWWOBurDIM--tKx0JqwqhYqXOk6eXPiN/view",
    "pdf": {
     "paginas": 28,
     "palabras": 8600,
@@ -1495,6 +1520,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "P",
    "observaciones": "PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1RYFnxTlFSsv3dg9uS-sDkWxihjSJ63yu/view",
    "pdf": {
     "paginas": 16,
     "palabras": 7400,
@@ -1516,6 +1542,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "P",
    "observaciones": "Texto corto, de 7 páginas. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1sTHf7QXIwGKul-jKhjyEs29Vs5aNo-bG/view",
    "pdf": {
     "paginas": 8,
     "palabras": 1300,
@@ -1537,6 +1564,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "P",
    "observaciones": "Ensayo visual. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1D-JSYGXg-kATM0AtmYlwtEKOwqxTowSr/view",
    "pdf": {
     "paginas": 16,
     "palabras": 4300,
@@ -1558,6 +1586,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "P",
    "observaciones": "Estructura replicable: referentes, hallazgos, práctica propia. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1XEhcCdXIooTD3t3nhksoVeFyF0b9_Hd2/view",
    "pdf": {
     "paginas": 19,
     "palabras": 7100,
@@ -1578,7 +1607,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2021.1981633",
    "lectura": "C",
    "acceso": "P",
-   "observaciones": "Escrito como artículo científico (materiales y métodos, resultados), sin teoría del arte: muestra que una investigación de taller se publica así. Casi todas las estampas son de artistas invitados. PDF en la carpeta Artículos del taller"
+   "observaciones": "Escrito como artículo científico (materiales y métodos, resultados), sin teoría del arte: muestra que una investigación de taller se publica así. Casi todas las estampas son de artistas invitados. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1YTXKmueLhcCVilkhn-3ZoRFylVn70n8O/view"
   },
   {
    "revista": "jvap",
@@ -1606,7 +1636,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2023.2170074",
    "lectura": "C",
    "acceso": "P",
-   "observaciones": "Formato breve: notas e imágenes, con cuatro referencias. Las decisiones concretas (dar color, buscar sonido) las dispara un interlocutor, no el concepto. Acuña términos propios («good forms»). PDF en la carpeta Artículos del taller"
+   "observaciones": "Formato breve: notas e imágenes, con cuatro referencias. Las decisiones concretas (dar color, buscar sonido) las dispara un interlocutor, no el concepto. Acuña términos propios («good forms»). PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1u2mIZT2R19ikf3qR4nlRq8OhFNBAHqBc/view"
   },
   {
    "revista": "jvap",
@@ -1620,7 +1651,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2024.2417553",
    "lectura": "C",
    "acceso": "P",
-   "observaciones": "Curaduría propia con obra de 30 artistas, contada después de la exposición. PDF en la carpeta Artículos del taller"
+   "observaciones": "Curaduría propia con obra de 30 artistas, contada después de la exposición. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1c4SwJFkb8OLl5gQp9BAz-WIpYSAI3Zg7/view"
   },
   {
    "revista": "jvap",
@@ -1634,7 +1666,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2024.2376788",
    "lectura": "C",
    "acceso": "A",
-   "observaciones": "Modelo general del grupo, con un reparo: la mayor parte del texto expone teoría y las decisiones de taller ocupan poco. Usa el término «research-creation». Este artículo es de acceso abierto. PDF en la carpeta Artículos del taller"
+   "observaciones": "Modelo general del grupo, con un reparo: la mayor parte del texto expone teoría y las decisiones de taller ocupan poco. Usa el término «research-creation». Este artículo es de acceso abierto. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1rDAMAME5tGVfePbhJOo7_ZN-aNTFsJLm/view"
   },
   {
    "revista": "jvap",
@@ -1649,6 +1682,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "P",
    "observaciones": "Ensayo visual derivado de una tesis por práctica. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1Ps3Kg3ZKfKu-haqnguk9s42xjhBYdeU8/view",
    "pdf": {
     "paginas": 17,
     "palabras": 2100,
@@ -1669,7 +1703,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2026.2673261",
    "lectura": "C",
    "acceso": "P",
-   "observaciones": "Modelo exigente de teorizar desde la práctica. PDF en la carpeta Artículos del taller"
+   "observaciones": "Modelo exigente de teorizar desde la práctica. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1TdRY8X2ShEommPICGKlT7V8GeyQFUG4T/view"
   },
   {
    "revista": "draw",
@@ -1712,6 +1747,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Dos páginas: pieza breve",
+   "pdf_url": "https://drive.google.com/file/d/1VPHmp8Kcwb8EXeaFTfcdHHaKAfx7xkQ3/view",
    "pdf": {
     "paginas": null,
     "palabras": 1900,
@@ -1733,6 +1769,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1vpv5uaMGQwD3Wd-kLQYY6LqVj4PxcUkq/view",
    "pdf": {
     "paginas": null,
     "palabras": 4400,
@@ -1768,6 +1805,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/10I_7OXSfufDmeS6kbUW9_KzbKiO2av6I/view",
    "pdf": {
     "paginas": null,
     "palabras": 5000,
@@ -1789,6 +1827,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1ggbR5nihxjptSEBEI_Zvw6mv9niNmvt4/view",
    "pdf": {
     "paginas": null,
     "palabras": 5300,
@@ -1810,6 +1849,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1ec0nUqfbsO0uYge3hJMDyjyMh7jPYOfk/view",
    "pdf": {
     "paginas": 32,
     "palabras": 7900,
@@ -1831,6 +1871,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1GlvFtC37oIONBnfCk_KqpnRShQcIIpNR/view",
    "pdf": {
     "paginas": 20,
     "palabras": 5200,
@@ -1852,6 +1893,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1AMXxI2aOqkYbWuorDL0NVwi5ZhMmwzWT/view",
    "pdf": {
     "paginas": 14,
     "palabras": 3700,
@@ -1873,6 +1915,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/11eh1Wzn2JRy3AyUeNINDlM9reoX09VQ4/view",
    "pdf": {
     "paginas": 21,
     "palabras": 6100,
@@ -1894,6 +1937,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1x3mykR1ou_pEOfQSm1AJ1wFFC4Md7D2n/view",
    "pdf": {
     "paginas": 19,
     "palabras": 5900,
@@ -1915,6 +1959,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/12AbpY9JeyVoWzXcPy6z8nFSjcRusUjfg/view",
    "pdf": {
     "paginas": 20,
     "palabras": 6900,
@@ -1936,6 +1981,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1N75Ut-yLEzibmLlRohOEC4jeHo2Ct8Mc/view",
    "pdf": {
     "paginas": 17,
     "palabras": 5500,
@@ -1957,6 +2003,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/12rM9JuXDOje4Ab2Mb-bjUm1CosBaX3Ll/view",
    "pdf": {
     "paginas": 19,
     "palabras": 6300,
@@ -1978,6 +2025,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Proyecto colectivo",
+   "pdf_url": "https://drive.google.com/file/d/16qIEbkE86OvE8Hupxfln6iKcXGfaxZco/view",
    "pdf": {
     "paginas": 15,
     "palabras": 5000,
@@ -1999,6 +2047,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1BVzqBphum7ul1Fwc-W_65Tuw8TFoMHtD/view",
    "pdf": {
     "paginas": 22,
     "palabras": 10900,
@@ -2020,6 +2069,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Parece presentación de obra, no artículo; revisar",
+   "pdf_url": "https://drive.google.com/file/d/13JncDQHwU12HGzxssZyiudJ0ioUzgbSq/view",
    "pdf": {
     "paginas": 13,
     "palabras": 1600,
@@ -2041,6 +2091,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Parece presentación de obra, no artículo; revisar",
+   "pdf_url": "https://drive.google.com/file/d/1kba-8hqTTz2affoGlETqIqOtsz2_Sdon/view",
    "pdf": {
     "paginas": 2,
     "palabras": 700,
@@ -2062,6 +2113,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1Ub6UO4v-cq2HkTKvCdieGwWJ9fjPfWjd/view",
    "pdf": {
     "paginas": 20,
     "palabras": 9100,
@@ -2083,6 +2135,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1T8j7GhkAjc5V6S1bWnHUg01jeOBVIze5/view",
    "pdf": {
     "paginas": 18,
     "palabras": 10300,
@@ -2104,6 +2157,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1DmdZOnJLHakpnO2-MLjbC0eb1z7Fqfk5/view",
    "pdf": {
     "paginas": 16,
     "palabras": 9000,
@@ -2125,6 +2179,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Coordinación",
+   "pdf_url": "https://drive.google.com/file/d/1G0toxAbK0S3CwwwRxtelfoAWOfrjmR4w/view",
    "pdf": {
     "paginas": 16,
     "palabras": 7400,
@@ -2146,6 +2201,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1UEhU_1hvVkppKh66UMNtfeQL2qgco0vc/view",
    "pdf": {
     "paginas": 12,
     "palabras": 7100,
@@ -2167,6 +2223,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1BpmZlQYrGix90HXGih3kFLAZz51Yxqpy/view",
    "pdf": {
     "paginas": 22,
     "palabras": 9900,
@@ -2188,6 +2245,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1E6KtIPLJcavnl2hfNhf3Atd4c8PSxRwL/view",
    "pdf": {
     "paginas": 21,
     "palabras": 5700,
@@ -2209,6 +2267,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1ET0DQmEMb6DxSfBJ2KFAx0bMIdPBYsYe/view",
    "pdf": {
     "paginas": 17,
     "palabras": 4700,
@@ -2230,6 +2289,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1NBNlnDI7xWsib9F4Pp1Snp2KUw0PKg3U/view",
    "pdf": {
     "paginas": 13,
     "palabras": 4100,
@@ -2251,6 +2311,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1D5jdWEC-vqKpLCH3iwFKGr4nD32ye53j/view",
    "pdf": {
     "paginas": 19,
     "palabras": 5400,
@@ -2272,6 +2333,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/13NMj1_sbL0ooIPQhnVflUFkWUGGV4vyW/view",
    "pdf": {
     "paginas": 32,
     "palabras": 9600,
@@ -2293,6 +2355,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1XTSS6TPueW0pQEkNmGqSUW8X0Pd9pEPd/view",
    "pdf": {
     "paginas": 15,
     "palabras": 900,
@@ -2314,6 +2377,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/17aZhK1LjrMCwW5wA91QEdnGVsv833UyQ/view",
    "pdf": {
     "paginas": 18,
     "palabras": 5800,
@@ -2335,6 +2399,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1Pr7EM2Lw9XAIxsxQHVWAYe3A3StLbfju/view",
    "pdf": {
     "paginas": 27,
     "palabras": 5700,
@@ -2356,6 +2421,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1xfFjkQ7aNRssulwnNwhsTUPzZ_h1_vuE/view",
    "pdf": {
     "paginas": 30,
     "palabras": 8800,
@@ -2377,6 +2443,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1M-AR5WJZg8PYR4eD7D5p8NYvTg-OBOH2/view",
    "pdf": {
     "paginas": 22,
     "palabras": 3000,
@@ -2398,6 +2465,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1MOKTl6pT_1P0r9a8111pXsz_TBxr9szT/view",
    "pdf": {
     "paginas": 31,
     "palabras": 8200,
@@ -2419,6 +2487,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Colectivo",
+   "pdf_url": "https://drive.google.com/file/d/1K_EMsjLD0FzFuYAIw6AeMcz3oCUILfTp/view",
    "pdf": {
     "paginas": 20,
     "palabras": 2400,
@@ -2440,6 +2509,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Taller de codiseño",
+   "pdf_url": "https://drive.google.com/file/d/1vp9hKkOpugUBPbYJhqmcS5_-sefGTRk3/view",
    "pdf": {
     "paginas": 32,
     "palabras": 8000,
@@ -2461,6 +2531,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1r5ovSMnbyioYZV0fINQ6_WSPBhiTZerk/view",
    "pdf": {
     "paginas": 18,
     "palabras": 5800,
@@ -2482,6 +2553,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1OdCl13gEAel7mR_OgAHXFcbFsvmGy65w/view",
    "pdf": {
     "paginas": 18,
     "palabras": 3000,
@@ -2503,6 +2575,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1OEYdCvPPh4X52mG5evLicqSSDAB5zSMW/view",
    "pdf": {
     "paginas": 4,
     "palabras": 800,
@@ -2524,6 +2597,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1EeW3UtJnpPBVSP75l7sh0k2WfYLwiTKZ/view",
    "pdf": {
     "paginas": 24,
     "palabras": 5200,
@@ -2545,6 +2619,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1z001ALuoCBnD6GqVu1gvcgUCa2yJ_38b/view",
    "pdf": {
     "paginas": 20,
     "palabras": 3500,
@@ -2566,6 +2641,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1ZI0BDbEbpAOYlBXh2NvlyaJ0OuJKj4vQ/view",
    "pdf": {
     "paginas": 16,
     "palabras": 3700,
@@ -2587,6 +2663,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1CvckjGbnYFiq4yLrskB_sa0OuSQsmLY5/view",
    "pdf": {
     "paginas": 6,
     "palabras": 1800,
@@ -2608,6 +2685,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Título abreviado: completar",
+   "pdf_url": "https://drive.google.com/file/d/1zFudS_3UWhWx_X91xfz5XX0BYcMMdp_C/view",
    "pdf": {
     "paginas": 20,
     "palabras": 7100,
@@ -2629,6 +2707,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "No queda claro en el resumen cuánto es proyecto propio",
+   "pdf_url": "https://drive.google.com/file/d/11ErpX518FkGk-vHZuc6mm1RWHeIih5xP/view",
    "pdf": {
     "paginas": 12,
     "palabras": 2900,
@@ -2650,6 +2729,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/16oYoKOH772nwQ3sfL8NXwGqTmyqr2Ozk/view",
    "pdf": {
     "paginas": 30,
     "palabras": 5300,
@@ -2671,6 +2751,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1hgLXuH66PCBqaKwCH1nVZs5d7A362QTd/view",
    "pdf": {
     "paginas": 20,
     "palabras": 3000,
@@ -2748,6 +2829,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1ZPOMiJeT-lb33M-Sk_qUCCG08Y17iElL/view",
    "pdf": {
     "paginas": 8,
     "palabras": 1200,
@@ -2769,6 +2851,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/11SzrEWl0Im4ocSbyqUm7UpSFA2oIwfZM/view",
    "pdf": {
     "paginas": 24,
     "palabras": 4700,
@@ -2790,6 +2873,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1GFneT5J5LqF18e7Kv3nPmWmJmhm1Ru40/view",
    "pdf": {
     "paginas": 46,
     "palabras": 1600,
@@ -2811,6 +2895,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1KL8Nr27ECyn29PIQvL3iBVC1aqRYoHtR/view",
    "pdf": {
     "paginas": 12,
     "palabras": 3900,
@@ -2832,6 +2917,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/17vVJkl45Muh2LXRfQOO-C6_WJ3cNtcUd/view",
    "pdf": {
     "paginas": 16,
     "palabras": 4000,
@@ -2853,6 +2939,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/1yyJSjet19Op5CMJjIEroZAUeTs9SIEOc/view",
    "pdf": {
     "paginas": 15,
     "palabras": 5600,
@@ -2874,6 +2961,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1xSxliYUjSzBirBZDgcxYQFZmP546Pa8h/view",
    "pdf": {
     "paginas": 14,
     "palabras": 1200,
@@ -2895,6 +2983,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Docencia",
+   "pdf_url": "https://drive.google.com/file/d/1lX-D2l1evJ5QWN6jCjdNkbZ0iWZg95Rw/view",
    "pdf": {
     "paginas": 21,
     "palabras": 5400,
@@ -2929,7 +3018,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.17561/rtc.29.9642",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": "Probable"
+   "observaciones": "Probable",
+   "pdf_url": "https://drive.google.com/file/d/1OIhagU81gM6olNvWHAz6P-aGOn7H83dV/view"
   },
   {
    "revista": "tercio",
@@ -2944,6 +3034,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/18m-t4hI1P048K1il0-GZKH1kM6olmrDL/view",
    "pdf": {
     "paginas": 14,
     "palabras": 5900,
@@ -2965,6 +3056,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/17-R_zk1z_AcDPTvBMJ4O1BXXSz-94APr/view",
    "pdf": {
     "paginas": 13,
     "palabras": 4700,
@@ -2986,6 +3078,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Práctica propia solo en parte",
+   "pdf_url": "https://drive.google.com/file/d/1a8AyMxrTMPqxjOav_jvM6UZEjox9G4gD/view",
    "pdf": {
     "paginas": 22,
     "palabras": 10500,
@@ -3119,6 +3212,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Título abreviado: completar",
+   "pdf_url": "https://drive.google.com/file/d/1d2qZb4uJYDNq86A1fpXrL2QKsS88NWwe/view",
    "pdf": {
     "paginas": 21,
     "palabras": 8500,
@@ -3140,6 +3234,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "Título abreviado: completar",
+   "pdf_url": "https://drive.google.com/file/d/1btAP8I7GtiGyUWvMnP2AQi20EW1wKQ1Z/view",
    "pdf": {
     "paginas": 22,
     "palabras": 7400,
@@ -3161,6 +3256,7 @@ window.DATOS = {
    "lectura": "P",
    "acceso": "A",
    "observaciones": "",
+   "pdf_url": "https://drive.google.com/file/d/18MSubcDWT4mTOOEgkKHbASaqiZ7XdGTz/view",
    "pdf": {
     "paginas": 23,
     "palabras": 10000,
