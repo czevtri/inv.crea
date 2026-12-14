@@ -105,3 +105,16 @@ td, th { text-align: left; padding: .35rem .9rem .35rem 0; border-bottom: 1px so
   .cabecera { position: static; }
 }
 @media print { .cabecera { position: static; } .filtros { display: none; } }
+
+.ampliada { margin: 0 0 2rem; max-width: 62rem; }
+.ampliada .alcance { font-size: 1.08rem; margin: .4rem 0; }
+.ampliada blockquote { margin: .6rem 0 1rem; padding-left: .9rem; border-left: 4px solid var(--linea); color: var(--gris); font-style: italic; }
+.tabla-ficha { width: 100%; }
+.tabla-ficha th { width: 15rem; font-size: .88rem; color: var(--gris); padding-right: 1.2rem; }
+.nd { color: #8a8a8a; font-style: italic; }
+.aviso { border: 1.5px solid var(--acento); border-radius: 6px; padding: .5rem .8rem; }
+.aviso b { color: var(--acento); }
+.noverif { border: 1.5px dashed var(--ambar); border-radius: 6px; padding: .5rem .8rem; }
+.noverif b { color: var(--ambar); }
+.fuentes { font-size: .82rem; color: var(--gris); }
+@media (max-width: 700px) { .tabla-ficha th, .tabla-ficha td { display: block; width: auto; border: 0; padding-bottom: 0; } .tabla-ficha td { padding-bottom: .5rem; border-bottom: 1px solid var(--linea); } }

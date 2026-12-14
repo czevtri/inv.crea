@@ -146,6 +146,37 @@
     conectarChips(fr, vistaRevistas);
   }
 
+  // ---------- Ficha ampliada (datos de la página de la revista) ----------
+  function fila(nombre, valor, dudoso) {
+    return "<tr><th>" + nombre + "</th><td>" +
+      (valor ? esc(valor) : '<span class="nd">' + (dudoso ? "Sin verificar" : "La página consultada no lo indica") + "</span>") + "</td></tr>";
+  }
+  function fichaAmpliada(r) {
+    var f = r.ficha, h = '<section class="ampliada"><h3>Qué dice la revista de sí misma</h3>';
+    if (f.aviso) h += '<p class="aviso"><b>Ojo:</b> ' + esc(f.aviso) + "</p>";
+    if (f.alcance) h += '<p class="alcance">' + esc(f.alcance) + "</p>";
+    if (f.cita) h += '<blockquote>«' + esc(f.cita) + "»</blockquote>";
+    h += '<table class="tabla-ficha">' +
+      fila("Qué tipos de texto recibe", f.tipos, f.no_verificado) +
+      fila("Extensión", f.extension, f.no_verificado) +
+      fila("Imágenes y formatos no textuales", f.no_textual, f.no_verificado) +
+      fila("Idioma de los envíos", f.idioma_envio, f.no_verificado) +
+      fila("Costos para el autor", f.costos, f.no_verificado) +
+      fila("Revisión y plazos", f.revision, f.no_verificado) +
+      fila("Periodicidad", f.periodicidad, f.no_verificado) +
+      fila("Editorial", f.editorial, f.no_verificado) +
+      fila("ISSN", f.issn, f.no_verificado) +
+      "<tr><th>Cuartil en Scimago</th><td>" + (f.scimago
+        ? esc(f.scimago.cuartil) + ". SJR " + esc(f.scimago.sjr) + ". Cobertura " + esc(f.scimago.cobertura) +
+          ' (<a href="' + esc(f.scimago.url) + '" target="_blank" rel="noopener">Scimago</a>)'
+        : '<span class="nd">No aplica: Scimago solo lista revistas de Scopus</span>') + "</td></tr>" +
+      "</table>";
+    if (f.no_verificado) h += '<p class="noverif"><b>Sin verificar:</b> ' + esc(f.no_verificado) + "</p>";
+    h += '<p class="fuentes">Fuentes, consultadas el ' + esc(D.fecha) + " con lectura automatizada: " +
+      f.fuentes.map(function (x) { return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + "</a>"; }).join(" · ") + "</p></section>";
+    return h;
+  }
+
   // ---------- Vista: ficha de revista ----------
   function vistaRevista(id) {
     var r = porId[id];
@@ -162,7 +193,7 @@
       '<div class="caja"><small>Indexación</small><p>' + esc(r.indice_detalle) + "</p></div>" +
       '<div class="caja"><small>Acceso e idiomas</small><p>' + esc(r.acceso_detalle) + "</p><p>" + esc(r.idiomas) + "</p></div>" +
       (r.observaciones ? '<div class="caja"><small>Reparo</small><p>' + esc(r.observaciones) + "</p></div>" : "") +
-      "</div>" +
+      "</div>" + fichaAmpliada(r) +
       "<h3>" + arts.length + (arts.length === 1 ? " artículo de ejemplo" : " artículos de ejemplo") + "</h3>" +
       barraTeoria(arts) +
       '<ul class="articulos">' + arts.map(function (a) { return itemArticulo(a, false); }).join("") + "</ul>";
@@ -218,6 +249,7 @@
       completos.map(function (a) { return esc(a.autores.split(",")[0]) + " (" + a.anio + ")"; }).join(", ") + ".</li>" +
       "<li>El resto se clasificó leyendo solo el resumen, con una lectura automatizada. La letra de cada artículo es una primera aproximación: conviene abrirlo antes de usarlo como ejemplo.</li>" +
       "<li>La indexación se tomó de la lista oficial de Scopus (noviembre de 2026) y de Clarivate (14 de diciembre de 2026).</li>" +
+      "<li>El bloque «Qué dice la revista de sí misma» de cada ficha se tomó de las páginas de la propia revista (enfoque y alcance, normas de envío) y de Scimago, el 14 de diciembre de 2026, con lectura automatizada. Donde una página no se dejó leer, la ficha lo dice como «sin verificar». Las normas cambian: antes de enviar un texto hay que abrir la página de la revista.</li>" +
       "<li>Las cifras «en la muestra» de las fichas vienen de un muestreo anterior de unos diez artículos por revista.</li></ul>" +
       "</div>";
     cont.innerHTML = h;

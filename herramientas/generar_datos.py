@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera datos/revistas.csv, datos/articulos.csv y datos/datos.js
+"""Une datos/fuente/fichas.json a las revistas y genera datos/revistas.csv, datos/articulos.csv y datos/datos.js
 a partir de los archivos de datos/fuente/ (campos separados por «|»).
 
 Uso:  python3 herramientas/generar_datos.py
@@ -56,6 +56,13 @@ for r in revistas:
     assert cuenta[r["id"]] == r["ejemplos"], (r["id"], cuenta[r["id"]], r["ejemplos"])
     r["idiomas_cod"] = r["idiomas_cod"].split(",")
 
+fichas = json.loads((FUENTE / "fichas.json").read_text(encoding="utf-8"))
+fichas.pop("_nota")
+assert set(fichas) == ids, set(fichas) ^ ids
+csv_revistas = [{**r, "idiomas_cod": ",".join(r["idiomas_cod"])} for r in revistas]
+for r in revistas:
+    r["ficha"] = fichas[r["id"]]
+
 nombres = {r["id"]: r["nombre"] for r in revistas}
 for a in articulos:
     a["anio"] = int(a["anio"])
@@ -74,7 +81,7 @@ datos = {
 
 escribir_csv(
     RAIZ / "datos" / "revistas.csv",
-    [{**r, "idiomas_cod": ",".join(r["idiomas_cod"])} for r in revistas],
+    csv_revistas,
 )
 escribir_csv(
     RAIZ / "datos" / "articulos.csv",
