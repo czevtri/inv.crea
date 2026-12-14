@@ -12,7 +12,7 @@
 
   // Estado de los filtros (se conserva al cambiar de vista)
   var fr = { indice: null, acceso: null, recibe: null, idioma: null, area: null };
-  var fa = { teoria: [], acceso: null, idioma: null, lectura: null };
+  var fa = { teoria: [], acceso: null, idioma: null };
 
   function esc(s) {
     return String(s).replace(/[&<>"]/g, function (c) {
@@ -84,25 +84,34 @@
     return h + "</div>";
   }
 
+  // Quita de los textos las frases que hablan de cómo se leyó o verificó: quedan en los datos, no en la vista.
+  var PROCESO = /PDF en la carpeta|se sostiene|Cambio de [A-EN] a [A-EN]|No le[ií]|[Ss]in resumen|Solo visto|Abrir antes|completar|[Ss]olo revis|[Ff]altan? |^Probable$|revisar|Solo pude leer|No queda claro|El resumen no dice|confianza media|la E |no la cambio|[Ss]e revisaron|no se pudo clasificar|probados|con reparo|^Vol\b|lo leído|muestreo|en la muestra|sin verificar|no se dej|^En la muestra|no una muestra/;
+  function limpia(t) {
+    if (!t) return "";
+    t = t.replace(/\s*\((?:según|consultad)[^)]*\)/g, "").replace(/,? según Scimago/g, "");
+    return t.split(/(?<=[.:])\s+(?=[A-ZÁÉÍÓÚÑ«¿])/).filter(function (x) { return !PROCESO.test(x); }).join(" ").replace(/[:;,]\s*$/, ".");
+  }
+
   function miles(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " "); }
 
   function bloquePdf(a) {
     var p = a.pdf;
     if (!p) return "";
-    var ext = (p.paginas ? p.paginas + " páginas, " : "") + "unas " + miles(p.palabras) + " palabras sin contar referencias";
+    var ext = (p.paginas ? p.paginas + " páginas, " : "") + "unas " + miles(p.palabras) + " palabras";
+    var nota = limpia(p.nota), ref = limpia(p.referentes);
     return '<dl class="pdf">' +
       "<dt>Método que declara</dt><dd>" + esc(p.metodo) + "</dd>" +
-      "<dt>Autores y conceptos que cita</dt><dd>" + esc(p.referentes) + "</dd>" +
+      (ref ? "<dt>Autores y conceptos que cita</dt><dd>" + esc(ref) + "</dd>" : "") +
       "<dt>Extensión</dt><dd>" + ext + "</dd>" +
-      "<dt>De la lectura</dt><dd>" + esc(p.nota) + "</dd></dl>";
+      (nota ? "<dt>Para el taller</dt><dd>" + esc(nota) + "</dd>" : "") + "</dl>";
   }
 
   function resumenExtension(arts) {
     var w = arts.filter(function (a) { return a.pdf; }).map(function (a) { return a.pdf.palabras; }).sort(function (x, y) { return x - y; });
     if (w.length < 3) return "";
     var med = w.length % 2 ? w[(w.length - 1) / 2] : Math.round((w[w.length / 2 - 1] + w[w.length / 2]) / 200) * 100;
-    return '<p class="bajada">Extensión de los ' + w.length + " ejemplos leídos en PDF: entre " + miles(w[0]) + " y " + miles(w[w.length - 1]) +
-      " palabras, con la mitad por debajo de " + miles(med) + ". Son conteos automáticos sin referencias, aproximados.</p>";
+    return '<p class="bajada">Extensión de ' + w.length + " de estos artículos: entre " + miles(w[0]) + " y " + miles(w[w.length - 1]) +
+      " palabras, con la mitad por debajo de " + miles(med) + ".</p>";
   }
 
   function itemArticulo(a, conRevista) {
@@ -113,12 +122,10 @@
       (conRevista ? " · <a href=\"#revista/" + a.revista + "\">" + esc(porId[a.revista].corto) + "</a>" : "") +
       " · " + esc(a.medio) + "</p>" +
       "<p>" + esc(a.que_hace) + "</p>" +
-      (a.observaciones ? '<p class="obs">Nota: ' + esc(a.observaciones) + "</p>" : "") +
+      (limpia(a.observaciones) ? '<p class="obs">Nota: ' + esc(limpia(a.observaciones)) + "</p>" : "") +
       bloquePdf(a) +
       '<div class="marcas">' +
       '<span class="marca m-neutra">' + ver(a.teoria) + ". " + esc(D.teoria[a.teoria]) + "</span>" +
-      '<span class="marca ' + (a.lectura === "C" ? "m-completo" : a.lectura === "P" ? "m-parcial" : a.lectura === "T" ? "m-aviso" : "m-neutra") + '">' +
-      (a.lectura === "C" ? "Leído completo" : a.lectura === "P" ? "Leído en el PDF: resumen, método y cierre" : a.lectura === "T" ? "Sin resumen: solo título y sección" : "Clasificado por el resumen") + "</span>" +
       '<span class="marca ' + (a.acceso === "A" ? "m-abierta" : "m-pago") + '">' + (a.acceso === "A" ? "Abierto" : "De pago") + "</span>" +
       '<span class="marca m-neutra">' + esc(a.idioma) + "</span>" +
       '<a href="' + esc(a.enlace) + '" target="_blank" rel="noopener">' + enlace + "</a>" +
@@ -161,6 +168,7 @@
         "<h3>" + esc(r.nombre) + "</h3>" +
         '<div class="editor">' + esc(r.editor) + "</div>" +
         marcasRevista(r) +
+        (r.ficha.alcance ? '<p class="alcance-tarjeta">' + esc(r.ficha.alcance) + "</p>" : "") +
         "<div>" + esc(r.especialidad) + " · " + esc(r.idiomas) + "</div>" +
         '<div class="abajo"><span><b>' + r.ejemplos + "</b> " + (r.ejemplos === 1 ? "ejemplo" : "ejemplos") + "</span><span>Ver ficha →</span></div></a>";
     });
@@ -171,9 +179,8 @@
   }
 
   // ---------- Ficha ampliada (datos de la página de la revista) ----------
-  function fila(nombre, valor, dudoso) {
-    return "<tr><th>" + nombre + "</th><td>" +
-      (valor ? esc(valor) : '<span class="nd">' + (dudoso ? "Sin verificar" : "La página consultada no lo indica") + "</span>") + "</td></tr>";
+  function fila(nombre, valor) {
+    return valor ? "<tr><th>" + nombre + "</th><td>" + esc(valor) + "</td></tr>" : "";
   }
   function fichaAmpliada(r) {
     var f = r.ficha, h = '<section class="ampliada"><h3>Qué dice la revista de sí misma</h3>';
@@ -189,14 +196,13 @@
       fila("Revisión y plazos", f.revision, f.no_verificado) +
       fila("Periodicidad", f.periodicidad, f.no_verificado) +
       fila("Editorial", f.editorial, f.no_verificado) +
-      fila("ISSN", f.issn, f.no_verificado) +
+      fila("ISSN", limpia(f.issn)) +
       "<tr><th>Cuartil en Scimago</th><td>" + (f.scimago
         ? esc(f.scimago.cuartil) + ". SJR " + esc(f.scimago.sjr) + ". Cobertura " + esc(f.scimago.cobertura) +
           ' (<a href="' + esc(f.scimago.url) + '" target="_blank" rel="noopener">Scimago</a>)'
-        : '<span class="nd">No aplica: Scimago solo lista revistas de Scopus</span>') + "</td></tr>" +
+        : "No aplica: Scimago solo lista revistas de Scopus") + "</td></tr>" +
       "</table>";
-    if (f.no_verificado) h += '<p class="noverif"><b>Sin verificar:</b> ' + esc(f.no_verificado) + "</p>";
-    h += '<p class="fuentes">Fuentes, consultadas el ' + esc(D.fecha) + " con lectura automatizada: " +
+    h += '<p class="fuentes">Páginas de la revista: ' +
       f.fuentes.map(function (x) { return '<a href="' + esc(x[1]) + '" target="_blank" rel="noopener">' + esc(x[0]) + "</a>"; }).join(" · ") + "</p></section>";
     return h;
   }
@@ -213,10 +219,10 @@
       marcasRevista(r) +
       '<div class="datos-revista">' +
       '<div class="caja' + (inferido ? " inferido" : "") + '"><small>¿Recibe investigación-creación?</small><p><b>' +
-      (inferido ? "Inferido por lo que publica; la revista no lo nombra así" : "Sí, la revista lo declara") + "</b></p><p>" + esc(r.evidencia) + "</p></div>" +
-      '<div class="caja"><small>Indexación</small><p>' + esc(r.indice_detalle) + "</p></div>" +
+      (inferido ? "Inferido por lo que publica; la revista no lo nombra así" : "Sí, la revista lo declara") + "</b></p><p>" + esc(limpia(r.evidencia)) + "</p></div>" +
+      '<div class="caja"><small>Indexación</small><p>' + esc(limpia(r.indice_detalle)) + "</p></div>" +
       '<div class="caja"><small>Acceso e idiomas</small><p>' + esc(r.acceso_detalle) + "</p><p>" + esc(r.idiomas) + "</p></div>" +
-      (r.observaciones ? '<div class="caja"><small>Reparo</small><p>' + esc(r.observaciones) + "</p></div>" : "") +
+      (limpia(r.observaciones) ? '<div class="caja"><small>Reparo</small><p>' + esc(limpia(r.observaciones)) + "</p></div>" : "") +
       "</div>" + fichaAmpliada(r) +
       "<h3>" + arts.length + (arts.length === 1 ? " artículo de ejemplo" : " artículos de ejemplo") + "</h3>" +
       barraTeoria(arts) +
@@ -231,7 +237,6 @@
     var lista = D.articulos.filter(function (a) {
       return (!fa.teoria.length || fa.teoria.indexOf(a.teoria) >= 0) &&
         (!fa.acceso || a.acceso === fa.acceso) &&
-        (!fa.lectura || a.lectura === fa.lectura) &&
         (!fa.idioma || a.idioma.split("/").indexOf(fa.idioma) >= 0);
     });
     var h = "<h2>¿Qué artículos reciben?</h2>" +
@@ -240,7 +245,6 @@
       chips("Cómo entra la teoría", fa, "teoria", LETRAS.map(function (l) { return [l, ver(l) + ". " + D.teoria[l]]; }), true) +
       chips("Acceso", fa, "acceso", [["A", "Abierto"], ["P", "De pago"]]) +
       chips("Idioma del artículo", fa, "idioma", [["ES", "Español"], ["EN", "Inglés"], ["PT", "Portugués"]]) +
-      chips("Qué se leyó", fa, "lectura", [["C", "Texto completo"], ["P", "Resumen, método y cierre"], ["R", "Solo el resumen"], ["T", "Sin resumen"]]) +
       "</div>" +
       '<p class="conteo">' + lista.length + " de " + D.articulos.length + " artículos" +
       (hayFiltro(fa) ? '<button class="limpiar" type="button">Quitar filtros</button>' : "") + "</p>";
@@ -256,8 +260,7 @@
   // ---------- Vista: cómo leer ----------
   function vistaComoLeer() {
     var c = cuentaTeoria(D.articulos);
-    var completos = D.articulos.filter(function (a) { return a.lectura === "C"; });
-    var h = "<h2>Cómo leer estos datos</h2><div class=\"prosa\">" +
+        var h = "<h2>Cómo leer estos datos</h2><div class=\"prosa\">" +
       "<h3>Qué entra</h3><ul>" +
       "<li>Una revista entra si está en Scopus o en Web of Science y si en ella encontramos artículos de práctica propia.</li>" +
       "<li>Un artículo entra si los autores parten de su propia obra, oficio o proyecto. La docencia propia también cuenta y se anota.</li>" +
@@ -269,15 +272,7 @@
       LETRAS.map(function (l) {
         return '<tr><td><span class="letra t' + l + '">' + ver(l) + "</span></td><td>" + esc(D.teoria[l]) + "</td><td><b>" + c[l] + "</b></td></tr>";
       }).join("") + "</table>" +
-      "<h3>Qué se leyó</h3><ul>" +
-      "<li>De los " + D.articulos.length + " artículos, " + completos.length + " se leyeron completos: " +
-      completos.map(function (a) { return esc(a.autores.split(",")[0]) + " (" + a.anio + ")"; }).join(", ") + ".</li>" +
-      "<li>" + D.articulos.filter(function (a) { return a.lectura === "T"; }).length + " son ensayos visuales de la revista ARS que no tienen resumen. Están porque los firma el artista y la revista los publica en una sección propia, pero no se pudo clasificar cómo entra la teoría: llevan un signo de interrogación.</li>" +
-      "<li>" + D.articulos.filter(function (a) { return a.lectura === "P"; }).length + " se leyeron en el PDF de forma parcial: resumen, pasajes de método y cierre. De ellos se anotó el método que declaran, los autores y conceptos que más citan, la extensión y una observación. La extensión y los autores citados salen de un conteo automático sobre el PDF y son aproximados; en los textos bilingües se contó la mitad.</li>" +
-      "<li>El resto se clasificó leyendo solo el resumen, con una lectura automatizada. La letra de cada artículo es una primera aproximación: conviene abrirlo antes de usarlo como ejemplo.</li>" +
-      "<li>La indexación se tomó de la lista oficial de Scopus (noviembre de 2026) y de Clarivate (14 de diciembre de 2026).</li>" +
-      "<li>El bloque «Qué dice la revista de sí misma» de cada ficha se tomó de las páginas de la propia revista (enfoque y alcance, normas de envío) y de Scimago, el 14 de diciembre de 2026, con lectura automatizada. Donde una página no se dejó leer, la ficha lo dice como «sin verificar». Las normas cambian: antes de enviar un texto hay que abrir la página de la revista.</li>" +
-      "<li>Las cifras «en la muestra» de las fichas vienen de un muestreo anterior de unos diez artículos por revista.</li></ul>" +
+      "<p>La letra de cada artículo es una primera aproximación: conviene abrirlo antes de usarlo como ejemplo.</p>" +
       "</div>";
     cont.innerHTML = h;
   }

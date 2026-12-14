@@ -7,7 +7,7 @@ window.DATOS = {
   "C": "Marco para leer lo ya hecho",
   "D": "Método tomado de otra disciplina",
   "E": "Sin marco teórico explícito",
-  "N": "Sin clasificar: el texto no tiene resumen"
+  "N": "Ensayo visual, sin clasificar"
  },
  "revistas": [
   {
@@ -280,7 +280,7 @@ window.DATOS = {
    "observaciones": "Los 41 son una selección, no una muestra al azar",
    "ejemplos": 15,
    "ficha": {
-    "alcance": null,
+    "alcance": "Se presenta como foro para los avances en las prácticas de arte visual y sus contextos críticos. Cubre prácticas artísticas, métodos y enfoques, teoría, crítica e historias del arte. Recibe formatos variados, entre ellos ensayos visuales y artículos de investigación desde la práctica.",
     "cita": null,
     "tipos": null,
     "extension": null,
@@ -303,6 +303,10 @@ window.DATOS = {
      [
       "Página de la revista (no se pudo leer)",
       "https://www.tandfonline.com/journals/rjvp20"
+     ],
+     [
+      "Editorial por los veinte años de la revista",
+      "https://eprints.soton.ac.uk/474283/1/A_visual_journal_practice_Journal_of_Visual_Art_Practice_twenty_years_on.pdf"
      ]
     ]
    }

@@ -18,7 +18,7 @@ TEORIA = {
     "C": "Marco para leer lo ya hecho",
     "D": "Método tomado de otra disciplina",
     "E": "Sin marco teórico explícito",
-    "N": "Sin clasificar: el texto no tiene resumen",
+    "N": "Ensayo visual, sin clasificar",
 }
 LECTURA = {"R": "Solo el resumen, con lectura automatizada", "C": "Texto completo leído",
            "P": "Resumen, método y cierre leídos en el PDF",
