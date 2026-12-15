@@ -1424,7 +1424,8 @@ window.DATOS = {
    "enlace": "https://intellectdiscover.com/content/journals/crre/browse",
    "lectura": "R",
    "acceso": "P",
-   "observaciones": "Vol. 16(2); falta DOI"
+   "observaciones": "Vol. 16(2); falta DOI",
+   "resumen": "El artículo parte del interés renovado por los materiales naturales de construcción, como las arcillas y las fibras vegetales, en el diseño ecológico. Observa que las técnicas manuales tradicionales de construcción con tierra limitan las formas a masas pesadas y geometrías rectas. Los autores proponen introducir la fabricación digital para generar patrones, texturas, geometrías y comportamientos nuevos. Su método combina la impresión 3D con mezclas de suelo y una proporción alta de fibra vegetal, y diseñan vasijas inspiradas en los procedimientos de la cestería tradicional. Evaluaron modelos de computadora de distintos perfiles de pared, verticales, convexos y cóncavos, según los patrones impresos y la estabilidad de la pieza, y probaron fibras de paja de trigo, cáñamo y plátano, que dieron resultados distintos. Quieren cuestionar una estética digital dominada por plásticos y derivados del petróleo y fomentar una relación más cercana con el suelo y las plantas. Las piezas se expusieron en varios espacios de diseño. El saber que orienta el trabajo viene de la ciencia de materiales."
   },
   {
    "revista": "craft",
@@ -1438,7 +1439,8 @@ window.DATOS = {
    "enlace": "https://intellectdiscover.com/content/journals/crre/browse",
    "lectura": "R",
    "acceso": "P",
-   "observaciones": "Vol. 16(2); falta DOI"
+   "observaciones": "Vol. 16(2); falta DOI",
+   "resumen": "Los tres autores plantean que las casas del Sudeste Asiático tienen formas y significados propios que conviene conservar. Proponen hacerlo con macetas y jarrones de terracota, para el interior y el exterior de la vivienda, que combinen ideas culturales de los dos países en su ornamentación. El artículo documenta su proceso de creación en cinco pasos: buscar las fuentes de ideas, diseñar las piezas, preparar la arcilla y dar forma y ornamento al cuerpo, cocer las piezas y analizar los resultados. Como ejemplos presentan piezas inspiradas en la cometa tradicional de Kelantan, en Malasia, y en el relato de Garudeya, representado en un relieve del templo Kidal, en Malang, Indonesia. El texto se centra en la práctica y en el análisis de las piezas, sin declarar un marco teórico. Se publicó en la sección «Craft and Industry» de la revista. Sirve como ejemplo de un formato alcanzable: un proceso de taller propio contado paso a paso, con sus fuentes y sus resultados."
   },
   {
    "revista": "jcp",
@@ -1452,7 +1454,8 @@ window.DATOS = {
    "enlace": "https://intellectdiscover.com/content/journals/jcp/browse",
    "lectura": "R",
    "acceso": "P",
-   "observaciones": "Falta DOI"
+   "observaciones": "Falta DOI",
+   "resumen": "Texto de una pintora, publicado en un número de la revista dedicado a Helen Frankenthaler. Pratt parte de una idea de Frankenthaler: al rechazar las reglas, todo quedaba abierto a revisión, y las convenciones se podían cuestionar, alterar o ignorar. Señala que Frankenthaler sabía con precisión qué quería hacer, algo que muchos artistas no consiguen. Desde su propia experiencia de taller compara esa actitud con su práctica, y examina cómo una sola decisión puede cambiar la dirección y el resultado de una obra y cómo se equilibran la regulación y la intuición. Analiza también una paradoja de la libertad creativa: muchos artistas se imponen problemas o límites para orientar su proceso. Describe su propio método, que usa reglas, algoritmos y sistemas para guiar las decisiones al pintar y producir una tensión entre estructura y libertad; de ahí el título, «la burocracia de la libertad». No aplica un marco teórico: la idea sale de contrastar dos maneras de trabajar, la de Frankenthaler y la suya."
   },
   {
    "revista": "jvap",
@@ -1745,17 +1748,18 @@ window.DATOS = {
   },
   {
    "revista": "draw",
-   "autores": "(autores no visibles en la página)",
+   "autores": "",
    "anio": 2025,
    "titulo": "Palimpsest-wise soil drawings: Territorial inscriptions of time",
    "idioma": "EN",
    "medio": "Dibujo; territorio",
    "que_hace": "Dibujos de un proyecto propio hechos con microscopía, calicatas y fotografías en capas",
    "teoria": "E",
-   "enlace": "https://intellectdiscover.com/content/journals/drtp/browse",
+   "enlace": "https://doi.org/10.1386/drtp_00165_1",
    "lectura": "R",
    "acceso": "P",
-   "observaciones": "Faltan autores y DOI"
+   "observaciones": "Faltan autores y DOI",
+   "resumen": "El artículo propone maneras de pensar los suelos como archivos históricos vivos. Se apoya en la noción de «memoria del suelo», que viene de la arqueología: las condiciones del ambiente y la actividad humana se influyen entre sí y quedan registradas en el terreno. Un suelo actual guarda huellas de su formación en el presente, en el pasado reciente y en el pasado remoto, y por eso el texto lo describe como un palimpsesto, un soporte escrito varias veces. El dibujo se usa para hacer visibles esos rastros en materiales excavados. Los dibujos, hechos dentro de un proyecto de investigación llamado Just Transition, combinan escalas muy distintas: imágenes de microscopio, perfiles de calicatas y fotografías del territorio, que se cortan y se superponen en capas. El texto plantea además que dibujar los procesos históricos de formación del suelo puede sugerir alternativas para el diseño y la planificación del paisaje. La idea de palimpsesto no solo describe el suelo: decide cómo se construyen los dibujos, por capas."
   },
   {
    "revista": "draw",
@@ -1769,7 +1773,8 @@ window.DATOS = {
    "enlace": "https://intellectdiscover.com/content/journals/drtp/browse",
    "lectura": "R",
    "acceso": "P",
-   "observaciones": "Falta DOI"
+   "observaciones": "Falta DOI",
+   "resumen": "La autora estudia el dibujo de arquitectura como práctica especulativa y política en ciudades marcadas por el conflicto, el desplazamiento y el borrado de lugares. Sostiene que el dibujo puede funcionar como forma de resistencia y de imaginación cuando la arquitectura ya no puede construir. Analiza primero el «Sarajevo Project» (1993) de Lebbeus Woods, hecho durante el asedio de esa ciudad, y muestra cómo Woods usa la fragmentación, la superposición de capas y la narración en secuencia para reconstruir el espacio en el plano de las ideas. Después examina prácticas actuales que retoman métodos parecidos para resistir la violencia sobre el espacio con medios visuales. Cierra con una reflexión sobre su propia práctica: un dibujo de collage sobre Nicosia, en Chipre, ciudad dividida, donde dibujar le permite intervenir de manera especulativa en un territorio al que no se puede entrar. La obra propia llega al final y ocupa menos que el análisis de obra ajena, de modo que la teoría y los antecedentes sirven de marco para leerla."
   },
   {
    "revista": "disena",

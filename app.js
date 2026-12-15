@@ -118,7 +118,7 @@
     var enlace = /^https:\/\/doi\.org\//.test(a.enlace) ? "Abrir por DOI" : "Abrir en la revista";
     var h = '<li class="articulo"><div class="letra t' + a.teoria + '" title="' + esc(D.teoria[a.teoria]) + '">' + ver(a.teoria) + "</div><div>" +
       "<h3>" + esc(a.titulo) + "</h3>" +
-      '<p class="meta">' + esc(a.autores) + " (" + a.anio + ")" +
+      '<p class="meta">' + (a.autores ? esc(a.autores) + " (" + a.anio + ")" : a.anio) +
       (conRevista ? " · <a href=\"#revista/" + a.revista + "\">" + esc(porId[a.revista].corto) + "</a>" : "") +
       " · " + esc(a.medio) + "</p>" +
       "<p class=\"que\">" + esc(a.que_hace) + "</p>" +
