@@ -1,6 +1,6 @@
 # I+C en revistas académicas indexadas (Dic. 2026)
 
-Visualizador para el taller de investigación-creación de la Facultad de Arte y Diseño de la PUCP. Muestra 18 revistas indexadas de arte y diseño y 130 artículos de ejemplo en los que los autores parten de su propia obra, oficio o proyecto.
+Visualizador para el taller de investigación-creación de la Facultad de Arte y Diseño de la PUCP. Muestra 17 revistas indexadas de arte y diseño y 128 artículos de ejemplo en los que los autores parten de su propia obra, oficio o proyecto.
 
 ## Cómo abrirlo
 
@@ -8,9 +8,9 @@ Abre `index.html` en un navegador. No necesita servidor ni conexión. También s
 
 ## Qué muestra
 
-- **Revistas**: las 18 revistas con filtros por índice, acceso, idioma, especialidad y por si la revista declara que recibe investigación-creación o si eso se infiere de lo que publica.
+- **Revistas**: las 17 revistas con filtros por índice, acceso, idioma, especialidad y por si la revista declara que recibe investigación-creación o si eso se infiere de lo que publica.
 - **Ficha de cada revista**: evidencia de respaldo, indexación, acceso, reparos, lo que la revista dice de sí misma (alcance, tipos de texto, extensión, formatos no textuales, costos, revisión, ISSN, cuartil en Scimago, con fuentes) y sus artículos de ejemplo.
-- **Artículos de ejemplo**: los 136 artículos con filtros por cómo entra la teoría (A a E), acceso, idioma y qué se leyó.
+- **Artículos de ejemplo**: los 128 artículos con filtros por cómo entra la teoría (A a E), acceso, idioma y qué se leyó.
 - **Cómo leer estos datos**: criterios y límites.
 
 ## Límites de los datos

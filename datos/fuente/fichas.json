@@ -447,28 +447,6 @@
       ]
     ]
   },
-  "jill": {
-    "alcance": "Foro internacional para la investigación sobre ilustración en sus dimensiones cultural, política, filosófica, histórica y contemporánea. Le interesa el ilustrador como visualizador y pensador, y la ilustración como práctica de autor y como profesión.",
-    "cita": "The Journal of Illustration provides an international forum for scholarly research and investigation",
-    "tipos": "Artículos, estudios de caso de investigación, ensayos críticos y ensayos visuales.",
-    "extension": "Artículos: de 5000 a 6000 palabras. Estudios de caso: de 2000 a 3000. Ensayos críticos: de 1500 a 3000. Ensayos visuales: equivalente a 3000 palabras.",
-    "idioma_envio": null,
-    "periodicidad": "Dos números por volumen anual.",
-    "costos": null,
-    "revision": "Doble ciego: filtro editorial y luego dos evaluadores anónimos.",
-    "no_textual": "Sí: el ensayo visual es un tipo de contribución, con equivalencia de 3000 palabras.",
-    "editorial": "Intellect, Reino Unido",
-    "issn": "2052-0204 (impreso), 2052-0212 (en línea)",
-    "scimago": null,
-    "aviso": null,
-    "no_verificado": "La página no dice si ofrece acceso abierto ni cuánto cuesta.",
-    "fuentes": [
-      [
-        "Página de la revista",
-        "https://www.intellectbooks.com/journal-of-illustration"
-      ]
-    ]
-  },
   "reapi": {
     "alcance": "Revista de investigación sobre arte contemporáneo, estudios visuales, estudios de género y políticas de identidad cultural. Da peso a los métodos feministas y poscoloniales y a los estudios LGTBIQ+.",
     "cita": "es una revista de investigación que aborda diversas áreas temáticas relacionadas con el arte contemporáneo",

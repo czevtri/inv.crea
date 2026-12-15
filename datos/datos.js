@@ -774,48 +774,6 @@ window.DATOS = {
    }
   },
   {
-   "id": "jill",
-   "nombre": "Journal of Illustration",
-   "corto": "J. of Illustration",
-   "editor": "Intellect, Reino Unido",
-   "especialidad": "Ilustración",
-   "area": "artes",
-   "indice": "Web of Science",
-   "indice_detalle": "Web of Science, ESCI (Clarivate, 14-12-2026). No figura en Scopus",
-   "recibe": "Explícito",
-   "evidencia": "«practice-based research», «visual essays»",
-   "acceso": "De pago",
-   "acceso_detalle": "De pago",
-   "idiomas": "Inglés",
-   "idiomas_cod": [
-    "en"
-   ],
-   "observaciones": "Los 8 salen de un solo número",
-   "ejemplos": 8,
-   "ficha": {
-    "alcance": "Foro internacional para la investigación sobre ilustración en sus dimensiones cultural, política, filosófica, histórica y contemporánea. Le interesa el ilustrador como visualizador y pensador, y la ilustración como práctica de autor y como profesión.",
-    "cita": "The Journal of Illustration provides an international forum for scholarly research and investigation",
-    "tipos": "Artículos, estudios de caso de investigación, ensayos críticos y ensayos visuales.",
-    "extension": "Artículos: de 5000 a 6000 palabras. Estudios de caso: de 2000 a 3000. Ensayos críticos: de 1500 a 3000. Ensayos visuales: equivalente a 3000 palabras.",
-    "idioma_envio": null,
-    "periodicidad": "Dos números por volumen anual.",
-    "costos": null,
-    "revision": "Doble ciego: filtro editorial y luego dos evaluadores anónimos.",
-    "no_textual": "Sí: el ensayo visual es un tipo de contribución, con equivalencia de 3000 palabras.",
-    "editorial": "Intellect, Reino Unido",
-    "issn": "2052-0204 (impreso), 2052-0212 (en línea)",
-    "scimago": null,
-    "aviso": null,
-    "no_verificado": "La página no dice si ofrece acceso abierto ni cuánto cuesta.",
-    "fuentes": [
-     [
-      "Página de la revista",
-      "https://www.intellectbooks.com/journal-of-illustration"
-     ]
-    ]
-   }
-  },
-  {
    "id": "reapi",
    "nombre": "Arte y Políticas de Identidad",
    "corto": "Arte y Políticas de Identidad",
@@ -3146,118 +3104,6 @@ window.DATOS = {
    "resumen": "El artículo describe los procesos de investigación-creación de danzas autóctonas del Eje Cafetero colombiano. Examina cuatro manifestaciones: La estampa de la iraca, La danza de los macheteros del Quindío, La danza del polvero y La danza de los faroles. Mediante investigación-creación y sistematización de entrevistas explora cómo se crearon las danzas y su relación con la identidad cultural, su arraigo en contextos regionales y su capacidad de evocar la historia y el presente de la región. Profundiza en el papel de la investigación-creación en la conservación y renovación de estas danzas y en su adaptación al mundo actual, y examina cómo funcionan como puentes entre generaciones. El trabajo está ligado a una serie documental de televisión regional, «Haciendo pasos» (2021), en la que uno de los autores hizo el diseño de producción. Para el taller interesa porque usa «investigación-creación» como nombre del método, quince veces, y se apoya en literatura sobre danza folclórica e identidad."
   },
   {
-   "revista": "jill",
-   "autores": "Black, S.",
-   "anio": 2026,
-   "titulo": "'Yesterday Once More'",
-   "idioma": "EN",
-   "medio": "Cine; ilustración",
-   "que_hace": "Usa su propio proyecto fílmico como caso sobre la nostalgia reflexiva",
-   "teoria": "A",
-   "enlace": "https://doi.org/10.1386/jill_00141_1",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": ""
-  },
-  {
-   "revista": "jill",
-   "autores": "Butler, J.",
-   "anio": 2026,
-   "titulo": "Fitzwilliam's Dublin: Shining a light on a colonial legacy",
-   "idioma": "EN",
-   "medio": "Collage de observación",
-   "que_hace": "Describe su práctica de collages hechos in situ en Dublín",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.1386/jill_00138_7",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": ""
-  },
-  {
-   "revista": "jill",
-   "autores": "Doran, F.",
-   "anio": 2026,
-   "titulo": "Resisting inattention: Narratives of resistance for a mass audience",
-   "idioma": "EN",
-   "medio": "Novela gráfica",
-   "que_hace": "Reflexiona sobre su propia novela gráfica y obras en curso",
-   "teoria": "C",
-   "enlace": "https://doi.org/10.1386/jill_00137_1",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": ""
-  },
-  {
-   "revista": "jill",
-   "autores": "Ferencz, J.",
-   "anio": 2026,
-   "titulo": "Drawing Robin Hood Gardens: Reportage illustration as an architectural research method",
-   "idioma": "EN",
-   "medio": "Dibujo de reportaje",
-   "que_hace": "Dibujos de reportaje propios, hechos en su doctorado, como método de investigación en arquitectura",
-   "teoria": "B",
-   "enlace": "https://doi.org/10.1386/jill_00139_7",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": ""
-  },
-  {
-   "revista": "jill",
-   "autores": "Lemm, D.",
-   "anio": 2026,
-   "titulo": "Roots, ruins and remnants: Explorations of Findhorn Beach",
-   "idioma": "EN",
-   "medio": "Dibujo, serigrafía, ensamblaje",
-   "que_hace": "Muestra obras propias hechas en una playa",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.1386/jill_00136_7",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": ""
-  },
-  {
-   "revista": "jill",
-   "autores": "Lillie, R.",
-   "anio": 2026,
-   "titulo": "Some Chingford Walls: Everyday heritage and material consciousness – assembling an archive through community research",
-   "idioma": "EN",
-   "medio": "Proyecto comunitario; archivo",
-   "que_hace": "Proyecto comunitario sobre muros y patrimonio cotidiano",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.1386/jill_00140_7",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": "El resumen no dice con claridad que sea proyecto propio"
-  },
-  {
-   "revista": "jill",
-   "autores": "Mooney, A.",
-   "anio": 2026,
-   "titulo": "Illustrator as witness: Exploring traditional print as heritage-making in response to the rail tours of Nº60007 Sir Nigel Gresley on the East Coast Mainline",
-   "idioma": "EN",
-   "medio": "Grabado; ensayo visual",
-   "que_hace": "Ensayo visual sobre su investigación práctica con grabado tradicional",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.1386/jill_00134_7",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": ""
-  },
-  {
-   "revista": "jill",
-   "autores": "Parr, S.",
-   "anio": 2026,
-   "titulo": "Disposable Collection",
-   "idioma": "EN",
-   "medio": "Ensayo visual",
-   "que_hace": "Ensayo visual a partir de un póster propio",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.1386/jill_00144_7",
-   "lectura": "R",
-   "acceso": "P",
-   "observaciones": ""
-  },
-  {
    "revista": "reapi",
    "autores": "Luque Cuesta, F.; Hidalgo Rodríguez, M. C.",
    "anio": 2021,
@@ -3338,7 +3184,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2023.207142",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": "Proyecto colectivo"
+   "observaciones": "Proyecto colectivo",
+   "resumen": "Los autores proponen la investigación artística, y en particular los procesos de creación en arte generativo, como una vía posible para hacer proyectos colaborativos entre disciplinas. El trabajo se enmarca en un proyecto propio, «Ecologias do Pensamento», que forma parte del Museu Virtual Guarani e Kaiowá, hecho con comunidades indígenas de esos pueblos en Brasil. Su argumento es que desde la creación artística se puede abrir un lugar de encuentro entre distintas maneras de pensar y de producir conocimiento, y que ese encuentro obliga a revisar qué se entiende por tecnología. Se apoyan en el concepto de cosmotécnica y en las relaciones que las cosmologías indígenas establecen entre plantas y sonidos. Discuten la producción de experimentos de arte generativo en realidad virtual. Sostienen que la creación puede cumplir un papel activo de investigación: no se limita a representar o ilustrar una forma de conocimiento, sirve para acercar una a otra. A ese modo de trabajar lo llaman «metodología de atravesamiento», nombre que sale del propio proyecto. Está en portugués."
   },
   {
    "revista": "ars",
@@ -3352,7 +3199,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.11606/issn.2178-0447.ars.2025.235214",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": "Práctica propia solo en parte: es sobre todo un ensayo sobre la crítica"
+   "observaciones": "Práctica propia solo en parte: es sobre todo un ensayo sobre la crítica",
+   "resumen": "Texto del artista y profesor brasileño Ricardo Basbaum, publicado en un dossier de la revista sobre los desplazamientos de la historia y la crítica de arte entre 1970 y 2020. Parte de algunas preguntas de una entrevista suya, aparecida en un libro de 2023, sobre el papel de la crítica en el pensamiento del arte en Brasil durante los años setenta, y las conecta con su propia posición como artista en las últimas décadas. Ordena problemas de la crítica y la teoría del arte a partir de las relaciones concretas y materiales que intervienen en la producción de las obras, y entiende esa producción como una acción a la vez sensorial y conceptual; de ahí el «doble eje» del título. Trata la relación entre el circuito artístico de los setenta y el de los ochenta, la pérdida de protagonismo del crítico frente al curador y una idea de artista que va más allá de producir obras. Es un «texto de artista»: la práctica propia entra como posición desde la que se lee una historia. Está en portugués."
   },
   {
    "revista": "ars",
