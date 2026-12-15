@@ -1104,7 +1104,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.34632/jsta.2024.15896",
    "lectura": "R",
    "acceso": "A",
-   "observaciones": "Proyecto colectivo"
+   "observaciones": "Proyecto colectivo",
+   "pdf_url": "https://drive.google.com/file/d/1errdzW3PFDNLM4TuVGLzHSgx8N50Jhz-/view"
   },
   {
    "revista": "jsta",
@@ -1447,7 +1448,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2017.1347124",
    "lectura": "C",
    "acceso": "P",
-   "observaciones": "El formato más alcanzable para el taller. PDF en la carpeta Artículos del taller"
+   "observaciones": "El formato más alcanzable para el taller. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1bd_qtq7VXE0ElrDOg004iy5yXb_cM8rn/view"
   },
   {
    "revista": "jvap",
@@ -1483,7 +1485,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2017.1384974",
    "lectura": "R",
    "acceso": "P",
-   "observaciones": "Colaboración entre artista y científico. PDF en la carpeta Artículos del taller"
+   "observaciones": "Colaboración entre artista y científico. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/1TAEHATFatKtnDNTJuLJr7WoXNDzx2H_B/view"
   },
   {
    "revista": "jvap",
@@ -1622,7 +1625,8 @@ window.DATOS = {
    "enlace": "https://doi.org/10.1080/14702029.2022.2056800",
    "lectura": "C",
    "acceso": "P",
-   "observaciones": "Sirve de contraste: la teoría lee obra ya hecha. PDF en la carpeta Artículos del taller"
+   "observaciones": "Sirve de contraste: la teoría lee obra ya hecha. PDF en la carpeta Artículos del taller",
+   "pdf_url": "https://drive.google.com/file/d/10RmHl64TySRro3VtByIz_gAjdEx7dP50/view"
   },
   {
    "revista": "jvap",
