@@ -121,7 +121,8 @@
       '<p class="meta">' + esc(a.autores) + " (" + a.anio + ")" +
       (conRevista ? " · <a href=\"#revista/" + a.revista + "\">" + esc(porId[a.revista].corto) + "</a>" : "") +
       " · " + esc(a.medio) + "</p>" +
-      "<p>" + esc(a.que_hace) + "</p>" +
+      "<p class=\"que\">" + esc(a.que_hace) + "</p>" +
+      (a.resumen ? "<p class=\"resumen\">" + esc(a.resumen) + "</p>" : "") +
       (limpia(a.observaciones) ? '<p class="obs">Nota: ' + esc(limpia(a.observaciones)) + "</p>" : "") +
       bloquePdf(a) +
       '<div class="marcas">' +

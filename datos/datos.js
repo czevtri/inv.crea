@@ -943,7 +943,8 @@ window.DATOS = {
     "metodo": "Presentación de dos proyectos propios con talleres",
     "referentes": "Latour, estudios sobre estándares y medición (Busch), Zuboff",
     "nota": "Cierra con una tesis sobre cuerpos locales atrapados en estándares globales."
-   }
+   },
+   "resumen": "El autor presenta dos proyectos propios que examinan la relación entre los cuerpos humanos y la medición. Parte de la antropometría, la práctica histórica de medir cuerpos para fabricar objetos a escala humana, lograr economías de escala y sostener ideas sobre estados ideales de la humanidad. Scanning Hands explora el escaneo 3D de bajo costo, y Non-Standard Bodies es una pieza escultórica vestible e interactiva. Los dos proyectos, desarrollados con talleres, plantean el mismo problema: qué pasa cuando cuerpos locales, con prácticas y saberes individuales, quedan enlazados a redes globales de estándares compartidos. El texto se apoya en estudios sobre estándares y medición y en autores como Latour. Concluye que el cuerpo es nuestro ecosistema más local y que las interfaces entre los cuerpos y el mundo de los estándares son un terreno de disputa, porque convertir prácticas locales en rutina al servicio de la adopción global desplaza el saber de quien hace y lo vuelve más reemplazable."
   },
   {
    "revista": "jsta",
@@ -965,7 +966,8 @@ window.DATOS = {
     "metodo": "Se declara «artistic research»; talleres y exposición en un jardín botánico",
     "referentes": "Haraway, Steyerl, Kull (biosemiótica)",
     "nota": "La conclusión es breve y describe el montaje más que un hallazgo."
-   }
+   },
+   "resumen": "El autor presenta su propia investigación artística sobre la relación entre especies, hecha con tecnologías de red de código abierto, talleres y una exposición. Parte de dos observaciones: que hoy la gente construye su realidad a través de sistemas de representación en línea, y que convivimos todo el tiempo con otras especies sin tener marcos culturales que den sentido a esas experiencias. Se apoya en Haraway, en Steyerl y en la biosemiótica, que estudia los signos en los seres vivos, para proponer estrategias de investigación artística entre especies. Describe una galería sin conexión a internet instalada en el Jardín Botánico de Linz, en el mismo espacio donde se desarrollaron las obras. Su conclusión es breve y de montaje: la estética pobre del sitio web daba menos datos sensoriales y pedía más participación, y la exposición en el lugar obligaba al público a pasar de continuo entre lo virtual y lo real, mezclando arte y vida y dejando a la vista el medio."
   },
   {
    "revista": "jsta",
@@ -987,7 +989,8 @@ window.DATOS = {
     "metodo": "Relato de una obra del colectivo Cesar & Lois con un organismo vivo",
     "referentes": "Haraway, Shaviro, Simondon",
     "nota": "Acuñan un término propio, «bhiobrid» (inteligencia híbrida bio-digital); B se sostiene."
-   }
+   },
+   "resumen": "El colectivo Cesar & Lois, formado por una artista de Estados Unidos y un artista de Brasil, presenta su obra Degenerative Cultures, hecha con el organismo Physarum polycephalum, un moho mucilaginoso. La obra cruza sistemas de conocimiento microbiológicos, tecnológicos y humanos: el organismo crece sobre libros mientras un sistema digital sigue y reproduce su avance, de modo que ambos van trazando y corrompiendo textos que expresan el afán humano de dominar la naturaleza. El artículo critica la idea moderna de la mente humana como algo separado de otras inteligencias y propone aprender de la lógica de los sistemas no humanos, que favorece el crecimiento del ecosistema. Para nombrar ese cruce acuñan un término propio, «bhiobrid», una inteligencia híbrida biológica y digital. Se apoyan en Haraway, Shaviro y Simondon. El texto expone el pensamiento que llevó a integrar esas inteligencias y presenta la obra como un método de trabajo entre saber humano, microbiológico y de máquina."
   },
   {
    "revista": "jsta",
@@ -1009,7 +1012,8 @@ window.DATOS = {
     "metodo": "Proyecto de laboratorio entre ingeniería biomédica y artistas; estudio de caso",
     "referentes": "Literatura de ingeniería biomédica; historia de la imagen anatómica (Vesalio)",
     "nota": "Casi todas las referencias son de ciencia; D se sostiene."
-   }
+   },
+   "resumen": "Los autores presentan un proyecto de investigación que reúne a ingenieros biomédicos y artistas en torno a las simulaciones por computadora del flujo de la sangre, en particular en el caso de un aneurisma cerebral. Parten de que nuestra conciencia del entorno exterior y del interior del cuerpo cambia sin cesar y está mediada por las tecnologías que creamos, y de que las formas de explorar y percibir el cuerpo por dentro han cambiado mucho en el último medio siglo. El proyecto trabaja con simulaciones que combinan imagen y sonido y busca replantear cómo percibimos el interior del cuerpo en la cultura actual de la simulación. El texto sitúa ese trabajo en la historia de la imagen anatómica, desde Vesalio, y casi todas sus referencias vienen de la ingeniería biomédica. Funciona como estudio de caso de un laboratorio donde los códigos y recursos de ingenieros y artistas se mezclan para producir nuevas representaciones del cuerpo."
   },
   {
    "revista": "jsta",
@@ -1031,7 +1035,8 @@ window.DATOS = {
     "metodo": "Se declara «practice-based research»; detalla una instalación propia",
     "referentes": "Thibaud (ambientes), Helmreich, ecoacústica",
     "nota": "Admite que no hizo encuestas al público y que el efecto sobre la audiencia es una suposición."
-   }
+   },
+   "resumen": "Las autoras y autores presentan una investigación basada en la práctica sobre ecoacústica, paisajes sonoros del océano y ruido de origen humano. Preguntan cómo transmitir la experiencia de esos paisajes sonoros y de su alteración, y responden detallando una obra propia, la instalación DIS_turbation. La obra trabaja con el componente de vibración y movimiento de partículas del sonido submarino y parte de un fenómeno biológico, la bioturbación, para mostrar cómo la vibración producida por la actividad humana puede afectar a las especies del fondo marino. Declaran como métodos el apego al lugar, el desarrollo creativo y la conexión con la naturaleza. La instalación combina sensaciones visuales, sonoras y táctiles con la idea de que hacer sentir y pensar al público puede fomentar su empatía con la protección ambiental. En la discusión reconocen un límite: no hicieron encuestas, y el efecto sobre la audiencia es una suposición basada en las pocas personas con quienes pudieron conversar."
   },
   {
    "revista": "jsta",
@@ -1053,7 +1058,8 @@ window.DATOS = {
     "metodo": "Serie fotográfica propia (76 imágenes) más argumento escrito",
     "referentes": "W. J. T. Mitchell (paisaje como construcción cultural), Nesbit, Tagg; Atget, Evans, Guidi",
     "nota": "Más de la mitad de las páginas son fotografías; C se sostiene."
-   }
+   },
+   "resumen": "El autor presenta All the Sites (Todos os Sítios), un trabajo fotográfico iniciado en 2018 que él describe como un ejercicio de reflexión crítica sobre el paisaje contemporáneo. El artículo reúne un conjunto amplio de fotografías, que ocupan más de la mitad de las páginas, y un argumento escrito que explica las intenciones y los modelos de esas imágenes. La reflexión tiene dos momentos. En el primero define el término «sitio» a partir de la idea del paisaje como construcción cultural, que toma de W. J. T. Mitchell. En el segundo sitúa sus fotografías frente a la obra de tres fotógrafos, Eugène Atget, Walker Evans y Guido Guidi, para mostrar de qué tradición visual vienen y qué discurso llevan consigo. La teoría sirve aquí para leer y ubicar una obra ya hecha. El texto cierra con la lista de las 76 fotografías, tomadas entre 2018 y 2019 en lugares del norte de Portugal, con título y fecha."
   },
   {
    "revista": "jsta",
@@ -1090,7 +1096,8 @@ window.DATOS = {
     "metodo": "Ensayo audiovisual; «manifiesto como método»",
     "referentes": "Teoría queer (fracaso, vergüenza); trabajos previos del mismo grupo",
     "nota": "Texto corto (unas 2500 palabras) que acompaña una película-manifiesto; B se sostiene."
-   }
+   },
+   "resumen": "Cuatro cineastas que también son académicos presentan un ensayo audiovisual sobre la necesidad de reimaginar la producción audiovisual queer. Parten de que la narración heteronormativa domina la pantalla y de que hace falta crear relatos más diversos e inclusivos. Su método es hacer juntos una película-manifiesto: al escribirla y filmarla reflexionan sobre sus propias prácticas creativas, reúnen sus enfoques y formulan una visión compartida. El resultado defiende las prácticas sostenibles, hacer cine como forma de crear parentesco queer, las alternativas a las formas hegemónicas, la vergüenza y el fracaso queer, la adolescencia eterna y la interrupción del impulso de avanzar siempre. Sostienen que hacer un manifiesto como método anima a los creadores a cuestionar sus supuestos. El texto escrito es corto, acompaña a la película y remite a un artículo previo del mismo grupo donde desarrollan el manifiesto como método para la práctica de producción audiovisual queer."
   },
   {
    "revista": "jsta",
@@ -1142,7 +1149,8 @@ window.DATOS = {
     "metodo": "Presentación de un prototipo de software propio",
     "referentes": "Humanidades digitales (Whitelaw, Villaespesa)",
     "nota": "No hay práctica artística: es desarrollo de una herramienta para curadores; E se sostiene."
-   }
+   },
+   "resumen": "El autor presenta un prototipo de aplicación web que desarrolló para investigadores y curadores de museos. Parte de un problema: la digitalización ha ampliado el acceso a las colecciones, pero las interfaces de las bases de datos de los museos siguen ofreciendo búsquedas rígidas que estorban la investigación exploratoria en historia del arte. Su herramienta permite subir datos de colecciones, enriquecerlos con bases externas y consultarlos con libertad, con ayuda de un asistente de inteligencia artificial. Insiste en que el valor no está en la completitud o precisión de los datos ni en visualizaciones vistosas, sino en lo que aparece al aceptar que los datos son incompletos e imprecisos, «desordenados», y en las tablas que de otro modo serían difíciles o imposibles de armar. En las observaciones finales reconoce límites, como que solo admite datos estructurados y exige saber un lenguaje de consulta, y anuncia el paso siguiente: una interfaz de conversación en lenguaje natural."
   },
   {
    "revista": "jsta",
@@ -1194,7 +1202,8 @@ window.DATOS = {
     "metodo": "Proyecto de identidad visual documentado paso a paso",
     "referentes": "Frutiger, Mollerup, Raposo, Costa",
     "nota": "Formato de proyecto de diseño gráfico; E se sostiene."
-   }
+   },
+   "resumen": "El artículo expone el proceso de creación de la comunicación corporativa de Moreira da Costa Alfarrabista, una librería de libros usados de Oporto. El autor, diseñador e investigador, parte de una observación: en la región hay más de diez librerías de este tipo y pocas o ninguna cuidan su representación gráfica, de modo que afirmar la identidad con un sistema gráfico permite distinguirse. El texto documenta el proyecto paso a paso, desde el estudio de la librería y su historia hasta las decisiones de marca, tipografía y aplicaciones, y busca una narración visual con significados capaces de promover la librería en el ámbito local, regional y global. Se apoya en autores del diseño de identidad como Frutiger, Mollerup, Raposo y Costa. Cierra con una reflexión general sobre la palabra identidad, que define el contexto donde se crea una personalidad y que condensa posibilidades distintas. Es un proyecto de diseño gráfico propio contado como proceso, sin marco teórico que lo organice. Está en portugués, con resumen en inglés."
   },
   {
    "revista": "form",
@@ -1216,7 +1225,8 @@ window.DATOS = {
     "metodo": "Investigación-acción en un curso propio; dibujos colaborativos («rich pictures») antes y después, y entrevistas",
     "referentes": "Checkland (metodología de sistemas blandos), Polkinghorne",
     "nota": "Estructura clásica con dos preguntas de investigación que la conclusión responde una por una."
-   }
+   },
+   "resumen": "Las autoras cuentan una parte de un proyecto de investigación-acción hecho en su propio curso de arte en una institución de educación superior. Pidieron a los estudiantes dibujos colaborativos, que llaman «rich pictures», sobre lo que asociaban con «ir a la ópera», antes y después de una visita guiada y una función de ballet en un teatro de ópera. Plantean dos preguntas: cómo cambia la comprensión de la ópera y el ballet con la experiencia de la función, y cómo el dibujo en clase apoya el aprendizaje colaborativo y el desarrollo personal. Los datos son los dibujos, las observaciones de las docentes y las reflexiones de los estudiantes. El método del dibujo viene de la metodología de sistemas blandos de Checkland, no del arte. Concluyen que las ideas previas eran rígidas, «en blanco y negro», y que los dibujos posteriores muestran una comprensión más compleja. La conclusión responde las dos preguntas una por una."
   },
   {
    "revista": "form",
@@ -1238,7 +1248,8 @@ window.DATOS = {
     "metodo": "Ensayo en primera persona sobre una serie fotográfica propia",
     "referentes": "Abram (ecofenomenología), Sontag",
     "nota": "Cierra con un epílogo narrativo, un recuerdo de infancia, en lugar de conclusiones."
-   }
+   },
+   "resumen": "Ensayo en primera persona con el que la autora interpreta su propia serie de fotografías, «The Poetics of Thanatology»: naturalezas muertas de plantas e insectos muertos hechas en su estudio. El texto parte de un recuerdo de infancia, los libros con imágenes de la Segunda Guerra Mundial que encontraba en el estante de sus padres, y lo enlaza con la muerte y con la fotografía. Sostiene que la mirada antropocéntrica está muy arraigada y produce jerarquías entre «nosotros» y «ellos», y usa sus fotografías para examinar la empatía hacia organismos no humanos. Se apoya en la ecofenomenología de David Abram y en Susan Sontag, pero como compañía de la reflexión y no como marco que se aplica. Presenta el trabajo de estudio como un espacio de reflexión crítica, lento y sensorial, que ha puesto en cuestión su antropocentrismo y el de sus estudiantes de arte. No cierra con conclusiones, cierra con un epílogo narrativo sobre su padre y una mariposa."
   },
   {
    "revista": "form",
@@ -1260,7 +1271,8 @@ window.DATOS = {
     "metodo": "Autoetnografía reflexiva",
     "referentes": "Literatura sobre oficio y bienestar (Reynolds, Collier, Huotilainen); trabajos previos de la autora",
     "nota": "Dice cómo su caso apoya, cuestiona y amplía estudios anteriores: buen modelo de conclusión que conversa con lo publicado."
-   }
+   },
+   "resumen": "La autora, tallista con experiencia e investigadora de sus propios procesos de trabajo, siguió tallando madera durante el diagnóstico y el tratamiento de un cáncer cerebral terminal. En el artículo usa la literatura sobre oficio y bienestar psicofísico para sacar tres lecciones de esa experiencia. Primera: dirigir la atención de forma deliberada al aquí y ahora le sirvió para sobrellevar la situación. Segunda: el contacto físico con el material sostuvo su identidad de hacedora e investigadora. Tercera: al hacer los objetos se rehízo a sí misma, y el propósito de terminarlos le dio sentido. El método es una autoetnografía reflexiva. La conclusión es su parte más útil como modelo: dice qué estudios anteriores apoya su caso (Reynolds y Prior), cuáles cuestiona, porque siguió tallando incluso cuando no era placentero ni reparador (Collier, Ennis), y cuáles amplía (Huotilainen). Así muestra cómo un caso propio conversa con lo ya publicado."
   },
   {
    "revista": "form",
@@ -1282,7 +1294,8 @@ window.DATOS = {
     "metodo": "Se declara «practice-led»; grabó 43 conversaciones de taller y las analizó con análisis de conversación",
     "referentes": "Saber tácito (Polanyi, Collins); etnografía",
     "nota": "Nombra una técnica propia, Hartland Hanga; da un dato contable (10 de 43 conversaciones con humor). B se sostiene."
-   }
+   },
+   "resumen": "Entre octubre de 2021 y julio de 2022 la autora, grabadora, trabajó invitada con el colectivo británico Pine Feroda, que hace xilografías de gran formato sobre la naturaleza. Con un enfoque que declara «practice-led» desarrolló con ellos una técnica nueva de grabado, a la que puso nombre: Hartland Hanga. Mientras trabajaban registró en audio y video las conversaciones de taller, y luego las analizó con herramientas del análisis de conversación, tomadas de la etnografía, para ver cómo pasa el saber tácito de una persona a otra en tiempo real. Encuentra que los artistas inventan frases, metáforas verbales y analogías con gestos para comunicar lo que no se deja decir directamente, y propone que el humor ayuda a transmitir y fijar ese saber: 10 de las 43 conversaciones transcritas tenían humor. El saber tácito (Polanyi, Collins) no es aquí un marco aplicado después: es lo que el diseño del estudio busca captar mientras se trabaja."
   },
   {
    "revista": "form",
@@ -1304,7 +1317,8 @@ window.DATOS = {
     "metodo": "A/r/tografía; proyecto de arte en una escuela",
     "referentes": "Barad, Bourriaud, Atkinson",
     "nota": "El texto completo está en noruego (solo el resumen en inglés)."
-   }
+   },
+   "resumen": "La autora parte de un proyecto escolar propio con shibori, la antigua técnica japonesa de teñido por reserva, hecho con materiales naturales y con estudiantes de formación docente. La pregunta que discute es en qué medida un proyecto de arte así puede aumentar la conciencia sobre los problemas ambientales causados por los seres humanos. Dice que el proyecto nace de su interés por esa tradición artesanal y por la estética relacional, y lo ofrece como invitación para las escuelas noruegas. Trabaja con perspectivas posthumanas: los materiales naturales no son solo recursos al servicio de las personas, participan en una relación frágil entre quienes habitan el mundo. Cita a Barad, Bourriaud y Atkinson, y se ubica en la a/r/tografía. Hacia el final sostiene que los procesos y las relaciones con los materiales importan tanto como las telas teñidas. El texto completo está en noruego; solo el resumen tiene versión en inglés."
   },
   {
    "revista": "form",
@@ -1326,7 +1340,8 @@ window.DATOS = {
     "metodo": "Se declara «practice-based research»; ciclos iterativos cercanos a la investigación-acción",
     "referentes": "Reología de la arcilla (comportamiento no newtoniano); trabajos previos de Jorgensen",
     "nota": "La discusión vuelve a la pregunta de investigación. Cambio de E a D: el saber que guía las decisiones viene de la ciencia de materiales."
-   }
+   },
+   "resumen": "Artículo de dos ceramistas que se declara «practice-based research» y explora posibilidades creativas de la extrusión de arcilla, una técnica muy usada en la industria y poco aprovechada en la cerámica de oficio. Empieza con una breve historia y los principios del proceso. Luego cuenta cómo, en ciclos repetidos de prueba, combinaron saber tácito de taller y conocimiento teórico del material para resolver problemas técnicos, fabricando sus propias boquillas con impresión 3D, hasta llegar a una serie de jarrones con textura torcida. La pregunta de investigación está escrita de forma explícita y la discusión vuelve a ella. El hallazgo es sobre el material: la arcilla plástica bajo presión se comporta más como un fluido que como un sólido (comportamiento no newtoniano), y por eso no «respondía» al estriado de las boquillas más cónicas. La teoría que orienta las decisiones viene de la ciencia de materiales, la reología, y no de las humanidades."
   },
   {
    "revista": "form",
@@ -1348,7 +1363,8 @@ window.DATOS = {
     "metodo": "Documenta un método de oficio que usa desde 2006; entrevistas en talleres de papel tapiz",
     "referentes": "Historia del papel tapiz (Hidemark); trabajos previos de la autora",
     "nota": "Reconoce el límite de su propuesta: los clientes no quieren elegir entre varias formas de empalme."
-   }
+   },
+   "resumen": "La autora, diseñadora de patrones, presenta el «método del túnel», una técnica de diseño de papel tapiz que facilita el empalme de los rollos sin romper el patrón y que ella explora desde 2006. En este proyecto documentó cómo se usa en talleres suecos de papel tapiz, con entrevistas, y buscó sus antecedentes históricos en las condiciones de impresión y de cultura. Después probó en patrones propios qué efectos produce el método cuando el empalme se deja visible: quien instala el papel puede decidir cuánta variación tiene el patrón, por azar o por elección. Su propósito es promover patrones menos regulares y papeles de materiales sostenibles. No usa un marco teórico: el aporte es un método de oficio descrito, nombrado y clasificado. La conclusión reconoce un límite concreto, tomado de una entrevista con una jefa de diseño: la mayoría de clientes no quiere elegir entre varias formas de empalme, porque instalar ya les resulta difícil."
   },
   {
    "revista": "form",
@@ -1370,7 +1386,8 @@ window.DATOS = {
     "metodo": "Relato de una instalación propia de tejido performativo",
     "referentes": "Clark y Chalmers (mente extendida), Ingold, Malafouris, Neimanis",
     "nota": "Unas 2000 palabras y cuatro referencias: muestra que basta una idea que haya decidido algo. A se sostiene."
-   }
+   },
+   "resumen": "Texto breve, de unas 2000 palabras y cuatro referencias, en el que una artista textil describe una instalación propia de «tejido performativo». La pieza se teje mientras se activa: una banda continua de seda pasa por un telar de cintura modificado, tecnología antigua que usa la resistencia muscular para dar tensión, rodea la cintura y los lizos, se conecta con los pies y queda anclada a una olla de tinte. Si un elemento pierde el equilibrio, el sistema se cae. La pregunta es cómo se adapta un cuerpo a un oficio y cómo cambia el oficio en respuesta. La idea que organiza la obra es que cuerpo, herramienta y material se vuelven uno la extensión del otro, y la autora la apoya en la mente extendida de Clark y Chalmers, en Ingold, Malafouris y Neimanis. El concepto decide el diseño de la instalación. Cierra proponiendo la pieza como una demostración tangible de esas teorías."
   },
   {
    "revista": "form",
@@ -1392,7 +1409,8 @@ window.DATOS = {
     "metodo": "Colaboración entre investigadores y docentes («research-practice partnership») con alumnos de segundo grado",
     "referentes": "Dewey, Papert; aprendizaje «maker»",
     "nota": "El texto completo está en noruego. La práctica es docente, no obra propia."
-   }
+   },
+   "resumen": "El artículo presenta un proyecto en los «makerspaces» o talleres de creación de la escuela primaria noruega, que suelen estar a cargo de docentes de ciencias y dan poco lugar a la mirada del área de arte y oficios. Investigadoras y docentes trabajaron juntos, con un método de colaboración entre investigación y práctica («research-practice partnership»), para diseñar y hacer actividades que unieran ambos saberes con alumnos de segundo grado. La pregunta es cómo la exploración material y artística de la forma, el movimiento y la programación invita a procesos de pensamiento y creación, y cómo los docentes pueden apoyarlos. Concluyen que ese enfoque ayuda a los alumnos a descubrir y expresarse de maneras diversas, y que el taller puede tender un puente entre tradición y tecnologías nuevas. Cierran con un pedido a las direcciones escolares para que sumen docentes de arte y oficios. La práctica estudiada es docente, no obra propia. El texto completo está en noruego."
   },
   {
    "revista": "craft",
@@ -1449,7 +1467,8 @@ window.DATOS = {
    "lectura": "C",
    "acceso": "P",
    "observaciones": "El formato más alcanzable para el taller. PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/1bd_qtq7VXE0ElrDOg004iy5yXb_cM8rn/view"
+   "pdf_url": "https://drive.google.com/file/d/1bd_qtq7VXE0ElrDOg004iy5yXb_cM8rn/view",
+   "resumen": "El autor, profesor de dibujo, describe una investigación guiada por la práctica titulada «Nine Drawings» (2016). La trata como una indagación en primera persona que combina dibujo en serie, la filosofía de Bergson y un método que llama postfenomenológico. El propósito es poner a prueba la idea de investigar mediante el dibujo, intentando representar una noción difícil de Bergson: que el tiempo actúa como una fuerza. El procedimiento es concreto: dibuja líneas con bolígrafo al compás de un metrónomo, que hace sonar a velocidades cada vez mayores; cada velocidad lleva una tinta de color distinto y los resultados ocupan nueve hojas de papel milimetrado. El tiempo se interpreta con el concepto de duración de Bergson y la serie se evalúa con el método fenomenológico de las variaciones, tomado de Ihde. En la conclusión dice que quiso hacer visible una idea que suele quedarse en la mente, y que la filosofía se pone al servicio de mostrar el pensamiento propio del dibujo. El concepto define el procedimiento."
   },
   {
    "revista": "jvap",
@@ -1471,7 +1490,8 @@ window.DATOS = {
     "metodo": "Etnografía reflexiva de su propia pintura mural",
     "referentes": "Foster (el artista como etnógrafo), Geertz, Cate",
     "nota": "Concluye que pintar un mural es «etnografía en proceso»; la clasificación D se sostiene."
-   }
+   },
+   "resumen": "El autor es antropólogo y también pintor tradicional de murales de templos tailandeses. En este artículo usa su formación en antropología para pensar lo que hace cuando pinta un mural en un templo budista tailandés fuera de Tailandia. Su propuesta es leer el mural como un texto etnográfico: una superficie donde se cruzan relatos, momentos de ficción y experiencias, y donde el pintor negocia con muchas voces, entre ellas la del público que mira. Sostiene que los muralistas no solo pintaron escenas históricas y míticas, sino que fueron y son moldeados por quienes ven la obra. Discute la idea de Hal Foster del artista como etnógrafo, que separaba ambos mundos, y concluye lo contrario para su caso: pintar un mural es «etnografía en proceso», y el pintor, como el antropólogo, reflexiona de continuo sobre su práctica como un texto sin palabras."
   },
   {
    "revista": "jvap",
@@ -1508,7 +1528,8 @@ window.DATOS = {
     "metodo": "Argumento a partir de 30 años de oficio, con 23 fotografías propias como evidencia",
     "referentes": "Sekula, Barthes, Phillips",
     "nota": "Propone pensar la fotografía como colaboración con el medio y no como «toma»; B se sostiene."
-   }
+   },
+   "resumen": "Tras más de treinta años de práctica fotográfica comercial y artística, el autor parte de una observación de oficio: muchas veces la imagen que resulta no coincide con la escena que quiso registrar. Esas diferencias, a veces sutiles y a veces profundas, casi nunca previsibles, le sugieren que en la fotografía ocurre algo que la idea corriente del medio impide ver. El artículo examina cuatro supuestos de esa idea corriente y los discute con fotografías propias, que según él no fueron «tomadas» sino creadas por el acto mismo de fotografiar. De ahí propone reimaginar la fotografía como una colaboración activa entre el fotógrafo y el medio, con su manera propia de ver el espacio y el tiempo. Concluye que el lenguaje habitual sobre la fotografía limita lo que los practicantes creen posible y cómo se enseña, y que mirar las fotos en lugar de mirar a través de ellas obligaría a buscar palabras y prácticas nuevas."
   },
   {
    "revista": "jvap",
@@ -1530,7 +1551,8 @@ window.DATOS = {
     "metodo": "Relato reflexivo desde dentro de un colectivo (Critical Practice)",
     "referentes": "Raunig (prácticas instituyentes), Jarry (patafísica), Levitas",
     "nota": "Acuña un marco propio, «para/pata-instituir»; B se sostiene."
-   }
+   },
+   "resumen": "La autora escribe como integrante antigua de Critical Practice, un grupo de artistas, diseñadores, curadores e investigadores con sede en Londres, alojado en el Chelsea College of Arts, que defiende la práctica crítica del arte, su organización y su educación como bienes públicos. Describe al grupo como una cultura abierta de aprendizaje y lo sitúa frente a la crítica institucional y al intercambio entre pares. Analiza dos formatos de su repertorio, las «desconferencias» y el «archivo de futuro», y para pensarlos acuña dos términos: parainstituir, la autoorganización que permite al grupo sostenerse y reproducirse, y patainstituir, la autoorganización de la aspiración, que toma de Jarry la consigna de imaginar soluciones. Con ellos propone un marco incipiente, para/pata-instituir, que pone ambas fuerzas en tensión. Concluye que operar en ese cruce permite ensayar modos de hacer alternativos y sostenibles y mostrar por dónde podrían corregirse las instituciones de arte y de educación artística."
   },
   {
    "revista": "jvap",
@@ -1552,7 +1574,8 @@ window.DATOS = {
     "metodo": "Ensayo breve con cuatro dibujos; «dibujo relacional de procesos» desarrollado con un biólogo y un filósofo",
     "referentes": "Borges, Dupré",
     "nota": "Formato muy corto (unas 1300 palabras): muestra que una revista Q1 publica textos breves que acompañan obra."
-   }
+   },
+   "resumen": "La artista e investigadora presenta una serie de dibujos hechos dentro del proyecto interdisciplinario «Representing Biology as Process» (2017-2021), en el que trabajó con un biólogo celular y un filósofo de la biología. El proyecto responde al interés creciente por entender la biología como proceso y busca imágenes que representen los sistemas vivos de forma más dinámica. De ese trabajo sale un procedimiento que la autora llama «dibujo relacional de procesos»: guiado por principios de coreografía, reúne en una misma hoja relaciones entre energía, tiempo, movimiento y entorno a escala molecular, celular y de organismo. Los dibujos son representaciones híbridas, con elementos visuales, numéricos y lingüísticos, que ofrecen nuevas comprensiones y abren preguntas para la investigación. El texto es muy breve: toma de Borges la imagen del jardín de senderos que se bifurcan para pensar los caminos posibles de la división celular y cierra con cuatro dibujos de la serie «Mitosis Score»."
   },
   {
    "revista": "jvap",
@@ -1574,7 +1597,8 @@ window.DATOS = {
     "metodo": "Ensayo visual; se declara «practice-led»",
     "referentes": "Farocki (montaje blando), Lury, Pantenburg",
     "nota": "Dicen expresamente que no buscan «teorizar» su video sino presentar las superficies que aparecen en él; A se sostiene."
-   }
+   },
+   "resumen": "Los autores parten de su video Seed, Image, Ground (2020), encargado por el Fotomuseum Winterthur, que trata las superficies del crecimiento vegetal en relación con las superficies de los medios, como pantallas e imágenes. El ensayo visual trabaja con la noción de «montaje blando» de Harun Farocki, que describe la relación entre imágenes puestas una junto a otra en pantalla dividida. Advierten que su objetivo no es teorizar su propio video, sino presentar la serie de superficies y escalas que aparecen en él: superficies de territorio, de plantas, de cultivo, de datos. Las imágenes se construyen sobre otras imágenes, y en eso consiste, dicen, el enfoque guiado por la práctica. La pregunta que organiza video y texto es cómo se ven las imágenes del crecimiento. Usan también la idea de «espacio de problema» de Celia Lury para pensar el valor metodológico de la pantalla dividida. Cierran afirmando que componer imágenes y componer conceptos son parte del mismo trabajo de montaje."
   },
   {
    "revista": "jvap",
@@ -1596,7 +1620,8 @@ window.DATOS = {
     "metodo": "Investigación «practice-based»: analiza a dos pintoras (Mehretu, Calame) y lleva lo hallado a su pintura en sitio",
     "referentes": "Nuevo materialismo (Bennett), Schwabsky",
     "nota": "El nuevo materialismo aparece como contexto y como lente al final; la guía de las decisiones viene más de las dos pintoras que del concepto. A con reparo."
-   }
+   },
+   "resumen": "La autora, pintora, investiga cómo hacer pinturas en las que el entorno sea protagonista creativo y no objeto pasivo de representación. Primero analiza la obra de dos pintoras, Julie Mehretu e Ingrid Calame, para ver cómo registran la experiencia de un lugar. Luego usa lo que encuentra para guiar su propia investigación desde la práctica, que consiste en pintar directamente en los lugares y con ellos, atendiendo a la relación entre gesto y proceso. Todo se contextualiza con la teoría del nuevo materialismo. Sus hallazgos son tres: lo imprevisible del proceso permite registrar el lugar de un modo sensible a los materiales y al sitio; el gesto revela algo del mundo material e inmaterial; y el diálogo entre distintos modos de representación da una visión densa y compleja del lugar. Concluye que el entorno, los materiales y la artista pueden verse como actores, y que en sus negociaciones, visibles en el lienzo, aparece una imagen del lugar menos cargada de relatos previos."
   },
   {
    "revista": "jvap",
@@ -1611,7 +1636,8 @@ window.DATOS = {
    "lectura": "C",
    "acceso": "P",
    "observaciones": "Escrito como artículo científico (materiales y métodos, resultados), sin teoría del arte: muestra que una investigación de taller se publica así. Casi todas las estampas son de artistas invitados. PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/1YTXKmueLhcCVilkhn-3ZoRFylVn70n8O/view"
+   "pdf_url": "https://drive.google.com/file/d/1YTXKmueLhcCVilkhn-3ZoRFylVn70n8O/view",
+   "resumen": "Artículo escrito con la estructura de un texto científico, con materiales y métodos y resultados, y sin teoría del arte. El washi es el papel japonés hecho a mano con corteza de arbustos nativos, muy usado en grabado; quienes han aprendido su técnica de formación de hojas suelen importar fibras japonesas porque no se han identificado alternativas. Los autores proponen la Dirca, un arbusto de América del Norte, como fuente de fibras parecidas. Hicieron papel a mano con corteza de Dirca mexicana y pidieron a grabadores y artistas de origami que crearan piezas originales con él, para evaluar cómo responde a distintas técnicas y al plegado complejo. Concluyen que el papel sirvió para huecograbado, litografía, relieve, impresión digital y serigrafía, y para esculturas de origami, y que sus rasgos atractivos son la transparencia, la delgadez y la textura. Casi todas las estampas son de artistas invitados. Muestra que una investigación de taller sobre un material también se publica en una revista de arte."
   },
   {
    "revista": "jvap",
@@ -1626,7 +1652,8 @@ window.DATOS = {
    "lectura": "C",
    "acceso": "P",
    "observaciones": "Sirve de contraste: la teoría lee obra ya hecha. PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/10RmHl64TySRro3VtByIz_gAjdEx7dP50/view"
+   "pdf_url": "https://drive.google.com/file/d/10RmHl64TySRro3VtByIz_gAjdEx7dP50/view",
+   "resumen": "El artículo investiga los espacios, percibidos y reales, que la pintura crea y ocupa. Se centra en dos proyectos propios de la autora que incorporan elementos escultóricos y exploraciones en sitios específicos, y los ubica en una tendencia de la pintura contemporánea a llevar el gesto fuera de la superficie plana del lienzo. La autora dice que busca también establecer una relación entre teoría y práctica: analiza su propio trabajo con el apoyo de la fenomenología de Merleau-Ponty sobre la percepción ligada al cuerpo, según la cual la sensación es un proceso activo y la vista trabaja junto con el tacto y el movimiento. El análisis recorre la evolución de su práctica, desde el lienzo plano hasta instalaciones extensas en el terreno de una aldea del Himalaya, para explorar cómo la pintura actual incorpora el espacio y responde a él. Discute también a Michael Fried. Sirve de contraste en el taller: aquí la teoría lee una obra que ya estaba hecha."
   },
   {
    "revista": "jvap",
@@ -1641,7 +1668,8 @@ window.DATOS = {
    "lectura": "C",
    "acceso": "P",
    "observaciones": "Formato breve: notas e imágenes, con cuatro referencias. Las decisiones concretas (dar color, buscar sonido) las dispara un interlocutor, no el concepto. Acuña términos propios («good forms»). PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/1u2mIZT2R19ikf3qR4nlRq8OhFNBAHqBc/view"
+   "pdf_url": "https://drive.google.com/file/d/1u2mIZT2R19ikf3qR4nlRq8OhFNBAHqBc/view",
+   "resumen": "Texto breve, de notas e imágenes, con cuatro referencias. La autora, fotógrafa, trabaja con una colección de fotografías hechas en Sierra Leona en 1934 por un investigador que reunía datos, en una relación desigual de poder propia de la situación colonial; la colección está en el Nederlands Fotomuseum de Róterdam. Su pregunta es cómo las intervenciones artísticas pueden dar otra información sobre esas fotos y a la vez «reencuadrarlas», en sentido literal y figurado, para aportar al pensamiento decolonial. Reencuadra tres de ellas ampliando el marco de cada foto dentro de la colección, con imágenes producidas por ella y con personas que hoy viven en Sierra Leona. Presenta el trabajo como una metodología de investigación artística basada en la manera en que Jacques Rancière sitúa la práctica artística. Las decisiones concretas, como dar color o buscar sonido, las provoca un interlocutor del lugar más que el concepto. Acuña un término propio, «good forms», que da título al texto."
   },
   {
    "revista": "jvap",
@@ -1656,7 +1684,8 @@ window.DATOS = {
    "lectura": "C",
    "acceso": "P",
    "observaciones": "Curaduría propia con obra de 30 artistas, contada después de la exposición. PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/1c4SwJFkb8OLl5gQp9BAz-WIpYSAI3Zg7/view"
+   "pdf_url": "https://drive.google.com/file/d/1c4SwJFkb8OLl5gQp9BAz-WIpYSAI3Zg7/view",
+   "resumen": "El artículo nace de una colaboración curatorial de los autores en Chicago en 2021. Aloi y Yang, educadores y artistas dedicados a la representación de la naturaleza en el arte, organizaron juntos «Earthly Observatory», una exposición con trabajos de treinta artistas y colaboradores en seis salas. Aquí reflexionan, después de la muestra, sobre su origen y sus ambiciones. Defienden el cruce entre disciplinas como la mejor manera de acercarse a lo no humano y explican cómo llegaron a los cinco ejes de la exposición, entre ellos «Condiciones de representación», «Visibilidades relativas» y «Vulnerabilidad y comunidad». Cada eje ordenó obras muy variadas y dio cohesión al conjunto, y cada uno aprovecha para la práctica una idea de Donna Haraway: las perspectivas parciales o saberes situados. Estar situado, en un lugar concreto, cuestiona la tradición que separa naturaleza y cultura y pretende verlo todo desde arriba. El concepto organiza decisiones: qué mostrar, cómo tratar lo vivo y qué objetos no artísticos poner junto a las obras."
   },
   {
    "revista": "jvap",
@@ -1671,7 +1700,8 @@ window.DATOS = {
    "lectura": "C",
    "acceso": "A",
    "observaciones": "Modelo general del grupo, con un reparo: la mayor parte del texto expone teoría y las decisiones de taller ocupan poco. Usa el término «research-creation». Este artículo es de acceso abierto. PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/1rDAMAME5tGVfePbhJOo7_ZN-aNTFsJLm/view"
+   "pdf_url": "https://drive.google.com/file/d/1rDAMAME5tGVfePbhJOo7_ZN-aNTFsJLm/view",
+   "resumen": "Las autoras discuten los aportes de dos proyectos propios de pintura, que llaman de investigación-creación («research-creation»), centrados en la práctica de pintar y en la materia de la pintura, en diálogo con las posthumanidades críticas y el nuevo materialismo. Entienden la investigación artística como un campo de conocimiento, no como un método, que busca saber en dimensiones subjetivas y afectivas y formas de entender el mundo que no repitan los modos de pensar establecidos. Reflexionando sobre el proceso de pintar desde el nuevo materialismo, definen el acto de pintar como un ensamblaje de entidades humanas y no humanas. En el taller, ese marco las lleva a dejar la abstracción geométrica planificada: una abre zonas de gesto improvisado y la otra incorpora hilos y gesto repetitivo. Concluyen que pintar dentro de ese marco permite modificar los registros afectivos personales y transformar la propia subjetividad. Un reparo: la mayor parte del texto expone teoría y las decisiones de taller ocupan poco. Es de acceso abierto."
   },
   {
    "revista": "jvap",
@@ -1693,7 +1723,8 @@ window.DATOS = {
     "metodo": "Ensayo visual bilingüe (inglés y chino) derivado de una tesis doctoral «practice-based»",
     "referentes": "Derrida, Damisch, Ghilardi",
     "nota": "Unas 2000 palabras y 7 imágenes con textos poéticos; A se sostiene por la forma."
-   }
+   },
+   "resumen": "La autora presenta su práctica de «pintura de expansión» en forma de ensayo visual. El término viene de su tesis doctoral basada en la práctica, Shaping Shadows (2018), donde propuso una forma de pintura en el campo expandido que combina la fenomenología con enfoques chinos de la pintura y en la que importa menos el campo que el acto mismo de expandir. Aquí ensaya otra manera de pensar esa práctica: como en la pintura china a la tinta, donde imagen y palabra comparten el mismo plano y piden ser vistas y leídas por igual, el artículo pone en pie de igualdad fotografías de sus instalaciones y textos breves, de tono poético, escritos en inglés y en chino. Esa relación entre imagen y texto busca reflejar la relación ambigua entre el cuerpo del espectador y la obra en las instalaciones. El resultado tiene unas dos mil palabras y siete imágenes de piezas hechas entre 2015 y 2024 con papel, seda, madera y tela."
   },
   {
    "revista": "jvap",
@@ -1708,7 +1739,8 @@ window.DATOS = {
    "lectura": "C",
    "acceso": "P",
    "observaciones": "Modelo exigente de teorizar desde la práctica. PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/1TdRY8X2ShEommPICGKlT7V8GeyQFUG4T/view"
+   "pdf_url": "https://drive.google.com/file/d/1TdRY8X2ShEommPICGKlT7V8GeyQFUG4T/view",
+   "resumen": "El autor, pintor, parte de una crítica: el arte de apropiación se ha teorizado sobre todo con marcos semióticos y posmodernos, que leen la obra como signo y como crítica institucional. Propone otra noción, el «arte de apropiación mutualista», como marco que nace de la práctica y entiende la apropiación como un proceso recíproco entre el artista y su fuente. Define el mutualismo como un modo de trabajar material y corporal, en el que las condiciones físicas del objeto apropiado influyen en las decisiones del artista, de modo que el sentido se produce entre ambos y no se impone a un signo inerte. Conversa con teóricos como Isabelle Graw y Jan Verwoert y con artistas como R. H. Quaytman, y se distingue de la teoría de la «Pictures Generation» precisando cómo la reciprocidad ocurre en procedimientos de taller. Usa su propia investigación desde la práctica para mostrar cómo operan el saber tácito, la mirada prolongada y el pensamiento especulativo. Es un modelo exigente de teorizar desde la práctica."
   },
   {
    "revista": "draw",
@@ -1758,7 +1790,8 @@ window.DATOS = {
     "metodo": "Presentación de obra: texto breve y créditos de dos videos",
     "referentes": "Sin aparato teórico visible en lo leído",
     "nota": "Publicado en español e inglés a doble columna. E se sostiene."
-   }
+   },
+   "resumen": "Presentación breve de una obra propia de los autores, «Coreografías» (Choreographies): dos videos que corren en simultáneo y en bucle, de casi tres minutos, mostrados en la cuarta Trienal de Arquitectura de Lisboa en 2016. Los videos reúnen sobre todo animaciones infantiles y películas cómicas de Estados Unidos y de la Unión Soviética, hechas entre 1921 y 1980, donde aparecen vigas de acero y paneles de hormigón en obras de edificios en altura. Los autores observan que vigas y paneles suelen dar continuidad a las coreografías sin dejar caer a los personajes, y leen en eso la fe en las ideologías que sostenían a cada país. Dicen que el proyecto busca mostrar la «construcción» conceptual de los lugares de construcción en su dimensión política y cultural. El texto es corto, bilingüe, y no declara método ni autores de referencia: es un ejemplo de presentación de obra con una idea que la organiza, más que de artículo con marco."
   },
   {
    "revista": "disena",
@@ -1780,7 +1813,8 @@ window.DATOS = {
     "metodo": "Investigación desde la práctica con diseño especulativo y entrevistas (sección «Dossier»)",
     "referentes": "Stengers (la figura del idiota), Glanville (cibernética), Sterling",
     "nota": "Bilingüe a doble columna. La conclusión mira el Internet de las Cosas «bajo la mirada de un idiota»: A se sostiene."
-   }
+   },
+   "resumen": "La autora parte de una investigación práctica en diseño sobre el mercado de las «casas inteligentes» y la tecnología del Internet de las Cosas, que promete hogares, ciudades y cuerpos más eficientes. Su intervención se basa en una figura conceptual, el «idiota», que toma de la filósofa Isabelle Stengers: alguien que no acepta lo que todos dan por sabido y obliga a ir más despacio. Con esa figura diseña situaciones especulativas y hace entrevistas para interrogar los supuestos de la tecnología y los procesos de conocimiento que hay detrás de ella, es decir, qué «aprenden» los algoritmos sobre nosotros y cómo. Aquí el concepto no se aplica después a una obra terminada: define el procedimiento del proyecto. Cita también a Glanville, de la cibernética, y a Sterling. La conclusión sostiene que la provocación «idiótica» permite reflexionar, mediante escenarios posibles, sobre la expansión de la lógica algorítmica en la vida doméstica y abrir preguntas sobre lo que ese desarrollo puede traer."
   },
   {
    "revista": "disena",
@@ -1816,7 +1850,8 @@ window.DATOS = {
     "metodo": "Prototipos especulativos y «etnografías exógenas» (sección «Dossier»)",
     "referentes": "Kohn, Haraway, Jiménez",
     "nota": "Bilingüe a doble columna. No leí una conclusión separada."
-   }
+   },
+   "resumen": "El artículo tiene dos objetivos: discutir el giro del diseño colaborativo hacia las relaciones entre especies, a partir de un proyecto propio de los autores llamado «Los animales urbanos y nosotros», y considerar el interés reciente de la antropología por ir «más allá de lo humano». Trata del papel de los prototipos de diseño especulativo como medios para intervenir en la vida cotidiana y explorar, quizá facilitar, relaciones nuevas entre personas y seres no humanos. Proponen juntar la especulación del diseño con lo que llaman una «etnografía exógena», que intenta volver extraño lo que se considera corriente. Los autores con los que conversan son Kohn, Haraway, Helmreich y Corsín Jiménez. Hacia el final sostienen que prototipar es una forma de especular que permite indagar relaciones posibles, y que esa mirada debería tener lugar en una antropología del diseño. Es un texto de diseño donde el concepto y el método se arman a la vez desde el proyecto."
   },
   {
    "revista": "disena",
@@ -1838,7 +1873,8 @@ window.DATOS = {
     "metodo": "Análisis de dos proyectos propios de participación pública (sección «Dossier»)",
     "referentes": "Latour, Marres, Michael",
     "nota": "Bilingüe. Propone cambiar a qué y cuándo se invita a participar; B se sostiene."
-   }
+   },
+   "resumen": "Las autoras, diseñadoras e investigadoras suecas, discuten lo que llaman las «políticas de invitar» en el diseño participativo. Proponen cambiar a qué se invita a la gente y cuándo. En lugar de convocar a los interesados antes de que una tecnología entre en uso, defienden invitarlos a formular juntos los problemas que aparecen mientras se convive con ella. Se apoyan en dos proyectos propios de participación pública, «Hilos» y «Desenredar / Repetir», y muestran que esa «coarticulación» surge de la combinación entre las invitaciones, los materiales que ellas llevan a la mesa y las respuestas de los participantes. Observan que los temas aparecen de manera más inventiva justo cuando los supuestos de la invitación no calzan con la forma en que la gente vive con las tecnologías. Conversan con Latour, Marres y Michael. El concepto que proponen sale de su práctica y vuelve sobre ella: sirve de ejemplo de cómo nombrar algo que el propio trabajo enseñó."
   },
   {
    "revista": "disena",
@@ -1860,7 +1896,8 @@ window.DATOS = {
     "metodo": "Antología comentada de técnicas probadas en talleres de su laboratorio («Artículo de investigación original»)",
     "referentes": "Latour, Marres",
     "nota": "Bilingüe; es el texto más largo del lote (32 páginas)."
-   }
+   },
+   "resumen": "Ensayo largo, de 32 páginas, en el que el autor, diseñador en el médialab de SciencesPo en París, ordena algunas técnicas de diseño que se han probado en ese laboratorio para indagar en asuntos públicos. Aclara que no propone métodos generales: lo llama un reporte de experiencia y una sistematización tentativa, una antología comentada de ideas y experimentos. Las técnicas buscan explorar problemas sociales, técnicos y políticos recogiendo sus huellas, descripciones e historias parciales para llevarlas a un espacio público donde se puedan cuestionar, y complementan los métodos digitales del laboratorio. Las agrupa en dos movimientos: el primero intenta producir una representación localizada del asunto, y el segundo invita al público a acercarse lo más posible al problema. Trabaja cerca de Latour, con quien colaboró en el proyecto AIME y en la exposición «Reset Modernity!», y de Marres. Cierra diciendo que estos relatos colectivos no pretenden resolver un asunto, invitan a reiniciar la indagación."
   },
   {
    "revista": "disena",
@@ -1882,7 +1919,8 @@ window.DATOS = {
     "metodo": "Relato de un proyecto propio de estructura para un festival («Artículo de investigación original»)",
     "referentes": "Latour, Barad, DeLanda, Bennett, Ingold, Farías",
     "nota": "Bilingüe. Mucha carga teórica para un solo proyecto."
-   }
+   },
+   "resumen": "El autor, arquitecto, propone un marco conceptual y esboza un método para pensar la relación entre quien diseña y el objeto diseñado. Parte de una experiencia propia: el diseño de una estructura ligera para un festival de arquitectura. Primero repasa las corrientes que acercan lo no humano al diseño (Latour, Barad, DeLanda, Bennett, Ingold) para leer el material como algo con vitalidad y capacidad de actuar. Luego redefine dos conceptos, «morfogénesis» y «autopoiesis», para que sirvan al diseño de arquitectura. Dice que el método, al que llama «analog computing», surge de las tensiones y resonancias entre la teoría y el caso práctico. En las conclusiones lo describe como un trabajo de ida y vuelta, sin anclarse a dibujos previos, comprometido en cada paso con agentes externos que pueden sabotear, modificar o enriquecer el diseño. Lleva mucha carga teórica para un solo proyecto, lo que sirve para discutir cuánta teoría necesita un artículo."
   },
   {
    "revista": "disena",
@@ -1904,7 +1942,8 @@ window.DATOS = {
     "metodo": "Sección «Proyecto»: lleva técnicas de magia al diseño y las prueba en talleres",
     "referentes": "Norman (diseño), Macknik y Martinez-Conde (neurociencia de la magia)",
     "nota": "Bilingüe. Las fuentes son de psicología y neurociencia, no de teoría del arte."
-   }
+   },
+   "resumen": "Texto de la sección «Proyecto» escrito por un diseñador chileno. Parte de una observación: los magos entienden la percepción humana de manera empírica, hasta el punto de poder manejarla, y ese saber sirve al diseño. Presenta su proyecto Técnicas de la Magia Aplicadas al Diseño (TMAD), que estudia técnicas de los magos para conocer los procesos cognitivos de las personas y enriquecer el método de proyecto en diseño de interacción, de servicios y de información. Desarrolla a fondo una técnica, «Informar la acción», derivada del análisis de un tipo de ilusión, que permite incorporar elementos a la experiencia de una persona de forma natural. Sus fuentes vienen de la psicología y la neurociencia de la magia (Macknik y Martinez-Conde) y del diseño (Norman, Nielsen). La conclusión defiende el valor de poner nombre: diseñadores con experiencia ya aplican estas prácticas por intuición, pero sin nombre no se pueden identificar ni repetir. Dice que hay más de diez técnicas en desarrollo."
   },
   {
    "revista": "disena",
@@ -1926,7 +1965,8 @@ window.DATOS = {
     "metodo": "Reflexión sobre un curso propio de arquitectura con codiseño",
     "referentes": "Puig de la Bellacasa (cuidado), Haraway, Stengers",
     "nota": "Cierra con una «coda» narrativa, no con conclusiones. Práctica docente."
-   }
+   },
+   "resumen": "El autor, profesor de arquitectura en la Universidad de Alicante, reflexiona sobre qué es educar y cómo incorporar asuntos ecológicos en la práctica de la arquitectura. Analiza un curso propio en el que los estudiantes simulan procesos de convivencia entre especies, pensados como intentos de biorremediación para territorios deteriorados. Cada artefacto diseñado se trata como una «materia vibrante» que coopera y responde dentro del grupo, no como un simple objeto. El método usa estrategias de codiseño e incorpora el juego como modo de «entrar» en el paisaje. Las ideas que acompañan el curso vienen de Puig de la Bellacasa, sobre el cuidado, de Haraway y de Stengers. No termina con conclusiones: cierra con una «coda» narrativa que cuenta cómo, días después de la evaluación, algunas de las piezas se llevaron al prado de montaña para el que se habían concebido. La práctica de la que parte es docente, lo que conviene tener presente al usarlo como ejemplo."
   },
   {
    "revista": "disena",
@@ -1948,7 +1988,8 @@ window.DATOS = {
     "metodo": "Reflexión sobre su docencia y trabajos de fin de grado; entrevistas",
     "referentes": "Viveiros de Castro, Célia Xakriabá, pensamiento afro-indígena",
     "nota": "Práctica docente. Tiene «Reflexiones finales»."
-   }
+   },
+   "resumen": "La autora, arquitecta y docente, reflexiona sobre cómo cambió su práctica de enseñanza universitaria a partir de su acercamiento al pensamiento afroindígena brasileño y a su relación con el pensamiento decolonial en el diseño. Relaciona su encuentro con un grupo de mujeres yawanawá, en la Amazonía brasileña, con giros personales y docentes dentro del campo de la arquitectura. Analiza las estrategias que aplicó como docente y los trabajos de fin de grado que acompañó en la Facultad de Arquitectura y Urbanismo de la Universidad Federal de Río de Janeiro, con apoyo de entrevistas. Los autores con los que piensa son Viveiros de Castro y Célia Xakriabá. En las reflexiones finales sostiene que estas prácticas docentes, al reconocer la conexión entre humanos y no humanos en la creación de mundos compartidos, desafían los modelos habituales de la academia de arquitectura y abren espacio para ensayar otras metodologías. La práctica de la que parte es docente, no obra propia."
   },
   {
    "revista": "disena",
@@ -1970,7 +2011,8 @@ window.DATOS = {
     "metodo": "Investigación-acción participativa y codiseño tras la erupción de La Palma",
     "referentes": "Gilligan (ética del cuidado), Haraway, Braidotti, Despret",
     "nota": "Los mismos autores publicaron en 2021 otro artículo sobre su trabajo de codiseño (en REAPI). Cambio de E a D: el método declarado, investigación-acción participativa, viene de las ciencias sociales."
-   }
+   },
+   "resumen": "En 2021 la erupción volcánica de La Palma, en Canarias, duró 85 días y desplazó a más de siete mil personas, dos mil de las cuales no pudieron volver a su casa. En ese contexto los autores, investigadores de diseño de la Universidad de La Laguna, plantean un aporte desde el diseño a partir de la creación cultural y artística, entendida como un ensamblaje de personas y materiales. Es una investigación situada, hecha sobre todo con mujeres de la periferia rural, dentro del proyecto Mestura La Palma. El método declarado es investigación-acción participativa con codiseño, que viene de las ciencias sociales, y produce dispositivos y relatos de memoria, arraigo y resiliencia. Piensan con la ética del cuidado de Gilligan y con Haraway, Braidotti y Despret. Los mismos autores publicaron en 2021 otro artículo sobre su trabajo de codiseño, que también está en esta selección, de modo que se puede ver cómo una línea de práctica da más de un artículo."
   },
   {
    "revista": "disena",
@@ -1992,7 +2034,8 @@ window.DATOS = {
     "metodo": "Ensayo situado («texto-textil») desde un taller textil propio",
     "referentes": "Federici, Calderón, Bustos; epistemología feminista",
     "nota": "C se sostiene."
-   }
+   },
+   "resumen": "Las autoras, que se presentan como investigadoras y textileras, llaman a su escrito un «texto-textil». Proponen una reflexión situada sobre las prácticas de creación textil como conocimiento del cuerpo y como formas de recomponer lo afectivo, lo político de pequeña escala y lo que se entiende por saber. Desde una mirada feminista, y a partir de sus propias trayectorias, tratan el textil como metáfora material y como tecnología sensible que permite pensar otras relaciones. Entre sus materiales está un taller propio de foto-bordado con mujeres que viven en un campamento en Temuco, en 2023. Conversan con Federici y con autoras latinoamericanas del campo textil. En las conclusiones dicen que buscaron pensar el zurcir, bordar, coser y tejer más allá de un hacer invisible: como gestos sensibles y políticos, y como metáforas de la recomposición cotidiana de lo común y de las formas de tocar y ser tocadas. La teoría funciona como marco para leer lo hecho."
   },
   {
    "revista": "disena",
@@ -2014,7 +2057,8 @@ window.DATOS = {
     "metodo": "Estudio de caso con prototipado iterativo y talleres de codiseño",
     "referentes": "Tuhiwai Smith (metodologías decoloniales), Rivera Cusicanqui, Sanders y Stappers",
     "nota": "Explica cómo los problemas del primer prototipo cambiaron la herramienta: decisión de proceso bien contada. B se sostiene."
-   }
+   },
+   "resumen": "La autora, diseñadora y profesora, sostiene que las metodologías tradicionales del diseño sirven sobre todo a intereses occidentales y coloniales, y pide a quienes diseñan reconsiderar las bases de su práctica con teorías y métodos decoloniales. Trabaja un estudio de caso propio en el contexto de la migración entre México y Estados Unidos. Propone los textiles y los artefactos culturales como herramientas de diseño, con una metodología basada en historias orales, tradiciones y enfoques locales: usa faldas sin confeccionar como lienzos donde las participantes cuentan. Se apoya en Tuhiwai Smith, Rivera Cusicanqui y Sanders y Stappers. Lo más útil como modelo está en la discusión: cuenta que el prototipado repetido cambió la herramienta, que los problemas del primer prototipo llevaron a crear herramientas complementarias y que añadió elementos de juego para restar peso a la habilidad artística. Es una decisión de proceso bien contada, y el concepto de herramienta sale del trabajo mismo."
   },
   {
    "revista": "disena",
@@ -2036,7 +2080,8 @@ window.DATOS = {
     "metodo": "Sección «Proyecto»: relato de un taller colectivo de arquitectura (República Portátil)",
     "referentes": "Tschumi, Simondon, Haraway; la noción de cosmotécnica",
     "nota": "Cambio de E a C: usa conceptos nombrados para leer lo construido (confianza media, leído resumen y cierre)."
-   }
+   },
+   "resumen": "Texto de la sección «Proyecto» sobre el Taller Social Latinoamericano hecho en Manizales, Colombia, en 2022, en el que participó el autor con el colectivo de arquitectura República Portátil. El taller construyó el Aula Apu Kumanday, un espacio circular que, junto con el cultivo de especies protegidas, se levanta como acto de resistencia frente a un megaproyecto de renovación urbana en el barrio San José. El análisis trata dos estrategias defensivas de diseño, la barricada y el caparazón, y examina desde esa práctica la relación entre progreso y violencia. Para leer lo construido usa la noción de cosmotécnica y autores como Simondon, Tschumi y Haraway. El cierre dice que aprender de experiencias concretas de despojo y de reorganización colectiva del espacio abrió una discusión política dentro del colectivo y los llevó a pensar otros modos de operar: «modelando sin moldear, delimitando sin separar», sin dejar de lado el carácter emancipador que a veces tienen las construcciones defensivas."
   },
   {
    "revista": "mavae",
@@ -2058,7 +2103,8 @@ window.DATOS = {
     "metodo": "«Performance-investigación» colaborativa: de una etnografía doctoral a una obra de teatro etnográfico",
     "referentes": "Citro, Desjarlais, Adorno; trabajos previos de la autora",
     "nota": "Describe una espiral: indagación social, indagación artística y vuelta a la comunidad. D se sostiene."
-   }
+   },
+   "resumen": "La autora, socióloga, cuenta cómo pasó de una investigación socioantropológica a una obra de teatro. En su tesis doctoral sobre las subjetividades de cosecheros rurales de yerba mate (tareferos) ensayó una forma híbrida de hacer y transmitir conocimiento: junto a los textos científicos produjo, con el Grupo de Investigaciones Etnográfico-Teatrales, una obra de teatro etnográfico titulada «Carne oscura y triste. ¿Qué hay en ti?», que se presentó en las mismas comunidades donde se investigó. A partir de ese caso se pregunta por modos de investigar con comunidades agrícolas desde las artes y las ciencias a la vez. Lo llama «performance-investigación» colaborativa y lo apoya en Citro y en trabajos suyos anteriores. La conclusión describe una espiral: empieza con la indagación en la vida social, pasa a la indagación artística y escénica, y vuelve a la comunidad como una nueva práctica social y estética. El método viene de la etnografía y la obra es su resultado."
   },
   {
    "revista": "mavae",
@@ -2080,7 +2126,8 @@ window.DATOS = {
     "metodo": "Sección «Presentación de obra»: ficha de la instalación, imágenes y un texto breve",
     "referentes": "Sin referencias",
     "nota": "Unas 1500 palabras. Muestra un formato que la revista publica sin aparato académico."
-   }
+   },
+   "resumen": "Texto de la sección «Presentación de obra», de unas 1500 palabras y sin referencias. La artista, de origen campesino del Tolima, presenta su instalación audiovisual «Memorial en tierra» (2016), hecha con envueltos de adobe, tierra y ceniza, de dimensiones variables, acompañada de fotografía análoga. Escribe en un tono poético y en segunda persona: se pregunta de qué materia está hecho uno, si esa materia perdura y con qué sutileza o fuerza se desharía la propia historia. Cuenta que encontró paisajes que la llevaron a preguntarse por la apariencia y el contenido de lo que ha perecido. Hacia el final vincula la obra con las comunidades que, tras la llegada de las semillas de maíz transgénico, cargaron con el duelo de abandonar prácticas y rituales ligados al maíz, y dice que esos envueltos de tierra ocupan el espacio para recordar la soberanía alimentaria y el patrimonio de semillas. Muestra un formato que la revista publica sin método declarado ni marco."
   },
   {
    "revista": "mavae",
@@ -2102,7 +2149,8 @@ window.DATOS = {
     "metodo": "Sección «Iconotopía»: una imagen de tapiz con un texto de dos páginas",
     "referentes": "Sin referencias",
     "nota": "El texto lo firma una escritora invitada, con testimonio de las tejedoras."
-   }
+   },
+   "resumen": "Pieza de la sección «Iconotopía»: la imagen de un tapiz de las Tejedoras de Mampuján, «Mujer resiliente» (tela cosida sobre tela, 2020), con un texto de dos páginas que firma una escritora invitada. El texto describe la figura: de la cabeza salen pájaros, del pecho brota un árbol con frutos, un guayacán florecido recorre el vientre y hacia abajo crece un río con peces. Lee el cuerpo como territorio vivo, una mujer que contiene a un pueblo entero, y dice que no se entiende la casa sin el cuerpo ni el cuerpo sin su comunidad y su tierra. Cuenta que la pieza resulta de un largo duelo comunitario que cambió con el tiempo: primero hizo falta informar, denunciar y relatar la tragedia en los tapices. Incluye el testimonio de las tejedoras sobre cómo aprendieron la técnica con Teresa Geiser, artista textil y psicóloga, y decidieron «coser historias de verdad». No tiene referencias ni método declarado: no es un artículo, es una obra comentada."
   },
   {
    "revista": "mavae",
@@ -2124,7 +2172,8 @@ window.DATOS = {
     "metodo": "«Artículo de reflexión»: sistematización de experiencias con cinco relatos autobiográficos",
     "referentes": "Jelin (trabajos de la memoria), Cole (psicología cultural)",
     "nota": "Los relatos ocupan casi todo el texto; la teoría llega al final."
-   }
+   },
+   "resumen": "Artículo de reflexión de un docente de la Universidad Pedagógica Nacional de Colombia sobre un proyecto de formación en arte y memoria histórica, «Grabar en la memoria», hecho con las Madres de Falsos Positivos (Mafapo). Lo presenta como una sistematización de experiencias armada con cinco relatos autobiográficos. El narrador cuenta cómo, a lo largo del proyecto, se enfrentan miedos a la muerte y al olvido y se tejen relaciones cercanas entre quienes participan. El primer relato trata del inicio del proyecto y su relación con la obra «De lejos parecen moscas», con los actores y sus motivos; los siguientes siguen el proceso de taller, en el que las madres trabajan grabado y talla. Al final, en un corolario, revisa las relaciones entre arte, educación y memoria histórica, con apoyo de Elizabeth Jelin. Los relatos ocupan casi todo el texto y la teoría llega al cierre: sirve para discutir si eso basta en un artículo."
   },
   {
    "revista": "mavae",
@@ -2146,7 +2195,8 @@ window.DATOS = {
     "metodo": "«Artículo de investigación» de un proyecto de investigación-creación en curso (el término aparece 18 veces)",
     "referentes": "Haraway, Harney y Moten, Manning",
     "nota": "Proponen la «maraña» como noción, práctica y método; titulan el cierre «conclusión de un proyecto inacabado». B se sostiene."
-   }
+   },
+   "resumen": "Los autores presentan los discursos, prácticas e ideas de método de un proyecto de investigación-creación en curso, «Prácticas artísticas para una Colombia más-que-humana: de los mundos de plantación a las marañas-mundo», de la Universidad Distrital. El punto de partida es una obra de dramaturgia de uno de ellos, «El silencio del salvaje» (2014), que trata la catástrofe y la simplificación que produjo la relación extractiva con la naturaleza en las plantaciones de caucho. Desde ahí buscan cultivar propuestas regenerativas reescribiendo ese texto. La palabra que organiza el proyecto es «maraña», que conciben a la vez como noción, práctica y método de ideación, alternativa al pensamiento moderno que separa y simplifica, y que da paso a una visión de relaciones múltiples entre los seres que habitan la Tierra. Conversan con Haraway, Harney y Moten y Manning. Titulan el cierre «A manera de conclusión de un proyecto inacabado». El concepto sale de la práctica y se le pone nombre."
   },
   {
    "revista": "mavae",
@@ -2168,7 +2218,8 @@ window.DATOS = {
     "metodo": "«Artículo de investigación y reflexión» de un laboratorio de creación-investigación con más de veinte participantes",
     "referentes": "Simas y Rufino, Mombaça, Diana Taylor, Galeano",
     "nota": "Los autores son docentes de la PUCP: ejemplo cercano para el taller. Cita bastante, así que la E es discutible."
-   }
+   },
+   "resumen": "Artículo de dos docentes de la Pontificia Universidad Católica del Perú, Ana Julia Marko y Jorge Luis Villanueva, fruto del proyecto de creación-investigación «Laboratorio de teatralidades latinoamericanas: Fiesta y guerra», que coordinan desde agosto de 2023. Con más de veinte participantes, el laboratorio teórico-práctico investigó principios comunes entre las fiestas y las luchas populares en América Latina: la acción y la organización propia en comunidad, la reivindicación de memoria y justicia mediante operaciones simbólicas prolongadas, la toma de espacios públicos y la irreverencia. El subtítulo opone «pulsiones de vida» a «políticas de muerte». Citan a Simas y Rufino, Mombaça, Diana Taylor y Galeano, entre otros, de modo que el texto conversa con bastante bibliografía aunque no declare un marco único. Para el taller tiene un valor adicional: es un ejemplo cercano, escrito por colegas de la misma universidad, de cómo un laboratorio de creación se convierte en artículo publicado en una revista indexada."
   },
   {
    "revista": "mavae",
@@ -2190,7 +2241,8 @@ window.DATOS = {
     "metodo": "«Artículo de reflexión»: laboratorios virtuales de creación participativa, con entrevistas",
     "referentes": "Rivera Cusicanqui, Noguera, Negroni",
     "nota": "Parte de la experiencia personal de coordinar los laboratorios."
-   }
+   },
+   "resumen": "Artículo de reflexión en el que la autora, artista plástica y gestora cultural, trata el laboratorio virtual y la creación participativa como caminos para conversar sobre momentos de tensión entre la vida y la enfermedad. Se centra en su experiencia personal como coordinadora de dos laboratorios, el Biotecológico y el Ecosistémico, hechos en 2021 para el Centro Cultural de España en Santiago, dentro de un proyecto mayor llamado Pichintún de Yerbas. En plena pandemia, el propósito fue generar debates y encuentros mediante sesiones de conversación y entrevistas con personas y colectivos de las artes visuales, y procesos de creación conjunta entre participantes de distintas latitudes. La reflexión parte de los resultados de esa experiencia y se acompaña de Rivera Cusicanqui, Noguera y otros autores latinoamericanos. No declara un marco que organice el análisis: la práctica de coordinación y lo que pasó en los laboratorios llevan el texto, y la bibliografía acompaña."
   },
   {
    "revista": "mavae",
@@ -2212,7 +2264,8 @@ window.DATOS = {
     "metodo": "«Artículo de reflexión» derivado de una tesis de maestría; autoetnografía de una residencia",
     "referentes": "Didi-Huberman, Le Guin (teoría de la bolsa), Benjamin y Warburg",
     "nota": "La imagen que organiza el texto, crear como recolectar semillas, viene de Le Guin."
-   }
+   },
+   "resumen": "Artículo de reflexión derivado de la tesis de maestría de la autora, artista plástica. Piensa la práctica artística como herramienta para construir relatos y cuestionar discursos dominantes, a partir de una experiencia personal: una residencia artística en Mompox (Bolívar, Colombia) en 2022. Con una autoetnografía trata la relación entre arte, memoria y pedagogía, y explora cómo crear puede funcionar como un acto de recoger semillas, es decir ideas, imágenes y relatos, para conservar y dar nuevo sentido a lo que está por desaparecer, como los oficios ancestrales. El artículo se organiza en cuatro actos y se centra en el mito del humo y en la figura del alfarero. La imagen de recolectar que ordena el texto viene de la «teoría de la bolsa» de Ursula K. Le Guin; también cita a Didi-Huberman, Benjamin y Warburg. Es un caso en el que una idea tomada de otra autora da forma a la manera de contar la propia práctica."
   },
   {
    "revista": "mavae",
@@ -2234,7 +2287,8 @@ window.DATOS = {
     "metodo": "«Artículo de investigación» escrito como conjuro: escritura performativa en primera persona",
     "referentes": "Preciado (15 citas), Cavarero, Mbembe",
     "nota": "El cierre se titula «¿Conclusión?» y es una escena, no un resumen. Tiene muchas referencias: la E describe mal el texto, sería más justo decir que la teoría se usa como material de escritura."
-   }
+   },
+   "resumen": "El autor, filósofo y doctorando en teología, presenta su artículo como un «conjuro extendido». Usa una narración que llama disfórica y rebelde para resistir la rigidez de las normas académicas, y mezcla disciplinas a propósito. Empieza con una práctica de dislocación del cuerpo y va tejiendo conjuros para «exorcizar la catástrofe»; el texto se va cargando de recursos sonoros, poéticos y performativos que forman una especie de ritual disidente. Termina con una invitación al silencio y con la esperanza de mover hacia otra manera de sentir y pensar estos tiempos. El cierre se titula «¿Conclusión?» y es una escena en primera persona, con sahumerios y sonidos de un mundo que se derrumba, no un resumen de resultados. Cita mucho, sobre todo a Preciado, Cavarero y Mbembe, pero la teoría funciona como material de escritura y no como marco. Sirve para mostrar hasta dónde admite una revista indexada una escritura experimental."
   },
   {
    "revista": "ausart",
@@ -2256,7 +2310,8 @@ window.DATOS = {
     "metodo": "«Proceso experimental basado en la práctica artística» con luz polarizada",
     "referentes": "Merleau-Ponty; física de la birrefringencia",
     "nota": "Las conclusiones se anuncian como una lista de lo extraído de las exploraciones."
-   }
+   },
+   "resumen": "La autora investiga el potencial visual y conceptual de los patrones de interferencia que aparecen cuando la luz polarizada atraviesa plásticos sometidos a tensión, un fenómeno físico llamado birrefringencia. Trata esos patrones como manifestaciones del estrés interno de la materia: traducciones visibles de hechos físicos que no se ven. Declara un «proceso experimental basado en la práctica artística», con el que analiza los colores que surgen de las deformaciones internas de los objetos. Su proyecto «Dibujos de estrés» funciona como un archivo de registros gráficos de esos esfuerzos invisibles, y desde ahí propone una reflexión sobre los límites de la percepción, con apoyo de Merleau-Ponty y de la física del fenómeno. Las conclusiones se presentan como una lista de lo aprendido en las exploraciones: trabajar con la birrefringencia supone otro vínculo con la materia y reconocer que lo que tomamos por real depende de modulaciones de la luz que la mente traduce."
   },
   {
    "revista": "ausart",
@@ -2278,7 +2333,8 @@ window.DATOS = {
     "metodo": "Investigación educativa basada en artes; dibujo performativo con alumnos de secundaria",
     "referentes": "Butler, Haraway, Barad (intra-acción), Hundertwasser (las pieles)",
     "nota": "Práctica docente. D se sostiene."
-   }
+   },
+   "resumen": "El artículo analiza el dibujo como medio de comunicación, de conocimiento y de formación de la persona, más allá de su función de representar. Desde un lugar entre el arte y la educación, entiende el acto de dibujar como una experiencia que forma al sujeto y propone el cuerpo como territorio gráfico. Se enmarca en la investigación educativa basada en artes y usa el dibujo como herramienta de investigación. La autora desarrolla experiencias con estudiantes de tercero de secundaria en La Palma (Canarias), orientadas a construir relatos de identidad desde el cuerpo compartido, en tres acciones que corresponden a tres «pieles», sociocultural, identitaria y colectiva, inspiradas en el artista Hundertwasser. Usa también la noción de intra-acción de Barad, y a Butler y Haraway. Concluye que el dibujo performativo activa procesos críticos, corporales y de relación, y que permite repensar la enseñanza artística con el cuerpo como lugar de creación y encuentro. La práctica es docente."
   },
   {
    "revista": "ausart",
@@ -2300,7 +2356,8 @@ window.DATOS = {
     "metodo": "Estudio de caso (Casa Amarilla, Tenerife) con un proyecto propio, «Memorabilia»; ensayo visual",
     "referentes": "Ingold; Köhler como objeto histórico",
     "nota": "Propone el «contraarchivo gráfico». B se sostiene."
-   }
+   },
+   "resumen": "El artículo analiza cómo ciertas prácticas artísticas, entendidas como gráfica expandida, sirven para revisar las ideas recibidas sobre los animales y el paisaje y para cuestionar la supuesta neutralidad de la ilustración científica. El caso es la Casa Amarilla, en Tenerife, considerada el primer centro de primatología del mundo, activa en el Puerto de la Cruz entre 1913 y 1918 y ligada al traslado de chimpancés desde Camerún, entonces colonia alemana. A partir de ese archivo la autora desarrolló un proyecto artístico propio, «Memorabilia», y desde él propone el «dibujo expandido» como método de investigación artística, en el que paisaje, archivo y dibujo son dimensiones de una misma operación crítica. Se apoya en Ingold. Concluye que la investigación artística basada en la práctica desplaza los modelos de la ilustración científica y del registro documental, y que las prácticas gráficas híbridas, que juntan fotografía, archivo, trazo y montaje, abren otras lecturas. El concepto sale del proyecto."
   },
   {
    "revista": "ausart",
@@ -2322,7 +2379,8 @@ window.DATOS = {
     "metodo": "Estudio comparativo con futuros docentes que replica una investigación de 2015",
     "referentes": "Eisner, Cope y Kalantzis (multiliteracidades)",
     "nota": "Las conclusiones responden las preguntas iniciales una por una. No es obra propia sino didáctica del dibujo."
-   }
+   },
+   "resumen": "El punto de partida es una preocupación por el peso de las pantallas en el aprendizaje. Las autoras presentan una investigación hecha en el curso 2022-2023 en la Universitat de València para explorar qué aporta el dibujo a un conocimiento que combine varios modos de representar. Su estudio, «Observación botánica atenta (OBA)», toma como referencia una investigación de Gómez y Gavidia (2015) y trabaja con una muestra de estudiantes de la facultad de formación del profesorado, a quienes se pide observar plantas con atención y registrarlas. Eligen las plantas para contrarrestar la poca atención que reciben y acercar a los futuros docentes al mundo vegetal. Comparan el dibujo con la descripción escrita y los primeros resultados sugieren que el dibujo describe con más precisión la estructura de la planta. Se apoyan en Eisner y en Cope y Kalantzis. Las conclusiones responden las preguntas iniciales una por una. Es un estudio de didáctica del dibujo, no de obra propia."
   },
   {
    "revista": "inmat",
@@ -2344,7 +2402,8 @@ window.DATOS = {
     "metodo": "Propuesta metodológica a partir de cuatro objetos propios (Germaqueta, rampa, tostadora, cabina)",
     "referentes": "Gaver, Dunne y Raby, Moragas",
     "nota": "Defiende investigar «con» el diseño y no «sobre» el diseño; ofrece una caja de técnicas. B se sostiene."
-   }
+   },
+   "resumen": "Los autores plantean la necesidad de un acercamiento material a la idea de investigación en diseño: crear, producir, pensar y documentar son, para ellos, maneras de investigar. Proponen un recorrido por formas de pensamiento que quedan materializadas en objetos de diseño, para avanzar hacia una investigación «con» el diseño y no solo «sobre» el diseño, lo que obliga a repensar los métodos y las formas de rigor. Trabajan desde cuatro objetos propios, la Germaqueta, una rampa, una tostadora y una cabina, que les sirven para preguntarse qué sería investigar a partir de los materiales, los objetos, los diagramas y las inscripciones. Al final ofrecen una selección de técnicas y tácticas de diseño como caja de herramientas. Conversan con Gaver y con Dunne y Raby. Concluyen que esa investigación no pone al diseñador por encima de los objetos, los usuarios o los materiales, une pensamiento y acción y no da más valor a lo escrito que a lo dibujado."
   },
   {
    "revista": "inmat",
@@ -2366,7 +2425,8 @@ window.DATOS = {
     "metodo": "Texto poético en versos, sin prosa argumentativa",
     "referentes": "Sin referencias; el «pensamiento abismal» del título viene de Sousa Santos",
     "nota": "Unas 900 palabras en 15 páginas. Cambio de A a E: el concepto está en el título pero el texto no lo expone ni lo cita."
-   }
+   },
+   "resumen": "No es un artículo en prosa. Es un texto poético en versos, de unas 900 palabras repartidas en quince páginas, de la artista Regina de Miguel, publicado en el primer número de la revista, dedicado a diseño y materialismo. Una voz en primera persona habla de sus nombres, de cómo «los dueños del pensamiento abismal» se los dan o los hacen desaparecer, y de cómo la codifican, la blindan, la almacenan como un archivo de datos y la empujan «al otro lado de la línea». Invoca figuras femeninas y monstruosas de la mitología (Lamashtu, Lilith, Lamia, Pentesilea) junto con satélites, drones y algoritmos, y termina hablando de la muerte como el lugar desde donde tiene poder. La expresión «pensamiento abismal» del título es de Boaventura de Sousa Santos, pero el texto no lo cita ni explica el concepto, y no trae referencias. Sirve para ver que algunas revistas publican obra escrita junto a los artículos."
   },
   {
    "revista": "inmat",
@@ -2388,7 +2448,8 @@ window.DATOS = {
     "metodo": "Inventario colectivo de tres artefactos 3D («inventariar» como método)",
     "referentes": "Ahmed (desorientación), Steyerl",
     "nota": "Afirma que el texto prueba cómo el inventario puede funcionar como método; B se sostiene."
-   }
+   },
+   "resumen": "Las autoras forman parte de Possible Bodies, una indagación colectiva sobre los cuerpos en las tecnologías tridimensionales. Parten de una invitación de Sara Ahmed a pensar cómo una política queer puede implicar desorientación sin convertirla en norma, y con ella inventarían tres artefactos relacionados con el 3D. Cada uno remite a un mundo que se vuelve oblicuo, donde dentro y fuera, arriba y abajo cambian de lugar. Los tres permiten mirar herramientas que representan, rastrean y modelan «cuerpos», y hablan de cómo tecnología y cuerpo se constituyen mutuamente. El último, «Loops», sigue una práctica coreográfica captada en archivos y documentos legales. El texto termina con un llamado a una «investigación-acción desobediente» y afirma que muestra cómo inventariar puede funcionar como método de investigación, sobre todo para interrogar aparatos digitales y lo que ellos cuentan como cuerpo. El método sale de la práctica del colectivo y el concepto de Ahmed lo orienta."
   },
   {
    "revista": "inmat",
@@ -2410,7 +2471,8 @@ window.DATOS = {
     "metodo": "Relato de un grupo de trabajo de artistas y educadores que termina en un mazo de cartas",
     "referentes": "Sin citas en el texto",
     "nota": "E se sostiene."
-   }
+   },
+   "resumen": "En el otoño de 2016 un grupo de artistas y educadores se reunió con regularidad durante tres meses para explorar las maneras en que el cuerpo humano media la experiencia y el conocimiento. El grupo, Bodies as Media (BaM), se formó dentro de la School of Apocalypse, una comunidad de aprendizaje de Nueva York que examina los vínculos entre práctica creativa y supervivencia. Trabajaron cómo el cuerpo llega a conocer y comunicar ascendencia, memoria, ecología, emociones, creatividad y muerte. Para recoger lo aprendido diseñaron y produjeron un recurso: un mazo de cartas con instrucciones y consignas, pensado para activarse como un ritual que «enciende» la conciencia del cuerpo y lo prepara para aprender. Las autoras, que participaron en el grupo, sostienen que esta herramienta pedagógica rediseña el espacio de aprendizaje sin cambiarlo físicamente, al disponer el cuerpo individual y social del aula como abierto, confiado y alerta. El texto relata el proceso y no cita autores."
   },
   {
    "revista": "inmat",
@@ -2432,7 +2494,8 @@ window.DATOS = {
     "metodo": "Experimento pedagógico de un semestre en primer año de arquitectura",
     "referentes": "Barad, Latour",
     "nota": "Práctica docente. Concluye sobre competencias que ganaron los estudiantes."
-   }
+   },
+   "resumen": "El artículo recoge los resultados de un experimento pedagógico del autor, arquitecto y docente, en un curso de un semestre de Proyectos Zero, de primer año, en la Universidad de Alicante en 2018. Mediante ejercicios que aumentan de escala de forma progresiva, el curso propone un acercamiento a la capacidad de la materia para generar forma. Quiere ir más allá del diseño algorítmico generativo en arquitectura, atendiendo no solo a cómo la materia produce forma sino a sus efectos sobre un grupo humano, en este caso estudiantes de primer año. Se apoya en Barad y Latour y en la noción de performatividad. Los resultados indican maneras en que la enseñanza de proyectos puede desarrollar prácticas de discurso distintas en un campo muy ligado a la representación. Concluye que las competencias que más se fortalecieron fueron las de manejo de problemas de varias dimensiones, cercanas a la gestión de conflictos. La práctica es docente. El mismo autor tiene otro artículo en Diseña."
   },
   {
    "revista": "inmat",
@@ -2454,7 +2517,8 @@ window.DATOS = {
     "metodo": "Se declara «practice-led» y «artistic research»; exposición propia",
     "referentes": "Barrett y Bolt, Damasio, Classen",
     "nota": "Publicado en inglés y español a doble columna. La propia autora dice que el texto arranca muy cargado de neurofilosofía."
-   }
+   },
+   "resumen": "La autora presenta «Inert Matter» (2022), una exposición propia de arte experimental que investiga las dimensiones táctiles y afectivas de la tecnología. El proyecto reactiva pantallas táctiles desechadas y convierte residuos electrónicos en obras interactivas mediante hilos conductores, diodos y la participación del cuerpo del público. Declara una metodología de investigación guiada por la práctica («practice-led»). La obra cuestiona que las superficies digitales rotas estén obsoletas y las propone como lugares de contacto sensorial y de intimidad especulativa. Se apoya en la filosofía de los nuevos materialismos, en Barrett y Bolt y en Damasio. En la conclusión la propia autora reconoce que el texto empieza muy cargado de neurofilosofía y de potencial eléctrico para señalar la materialidad del cuerpo, y presenta la exposición como una primera experimentación sobre cómo la investigación artística interroga los cruces entre tacto, tecnología y percepción corporal. Está publicado en inglés y español a doble columna."
   },
   {
    "revista": "inmat",
@@ -2476,7 +2540,8 @@ window.DATOS = {
     "metodo": "Descripción de una metodología docente aplicada dos años en una carrera de diseño gráfico",
     "referentes": "Candy (futuros), Dunne y Raby",
     "nota": "Práctica docente en Ecuador (PUCE)."
-   }
+   },
+   "resumen": "El documento analiza la inclusión del diseño especulativo, el diseño crítico y el diseño ficción en el plan de estudios de Diseño Gráfico de la Pontificia Universidad Católica del Ecuador. Parte de reflexiones que conectan las prácticas de diseño orientadas al futuro con los estudios de prospectiva y con otras áreas de conocimiento. Presenta la metodología de enseñanza de «diseño para el futuro» desarrollada para la carrera y un resumen de los trabajos hechos en los dos últimos años con estudiantes de séptimo nivel, con apoyo de docentes de otras carreras. Trata también los desafíos pendientes. Se apoya en Stuart Candy, del campo de los futuros, y en Dunne y Raby. Concluye que pasar de un diseño de corto plazo a uno de mediano y largo plazo facilita que los estudiantes experimenten, salgan de los parámetros habituales y hagan una investigación más profunda, que además les sirve para su proyecto de graduación. La práctica de la que parte es docente."
   },
   {
    "revista": "inmat",
@@ -2498,7 +2563,8 @@ window.DATOS = {
     "metodo": "Colaboración entre una artista y dos científicos; performance y cartas",
     "referentes": "Arendt (amor mundi, en el título); literatura de microbiología",
     "nota": "Inglés y español a doble columna. Cierra defendiendo la colaboración arte-ciencia."
-   }
+   },
+   "resumen": "Hace cerca de una década un grupo de investigadores daneses descubrió que una bacteria microscópica en forma de pelo, la llamada bacteria cable, transporta electricidad a lo largo de su cuerpo en la arena del fondo marino. El artículo, escrito por una artista y dos científicos, parte de la fascinación que esa forma de vida ha despertado en muchos campos y cuenta su colaboración en torno a ella. La artista desarrolló una performance y una instalación, mostrada en la Haus der Kunst de Múnich en 2024, y el texto incluye cartas entre los autores. El título une dos ideas: la simbiosis, tomada de la biología, y el «amor mundi» de Hannah Arendt, el amor por el mundo, que usan para nombrar la actitud con que quieren relacionarse con estas redes vivas. Cierran defendiendo la colaboración entre arte y ciencia y una mirada más amplia e integrada del mundo. Está publicado en inglés y español a doble columna."
   },
   {
    "revista": "inmat",
@@ -2520,7 +2586,8 @@ window.DATOS = {
     "metodo": "Codiseño con personas mayores (el término aparece más de 40 veces) y prototipo con IA",
     "referentes": "Yuk Hui; Camnitzer en el cierre",
     "nota": "«Reflexiones finales» en lugar de conclusiones."
-   }
+   },
+   "resumen": "El artículo analiza los resultados de una investigación experimental que explora cómo la inteligencia artificial que genera imágenes puede integrarse al cuidado de las personas mayores. Los autores, investigadores de diseño, construyen un prototipo metodológico que produce visualizaciones a partir de lo que dicen los propios mayores. Con un enfoque especulativo y de codiseño buscan trabajar con las experiencias y los saberes de personas que suelen quedar fuera de las innovaciones tecnológicas, y así cuestionar las imágenes asistencialistas del cuidado, el optimismo tecnológico y un diseño centrado en la juventud. Dialogan con los debates sobre la «tecnodiversidad» de Yuk Hui. Sostienen que hace falta crear espacios de intervención y especulación para integrar las voces de los mayores en el diseño de tecnologías de cuidado. En las reflexiones finales, siguiendo al artista Luis Camnitzer sobre la dificultad de la comunicación entre generaciones, insisten en un diálogo empático entre personas mayores, cuidadores y diseñadores de tecnología."
   },
   {
    "revista": "cubic",
@@ -2542,7 +2609,8 @@ window.DATOS = {
     "metodo": "Investigación-acción participativa con métodos basados en artes (fotovoz, pintura, appliqué) y codiseño",
     "referentes": "Manzini (diseño social), Spinuzzi, Reason y Bradbury",
     "nota": "Informa qué pasó después: la cooperativa sigue funcionando sola años después del proyecto."
-   }
+   },
+   "resumen": "Las autoras discuten un proyecto en una comunidad rural de Sudáfrica que usó una pedagogía participativa, con prácticas creativas y diseño de moda, para enfrentar el desempleo y la pobreza. El caso es la cooperativa de costura Zwonaka, formada dentro de un programa de enfoques basados en artes para el desarrollo. El método combina investigación-acción participativa, codiseño y técnicas tomadas del arte, como fotovoz, pintura y aplicación de telas. Sostienen que esos métodos, al usar varios modos de expresión, mejoran la colaboración y la capacidad de actuar de las participantes, entendida como voz, resiliencia e imaginación que las ponen en el centro de su propio desarrollo. Se apoyan en la literatura de diseño social y de diseño participativo (Manzini, Spinuzzi). El cierre informa qué pasó después, algo poco frecuente: el programa terminó en 2014, pero la cooperativa sigue funcionando por su cuenta, dirigida por sus cuatro integrantes y sostenida solo con sus ventas. Ofrecen el caso como una mirada desde el diseño de moda."
   },
   {
    "revista": "cubic",
@@ -2564,7 +2632,8 @@ window.DATOS = {
     "metodo": "«Ensayo pictórico»: seis dibujos propios con texto",
     "referentes": "Foucault (el espejo heterotópico), Lefebvre (producción del espacio), Tafuri",
     "nota": "Dice que el mecanismo para traducir relaciones sociales en dibujos se basó en Lefebvre: A se sostiene."
-   }
+   },
+   "resumen": "El autor llama a su texto un «ensayo pictórico». Reflexiona sobre un tipo particular de dibujo de arquitectura: el que muestra espacios que no pueden existir físicamente. Sostiene que ese modo de dibujar cumple un papel en la producción de sentido del espacio social, porque representa rasgos pasajeros de nuestras relaciones. Discute la idea con la alegoría del espejo heterotópico de Michel Foucault y la ilustra con un proyecto propio de dibujo, «The Virtual Relations» (2009). En ese proyecto usó el método de «dibujar lo imposible» junto con la teoría de la producción del espacio de Henri Lefebvre para explorar condiciones de la interacción social en el interior doméstico, en cinco descripciones espaciales con nombres como Intimidad, Culpa, Confianza y Enamoramiento. El autor dice de forma explícita que el mecanismo para traducir relaciones sociales invisibles en dibujos visibles se basó en Lefebvre. Es un caso claro en que un concepto define el procedimiento de la obra."
   },
   {
    "revista": "cubic",
@@ -2586,7 +2655,8 @@ window.DATOS = {
     "metodo": "Nota breve de cuatro páginas sobre experimentos de fermentación con participantes",
     "referentes": "DuPuis",
     "nota": "Unas 800 palabras; acuña «upcrafting». Formato de reseña de proyecto."
-   }
+   },
+   "resumen": "Nota breve, de cuatro páginas y unas 800 palabras, sobre un proyecto propio del autor en Hong Kong. Desde 2015 el Research Institute of Organic Treasures (R.I.O.T.) combina prácticas de fermentación y experimentos sociales para dar un uso regenerativo a los residuos biológicos del cuerpo y de la ciudad. Los desechos de cocinas, baños y cuerpos se tratan como el material de diseño más básico. El autor amplía la idea de reciclar con mejora («upcycling») hacia formas compartidas de aprender oficios, y a eso lo llama «upcrafting», término que acuña. El proyecto reúne a personas sin formación especializada, científicos y artistas en exploraciones abiertas, lo que relaciona con las «comunidades extendidas de pares» de Melanie DuPuis; cita también a Mary Douglas sobre el desecho. Incluye imágenes de actividades como la fermentación de orina para nutrir plantas. Tiene el formato de reseña de proyecto y muestra cómo un texto corto puede dejar un nombre propio para una práctica."
   },
   {
    "revista": "cubic",
@@ -2608,7 +2678,8 @@ window.DATOS = {
     "metodo": "Proyecto de diseño urbano con talleres comunitarios",
     "referentes": "Sintaxis espacial (van Nes), Hayden",
     "nota": "Concluye con una agenda: el diseñador coordina actores y propone soluciones físicas."
-   }
+   },
+   "resumen": "Las autoras presentan #WomenSpatialActivism, un proyecto de diseño urbano con enfoque de género en el barrio de Malviya Nagar, en Nueva Delhi, que reclama el derecho de las mujeres a la ciudad. Propone que ellas se reapropien de espacios públicos perdidos o por desarrollar: la puerta de casa para una mujer mayor, la calle para una joven que trabaja, el parque para las madres. El proyecto tiene tres componentes: intervenciones espaciales estratégicas que parten desde abajo, una coalición fuerte de actores locales y el uso de tecnología digital, con una etiqueta en redes sociales para difundir el movimiento. El análisis del barrio usa la sintaxis espacial, método que trabaja una de las autoras, y talleres con la comunidad. Las conclusiones se formulan como una agenda: diseñar espacios con igualdad de género tiene que ser un proceso dirigido por la ciudadanía, y el papel de quien diseña es coordinar a los actores y proponer soluciones físicas basadas en las necesidades locales."
   },
   {
    "revista": "cubic",
@@ -2630,7 +2701,8 @@ window.DATOS = {
     "metodo": "Investigación de diseño que alterna modelado digital y fabricación física",
     "referentes": "Sin citas en el texto",
     "nota": "Veinte páginas, casi todas de imágenes. E se sostiene."
-   }
+   },
+   "resumen": "«Arch 002» describe una investigación de diseño de los autores, arquitectos, que usa tubo de drenaje de polietileno de alta densidad, comprado tal como se vende, como encofrado flexible para vaciar concreto. El proceso va y viene entre diseño digital, fabricación física y fabricación digital, y con él el equipo generó arquitecturas hipotéticas que sirven para desarrollar sus versiones materiales. Recurre a tecnologías actuales de vaciado y a técnicas históricas de modelado de estructuras. Los experimentos sugieren un sistema para registrar masa y fuerza en formas tridimensionales, de modo que las estructuras resultan dibujos de su propio proceso de creación. Los autores nombran dos nociones, el «readymade» y el posprocesado, y dicen que buscan transformar componentes corrientes de construcción en experiencias materiales. El artículo tiene veinte páginas, casi todas de imágenes, y no cita autores en el texto: es un ejemplo de investigación de taller presentada sobre todo con fotografías y una descripción del procedimiento."
   },
   {
    "revista": "cubic",
@@ -2652,7 +2724,8 @@ window.DATOS = {
     "metodo": "«Declaración de posición» sobre proyectos de diseño y construcción con estudiantes",
     "referentes": "Evans, Pallasmaa (la mano que piensa), Salter",
     "nota": "Pone el trabajo frente a citas de arquitectos; práctica docente."
-   }
+   },
+   "resumen": "El autor, arquitecto y docente, presenta su texto como una declaración de posición y un artículo expositivo. Describe proyectos de diseño y construcción hechos por estudiantes y docentes del programa de arquitectura del Hong Kong Design Institute. Mediante una serie de proyectos experimentales que se diseñan y se construyen, los docentes enseñan lo que se aprende al fabricar con las propias manos, sea de forma manual o con ayuda digital. El autor coloca ese trabajo frente a fragmentos de escritos de arquitectos conocidos, como Pallasmaa («la mano que piensa»), Evans y Salter, y describe así un campo de estudio que relaciona el saber tácito, la enseñanza de la arquitectura y los detalles de fabricación que los estudiantes exploran en Hong Kong y el sur de China. Dice que las lecciones de estos primeros proyectos orientan la pedagogía y la investigación del programa. La práctica de la que parte es docente, y los autores citados acompañan más de lo que organizan."
   },
   {
    "revista": "cubic",
@@ -2674,7 +2747,8 @@ window.DATOS = {
     "metodo": "Reflexión breve (seis páginas) sobre el proceso de una narrativa interactiva propia",
     "referentes": "Análisis multimodal",
     "nota": "Unas 1700 palabras."
-   }
+   },
+   "resumen": "Texto breve, de seis páginas y unas 1700 palabras, presentado como aporte de una tesis doctoral. El autor reflexiona sobre dos aspectos de la narración: el uso del análisis multimodal para entender las relaciones entre los sentidos y el relato, y entre contenido digital y físico, y lo que esa mirada implica para diseñar narraciones interactivas, sobre todo las que piden manipular objetos. El ejemplo es el proceso creativo de una obra propia, «Letters to José», una narración de no ficción que mezcla lo físico y lo digital, hecha con circuitos de cobre sobre cartón. En ella, quien interactúa asume varios papeles: actúa la historia y la va desplegando mediante distintas mecánicas de juego. El texto incluye una transcripción anotada del proceso de interacción. El análisis multimodal es aquí una herramienta de otra disciplina que el autor usa tanto para estudiar como para diseñar su pieza. Sirve de ejemplo de artículo corto derivado de una tesis."
   },
   {
    "revista": "cubic",
@@ -2696,7 +2770,8 @@ window.DATOS = {
     "metodo": "Desarrollo y prueba de herramientas de conformado de metal",
     "referentes": "Turner (vivienda autogestionada), Ayres y Sheil",
     "nota": "Se llama a sí mismo «maker-researcher» y concluye que ceder control a otros es parte de la investigación."
-   }
+   },
+   "resumen": "El autor, que se llama a sí mismo «maker-researcher», describe mejoras a técnicas de conformado de metal por presión, parientes de procesos industriales pero adecuadas para talleres con poco capital o para fabricación casera. A partir de la literatura y de su investigación anterior, expone los avances en las capacidades de sus herramientas y los compara con otras líneas de investigación sobre metal con doble curvatura. Plantea preguntas explícitas: qué valores mueven la mejora de procesos de fabricación que no son óptimos, qué valor se añade y si hay contextos donde las tecnologías intermedias son especialmente adecuadas. Relaciona el trabajo con las ideas de John Turner sobre vivienda autogestionada y con Ayres y Sheil. La conclusión sostiene que entregar la herramienta a otros producirá usos inesperados y que incluso su negativa a usarla dará información útil, de modo que ceder parte del control y dejar que otros influyan en el resultado se vuelve parte esencial de la investigación."
   },
   {
    "revista": "cubic",
@@ -2718,7 +2793,8 @@ window.DATOS = {
     "metodo": "Relato de talleres e intervenciones en una aldea desde 2015",
     "referentes": "Casi sin citas",
     "nota": "E se sostiene."
-   }
+   },
+   "resumen": "El artículo reflexiona sobre la tradición de carpintería que está desapareciendo en Miaoxia, una aldea rural de la provincia de Sichuan, en China. Desde 2015, pobladores, trabajadores sociales, arquitectos y académicos, entre ellos el autor, colaboran para buscar alternativas de desarrollo en la aldea, y el uso de la carpintería local ha sido uno de los ejes. El texto ubica el caso en un contexto mayor: desde la reforma económica de 1978, la urbanización y la economía de mercado han puesto en riesgo la cultura local del hacer, mientras el gobierno reconsidera el valor de las costumbres rurales. La colaboración entre trabajo social y profesiones del diseño puso a prueba intervenciones de arquitectura a pequeña escala y talleres educativos, que empezaron a registrar y ensayar maneras de salvar la tradición. El autor ha organizado talleres con voluntarios para documentar técnicas tradicionales de construcción. El texto casi no cita y no declara marco: es el relato de un proceso largo de trabajo con una comunidad."
   },
   {
    "revista": "cubic",
@@ -2740,7 +2816,8 @@ window.DATOS = {
     "metodo": "Muestra comentada de proyectos del estudio (32 figuras)",
     "referentes": "Sin citas en el texto",
     "nota": "Treinta páginas, sobre todo de imágenes. E se sostiene."
-   }
+   },
+   "resumen": "Los autores parten de una afirmación: lo que se diseña y cómo se fabrica están íntimamente ligados, y la necesidad de componentes modulares es consecuencia del método de construcción y de la producción. Con el modelado digital, dicen, diseñadores y arquitectos usan la modularidad como estrategia y también para explorar una estética nueva. El artículo examina proyectos de diseño y arquitectura que dan prioridad a restricciones geométricas y de dimensión en distintas escalas, y repasa una selección de discusiones sobre modularidad en arquitectura para cuestionar su potencial de innovación. Acompaña al texto una serie de diseños especulativos del Material Architecture Lab y piezas del estudio de uno de los autores, en cerámica, acero y plástico, de 2008 a 2018. Tiene treinta páginas, sobre todo de imágenes, con 32 figuras, y no cita autores en el cuerpo del texto. Funciona como una muestra comentada de obra propia que defiende una idea, más que como un estudio con método declarado."
   },
   {
    "revista": "cubic",
@@ -2762,7 +2839,8 @@ window.DATOS = {
     "metodo": "«Ensayo fotográfico» sobre objetos hechos a mano por su estudio",
     "referentes": "Pallasmaa, Sennett (el artesano), Ruskin, Sheil",
     "nota": "Veinte páginas con unas 3000 palabras."
-   }
+   },
+   "resumen": "«Ensayo fotográfico», de veinte páginas y unas 3000 palabras, sobre la investigación de diseño y fabricación que el autor y su estudio de arquitectura hicieron con una beca de la Asociación de Arquitectos Siameses, en Tailandia. El estudio fabricó objetos a medida para investigar el valor que el hacer con las manos da a un diseño intuitivo y del cuerpo. Estudian la relación ergonómica con tipos de objetos conocidos y pasan a crear manijas de puerta en madera, cuero, acero, latón y otros materiales, atentas a la mano, la piel y la vista. El autor sostiene que la riqueza táctil de esos objetos muestra posibilidades alejadas de los métodos de diseño estandarizados y funcionalistas, y describe un taller donde se pasa una y otra vez del acto de diseñar al de construir, a escala real. Se apoya en Pallasmaa, en «El artesano» de Sennett, en Ruskin y en Sheil. El tacto, como idea, orienta qué se hace y cómo."
   },
   {
    "revista": "jvad",
@@ -2798,7 +2876,8 @@ window.DATOS = {
     "metodo": "Recorrido breve por un proyecto colaborativo en línea",
     "referentes": "Psicogeografía, mencionada en nota",
     "nota": "Unas 1100 palabras en ocho páginas. E se sostiene."
-   }
+   },
+   "resumen": "Texto breve, de unas 1100 palabras en ocho páginas, que recorre el trabajo hecho dentro de «Identity Compass», un proyecto artístico internacional sobre migración en el que participa la autora. Trabaja la idea de que la identidad se construye a través de los lugares, y lo hace mediante una colaboración en línea, sin encuentro físico, entre artistas de cuatro países: Portugal, Francia, Alemania y España. Las palabras clave son amuleto, herencia, orígenes, hogar y viaje. La reflexión final observa que el grupo trabajó desde cuatro geografías concretas y a la vez creó un quinto lugar de trabajo sin geografía, un espacio virtual donde se movieron con fluidez y desarrollaron su discurso creativo. De ahí saca la idea de que el lugar está en evolución continua, es difícil de fijar con coordenadas y tiene que ver más bien con una psicogeografía, término que menciona en una nota. No declara método ni marco: es el relato de un proceso colectivo con una idea de cierre."
   },
   {
    "revista": "tercio",
@@ -2820,7 +2899,8 @@ window.DATOS = {
     "metodo": "Se declara Investigación Basada en las Artes Visuales y a/r/tografía; obra digital propia",
     "referentes": "Literatura de a/r/tografía e investigación artística",
     "nota": "La conclusión informa que el proyecto se logró y qué técnicas se exploraron, sin discutir una idea."
-   }
+   },
+   "resumen": "La autora presenta un trabajo de investigación y creación artística sobre el patrimonio arqueológico como fuente para artistas contemporáneos, centrado en la escultura ibérica conocida como la Dama de Elche. Lo declara Investigación Basada en las Artes Visuales, hecha en el entorno digital y desde la perspectiva de la a/r/tografía. Partió de una multitud de fotografías y dibujos del busto y usó herramientas digitales de modelado 3D (Autodesk ReCap Photo) y de edición de video (Filmora9). El artículo expone el proceso creador y el resultado de una de las obras, titulada «1971/10/1. Dama de Elche» (2020). Las conclusiones informan que el proyecto de dibujo digital se logró a pesar de los contratiempos de la pandemia, que la autora adaptó su forma de trabajar, más tradicional y manual, al medio digital, y que exploró distintas técnicas digitales a partir del dibujo. La conclusión reporta lo hecho pero no discute una idea, lo que sirve para comparar con cierres más fuertes."
   },
   {
    "revista": "tercio",
@@ -2842,7 +2922,8 @@ window.DATOS = {
     "metodo": "Proceso de «investigación artística de código abierto»; casi todo imágenes",
     "referentes": "Steyerl",
     "nota": "46 páginas con unas 1500 palabras: funciona como ensayo visual."
-   }
+   },
+   "resumen": "A partir de un proyecto propio, «Libres de espacio libre / en la cuerda floja», hecho entre fines de 2019 y comienzos de 2020, la autora desarrolla un proceso creativo que llama investigación artística de código abierto, basado en la experimentación audiovisual y fotográfica. Su objetivo es generar espacios de fricción visual y conexiones de ideas desplazando algunas posibilidades de las tecnologías de observación de la Tierra desde el espacio, la industria llamada «newspace», en la que muchos países invierten cada vez más. Recuerda, con Hito Steyerl, que una vez convertidos en imagen poco podemos hacer para dejar de ser vistos. Organiza el trabajo con tres nociones que funcionan como insumos de ideas y de operación, «espacio libre», «post-futuro» y «colapso», y las piensa con las herramientas del Chthuluceno de Donna Haraway. El artículo tiene 46 páginas y unas 1500 palabras: casi todo son imágenes, así que funciona como ensayo visual. Los conceptos orientan cómo se arma la obra."
   },
   {
    "revista": "tercio",
@@ -2864,7 +2945,8 @@ window.DATOS = {
     "metodo": "Presenta un cortometraje propio hecho en el confinamiento",
     "referentes": "Dos referencias",
     "nota": "La conclusión habla de la época y del video corto, no de la obra. E se sostiene."
-   }
+   },
+   "resumen": "La autora parte del contexto de 2020: la pandemia afectó las relaciones entre personas y la economía en todos los países, entre ellos España y China, y al mismo tiempo el video de corta duración se instaló en todos los ámbitos de la vida por su inmediatez, brevedad, variedad de temas y canales de difusión. Durante los meses de confinamiento y las fases posteriores grabó imágenes de cómo la pandemia cambió el comportamiento de distintas personas, y con ese material hizo una pieza de video propia, «Líneas del tiempo», un cortometraje documental artístico. El artículo estudia la creación y el desarrollo de ese corto. Tiene apenas dos referencias y no declara marco ni método más allá de describir el proceso. La conclusión habla de la época y del video corto como producto nuevo de la tecnología de la información, que abre oportunidades de creación y difusión, más que de la obra misma. Sirve como ejemplo de un texto que describe sin llegar a argumentar."
   },
   {
    "revista": "tercio",
@@ -2886,7 +2968,8 @@ window.DATOS = {
     "metodo": "Presenta planteamiento, metodología y resultado de un proyecto de arte y educación",
     "referentes": "Conceptos propios de trabajo: «límite/conexión»",
     "nota": "No leí una conclusión separada."
-   }
+   },
+   "resumen": "El artículo presenta el planteamiento, la metodología y el resultado de un proyecto específico del autor, artista, que entiende la práctica artística como un campo de acción que conecta investigación, acción educativa y procesos colaborativos. El proyecto, «Caminos Ilustrados: explorar, narrar, visualizar», combina arte y educación tomando como base un par de conceptos de trabajo, «límite» y «conexión». Explora metodologías creativas y pone en relación elementos que suelen estar separados: por un lado, espacios institucionales como un instituto de secundaria, una escuela de arte y una biblioteca; por otro, distintos papeles profesionales, el artista, el educador, el historiador, el mediador y el bibliotecario. Con esos elementos se plantearon actividades que exploraban los límites y las conexiones entre los agentes implicados. El texto se presenta como estudio de caso. Los conceptos no vienen de un autor citado: son nociones propias que organizan el diseño del proyecto y el modo de contarlo, lo que lo vuelve un ejemplo de concepto nacido de la práctica."
   },
   {
    "revista": "tercio",
@@ -2908,7 +2991,8 @@ window.DATOS = {
     "metodo": "Investigación Basada en Artes con estudio de caso: ensayos visuales y audiovisuales sobre una persona",
     "referentes": "Literatura de investigación basada en artes",
     "nota": "La conclusión se limita a decir que «se confirman los objetivos»: sirve en el taller como ejemplo de cierre débil."
-   }
+   },
+   "resumen": "La autora parte de una preocupación: una sociedad jerárquica que clasifica desde la primera educación, y el desconocimiento social sobre las personas transexuales, que produce rechazo y discriminación. Su objetivo es explorar la transexualidad desde un punto de vista cercano, mediante un trabajo de campo que declara Investigación Basada en Artes. Es un estudio de caso sobre una persona, Miriam, hecho con escritura creativa, pintura y ensayos visuales y audiovisuales que acompañan sus relatos. El texto se presenta como un informe y se apoya en la literatura sobre investigación basada en artes. La conclusión es su punto débil y por eso mismo es útil en el taller: dice que el método queda descrito con los dos productos presentados y que el resultado es favorable porque «se confirman los objetivos», es decir, que existe discriminación hacia ese colectivo. No vuelve sobre lo que la práctica artística permitió saber ni conversa con lo publicado. Sirve de contraste con conclusiones como la de Gulliksen."
   },
   {
    "revista": "tercio",
@@ -2930,7 +3014,8 @@ window.DATOS = {
     "metodo": "A/r/tografía con escolares a partir de un libro de artista",
     "referentes": "Ruscha como referente",
     "nota": "Unas 1100 palabras en 14 páginas; predomina la imagen."
-   }
+   },
+   "resumen": "El texto parte de una idea sobre la arquitectura: es el medio con que hemos transformado los paisajes para vivir en sociedad, construye símbolos culturales y media entre las personas y los lugares que habitan. Conocer y valorar las construcciones del entorno cercano ayuda a una actitud más crítica sobre su cuidado. Aunque la arquitectura no es contenido específico de la educación primaria, la autora sostiene que puede trabajarse de forma transversal. El estudio indagó en las formas de las arquitecturas del entorno próximo de los participantes, escolares, tomando la casa propia como punto de partida de un recorrido imaginario por el paisaje. El referente es el artista Edward Ruscha y sus libros de fotografías de edificios, y el resultado toma la forma de libro de artista. Se ubica en la a/r/tografía. Tiene unas 1100 palabras en catorce páginas, de modo que predomina la imagen. La práctica es docente: un proyecto escolar que se cuenta sobre todo con fotografías."
   },
   {
    "revista": "tercio",
@@ -2952,7 +3037,8 @@ window.DATOS = {
     "metodo": "Investigación educativa basada en las artes: retratos hechos por 109 estudiantes",
     "referentes": "Estudios de género y enfoque interseccional; Ewald, Wex",
     "nota": "La conclusión sí discute una idea (el retrato frente al binarismo). Práctica docente."
-   }
+   },
+   "resumen": "Las autoras parten de una idea: antes la identidad dependía de la palabra y hoy el «yo» se vuelve imagen. Por eso toman el retrato como herramienta pedagógica y estética. El trabajo estudia el uso del retrato como estrategia para presentar la identidad y analiza, desde los estudios de género y el enfoque interseccional, la presencia del binarismo dominante en las imágenes. Vuelven sobre una experiencia artístico-educativa hecha en cuatro centros de la isla de La Palma (Canarias) y toman los datos de 109 estudiantes de secundaria. Para analizar las imágenes y los discursos combinan estrategias de metodologías visuales, dentro de la investigación educativa basada en las artes. Los resultados indican la presencia insistente de arquetipos y roles de género. La conclusión discute una idea: el recorrido por los retratos lleva a preguntarse por los límites de la autorrepresentación y abre otras formas de retratarse que cuestionen el determinismo biológico. La práctica es docente."
   },
   {
    "revista": "tercio",
@@ -3003,7 +3089,8 @@ window.DATOS = {
     "metodo": "Se declara investigación artística basada en la práctica; mediación artística y video participativo con talleres y entrevistas",
     "referentes": "Estudios de memoria (Radstone)",
     "nota": "La conclusión defiende llevar la experiencia práctica al discurso académico. C se sostiene."
-   }
+   },
+   "resumen": "El artículo presenta y reflexiona sobre un proceso de mediación artística y creación colectiva dentro del proyecto audiovisual «Remake-Pelikulie», hecho en 2022 y 2023 en la Residencia Municipal de Personas Mayores de Bermeo (Bizkaia), como parte del programa BBK Artegileak. Se plantea como un proyecto comunitario de investigación y mediación artística cuyo eje es hacer una película participativa con un grupo de personas mayores residentes, para favorecer su bienestar emocional y cognitivo y darles un papel activo en la creación. La propuesta parte de sus recuerdos de cine, individuales y colectivos: películas vistas, vivencias del cine como práctica social y relatos personales. Usa talleres y entrevistas y se apoya en los estudios de memoria. La autora lo declara investigación artística basada en la práctica. La conclusión defiende que investigar desde la práctica y llevar la experiencia al discurso académico es una de las principales oportunidades de este tipo de proyectos, sobre todo en el campo audiovisual."
   },
   {
    "revista": "calle14",
@@ -3025,7 +3112,8 @@ window.DATOS = {
     "metodo": "Performance propia; etnografía, autoetnografía y arte relacional",
     "referentes": "Lotman, Pollock",
     "nota": "Ejemplo colombiano de performance con comunidad."
-   }
+   },
+   "resumen": "«Una cama. Mil y una vidas» es una performance propia de la autora que busca reflexionar sobre la realidad social y emocional de las trabajadoras sexuales transgénero del sector de Barbacoas, en Medellín, y de sus clientes habituales, que viven divididos entre distintas identidades. Quiere, por un lado, invitar a pensar los prejuicios que todavía pesan en la cultura antioqueña sobre la disidencia sexual y, por otro, cuestionar las dinámicas que tratan a la persona disidente como objeto de consumo. El método cruza disciplinas, de la etnografía al arte relacional, e incluye la autoetnografía. La intervención representa de forma simbólica mil vidas en una sola acción, acompañada de soportes colocados en el mismo sector. Cita a Lotman y a Pollock. Hacia el cierre sostiene que fueron los procesos de vinculación mediante el arte relacional y comunitario los que dieron evidencia, verbal y no verbal, de cómo se perciben los habitantes del sector, como muestra de mundos posibles."
   },
   {
    "revista": "calle14",
@@ -3047,7 +3135,8 @@ window.DATOS = {
     "metodo": "Investigación-creación (15 menciones) con sistematización de entrevistas para una serie documental",
     "referentes": "Literatura sobre danza folclórica e identidad",
     "nota": "Usa el término «investigación-creación» como nombre del método."
-   }
+   },
+   "resumen": "El artículo describe los procesos de investigación-creación de danzas autóctonas del Eje Cafetero colombiano. Examina cuatro manifestaciones: La estampa de la iraca, La danza de los macheteros del Quindío, La danza del polvero y La danza de los faroles. Mediante investigación-creación y sistematización de entrevistas explora cómo se crearon las danzas y su relación con la identidad cultural, su arraigo en contextos regionales y su capacidad de evocar la historia y el presente de la región. Profundiza en el papel de la investigación-creación en la conservación y renovación de estas danzas y en su adaptación al mundo actual, y examina cómo funcionan como puentes entre generaciones. El trabajo está ligado a una serie documental de televisión regional, «Haciendo pasos» (2021), en la que uno de los autores hizo el diseño de producción. Para el taller interesa porque usa «investigación-creación» como nombre del método, quince veces, y se apoya en literatura sobre danza folclórica e identidad."
   },
   {
    "revista": "jill",
@@ -3181,7 +3270,8 @@ window.DATOS = {
     "metodo": "Proyecto cerámico propio; menciona a/r/tografía e investigación artística",
     "referentes": "Irwin (a/r/tografía)",
     "nota": "Las conclusiones hablan de «reflexión filosófica sobre los materiales», pero sin nombrar autores."
-   }
+   },
+   "resumen": "El objetivo del estudio es crear un proyecto artístico de cerámica que refleje la situación actual del mundo rural como consecuencia de la agricultura industrial, con sus efectos ambientales, como erosión y contaminación, y culturales, como el éxodo rural o la pérdida de variedades locales. Las autoras estudian tres municipios andaluces, Casabermeja, Antequera y Orce, y encuentran en esas tierras restos de platos de cerámica que reflejan esa realidad. Declaran una metodología teórico-práctica en tres partes: referencias científicas sobre la destrucción de las prácticas agrícolas preindustriales, experimentación con técnicas de cultivo tradicionales y modernas, e investigación artística, que recupera los fragmentos hallados para diseñar tres platos. Mencionan la a/r/tografía. Las conclusiones dicen que el origen natural y cultural de los fragmentos permitió una lectura detallada de la realidad rural y darles un nuevo sentido simbólico, y hablan de una «reflexión filosófica sobre los materiales» del campo, aunque sin nombrar autores."
   },
   {
    "revista": "reapi",
@@ -3203,7 +3293,8 @@ window.DATOS = {
     "metodo": "Investigación-acción participativa y codiseño con un barrio desde 2016",
     "referentes": "Manzini, Bourriaud, Whyte",
     "nota": "Las conclusiones enumeran logros del proceso en lista. D se sostiene."
-   }
+   },
+   "resumen": "Los autores, de la Universidad de La Laguna, analizan el potencial del diseño para generar prácticas colaborativas y pedagógicas críticas que aporten al desarrollo artístico y cultural de comunidades en contextos de urbanismo informal y periférico. Parten de una experiencia de trabajo conjunto desde 2016 entre una facultad de bellas artes y un barrio vecino de autoconstrucción, Las Moraditas de Taco, en Santa Cruz de Tenerife. La iniciativa, «Amoraditas», explora modelos de laboratorio vivo y de aprendizaje-servicio para recuperar la memoria colectiva y el patrimonio inmaterial, y para dar dignidad y belleza al espacio público. Prestan atención a los papeles nuevos de quien diseña: facilitador, catalizador o mediador. El método es investigación-acción participativa con codiseño, y citan a Manzini y a Bourriaud. Las conclusiones enumeran en lista los logros del proceso, por ejemplo lugares de encuentro creados y vecinos que cuestionan su entorno. Los mismos autores publicaron en 2025 otro artículo, en Diseña, que continúa esta línea."
   },
   {
    "revista": "reapi",
@@ -3225,7 +3316,8 @@ window.DATOS = {
     "metodo": "Repaso de obras históricas de performance más dos acciones propias",
     "referentes": "Ricoeur (memoria), Barthes (sistema de la moda)",
     "nota": "La obra propia ocupa una parte menor; C se sostiene."
-   }
+   },
+   "resumen": "El texto nace de las inquietudes artísticas que las autoras comparten sobre la performance, por un lado, y la indumentaria, por otro. Suponen que la ropa cumple una función simbólica, y su objetivo es entenderla como parte simbólica de la acción. Para eso revisan obras significativas de la historia del arte de acción y otras más recientes, y centran el análisis en acciones donde la vestimenta tiene además un sentido de reparación de la memoria. Concluyen que ese tipo de acciones permitió a las mujeres artistas reclamar la propiedad de su cuerpo, enmendar la historia patriarcal y afirmar su lugar en la sociedad. El texto recoge también dos acciones propias de las autoras, porque entienden que su investigación artística empieza en su propia práctica, aunque esa parte ocupa menos espacio que el repaso histórico. Se apoyan en Ricoeur para la memoria y en Barthes para la ropa como signo. La teoría sirve de marco para leer las obras."
   },
   {
    "revista": "ars",

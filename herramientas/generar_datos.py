@@ -94,6 +94,14 @@ for a in articulos:
             "nota": x["nota"],
         }
 
+# Resúmenes largos (120 palabras o más), escritos a partir del resumen, el método y el cierre.
+resumenes = {x["titulo"]: x["resumen"] for x in leer("resumenes.psv")}
+assert set(resumenes) <= titulos, set(resumenes) - titulos
+for a in articulos:
+    if a["titulo"] in resumenes:
+        assert len(resumenes[a["titulo"]].split()) >= 120, a["titulo"]
+        a["resumen"] = resumenes[a["titulo"]]
+
 datos = {
     "fecha": "14 de diciembre de 2026",
     "teoria": TEORIA,

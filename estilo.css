@@ -128,3 +128,5 @@ td, th { text-align: left; padding: .35rem .9rem .35rem 0; border-bottom: 1px so
 @media (max-width: 640px) { .articulo dl.pdf { grid-template-columns: 1fr; } .articulo dl.pdf dt { margin-top: .3rem; } }
 .tarjeta .alcance-tarjeta { font-size: .9rem; line-height: 1.4; margin: .2rem 0; }
 .articulo a.leer-pdf { font-weight: 700; }
+.articulo p.que { font-weight: 600; }
+.articulo p.resumen { margin-top: .4em; line-height: 1.5; }
