@@ -639,8 +639,8 @@ window.DATOS = {
     "en",
     "otros"
    ],
-   "observaciones": "Tres de los ejemplos están en indonesio",
-   "ejemplos": 4,
+   "observaciones": "",
+   "ejemplos": 1,
    "ficha": {
     "alcance": "Recibe investigación original, obra de arte visual y diseño, y discurso crítico sobre temas tradicionales y contemporáneos de diseño, arte visual y artesanía.",
     "cita": "welcomes original research, Visual Art and Design work, and critical discourse",
@@ -2777,48 +2777,6 @@ window.DATOS = {
    "lectura": "R",
    "acceso": "A",
    "observaciones": ""
-  },
-  {
-   "revista": "jvad",
-   "autores": "(autor no indicado en el registro)",
-   "anio": 2015,
-   "titulo": "Narasi Reverse bagi Kemajuan Seni Lukis",
-   "idioma": "ID",
-   "medio": "Pintura",
-   "que_hace": "Obra que «revierte» cuadros de tres pintores hasta el lienzo blanco",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.5614/j.vad.2015.7.1.3",
-   "lectura": "R",
-   "acceso": "A",
-   "observaciones": "En indonesio; falta autor"
-  },
-  {
-   "revista": "jvad",
-   "autores": "Fardani, N.; Destiarmand, A. H.; Sriwarno, A. B.",
-   "anio": 2015,
-   "titulo": "Potensi Limbah Padat sebagai Benang Gintir Berbasis Sistem Interlacing",
-   "idioma": "ID",
-   "medio": "Textil; material",
-   "que_hace": "Bolso experimental hecho con fibra de desecho",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.5614/j.vad.2015.7.1.2",
-   "lectura": "R",
-   "acceso": "A",
-   "observaciones": "En indonesio"
-  },
-  {
-   "revista": "jvad",
-   "autores": "Yeru, A. I.",
-   "anio": 2017,
-   "titulo": "Mendengarkan Warnamu (Sebuah Eksperimen Mengenai Hubungan Pirsawan Dengan Ruang Seni)",
-   "idioma": "ID",
-   "medio": "Instalación",
-   "que_hace": "Instalación propia en la que el sonido del público se vuelve color de luz",
-   "teoria": "E",
-   "enlace": "https://doi.org/10.5614/j.vad.2017.9.1.1",
-   "lectura": "R",
-   "acceso": "A",
-   "observaciones": "En indonesio"
   },
   {
    "revista": "tercio",
