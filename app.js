@@ -10,9 +10,19 @@
   var LETRAS = ["A", "B", "C", "D", "E", "N"];
   function ver(l) { return l === "N" ? "?" : l; }
 
+  // Los dos usos de la teoría, dichos en simple. Agrupa las letras; no es otra clasificación.
+  var USO = { A: "hacer", B: "hacer", C: "marco", D: "metodo", E: "sin" };
+  var USOS = {
+    hacer: ["La teoría opera en el hacer", "Una idea decidió algo del proceso, o el concepto salió del trabajo mismo (letras A y B)."],
+    marco: ["La teoría es un marco aplicado", "Los conceptos llegan después, para leer o explicar una obra ya hecha (letra C)."],
+    metodo: ["Método prestado de otra disciplina", "Usa procedimientos de la etnografía, la ingeniería u otro campo; la teoría no es el centro (letra D)."],
+    sin: ["Sin teoría explícita", "Cuenta el proceso o el proyecto sin nombrar conceptos (letra E)."]
+  };
+  var USO_DETALLE = { A: "una idea orienta decisiones del proceso", B: "el concepto o el método sale de la práctica" };
+
   // Estado de los filtros (se conserva al cambiar de vista)
   var fr = { indice: null, acceso: null, recibe: null, idioma: null, area: null };
-  var fa = { teoria: [], acceso: null, idioma: null };
+  var fa = { uso: null, teoria: [], acceso: null, idioma: null, extra: null };
 
   function esc(s) {
     return String(s).replace(/[&<>"]/g, function (c) {
@@ -121,10 +131,16 @@
       '<p class="meta">' + (a.autores ? esc(a.autores) + " (" + a.anio + ")" : a.anio) +
       (conRevista ? " · <a href=\"#revista/" + a.revista + "\">" + esc(porId[a.revista].corto) + "</a>" : "") +
       " · " + esc(a.medio) + "</p>" +
+      (USO[a.teoria] ? '<p class="uso uso-' + USO[a.teoria] + '">' + USOS[USO[a.teoria]][0] +
+        (USO_DETALLE[a.teoria] ? ": " + USO_DETALLE[a.teoria] : "") + "</p>" : "") +
       "<p class=\"que\">" + esc(a.que_hace) + "</p>" +
+      (a.idea ? '<div class="idea"><p><b>' + (a.teoria === "A" ? "La idea que decidió algo" : "La idea que salió del hacer") + ":</b> " + esc(a.idea) + "</p>" +
+        "<p><b>" + (a.teoria === "A" ? "Qué decidió" : "De dónde salió") + ":</b> " + esc(a.idea_efecto) + "</p></div>" : "") +
       (a.resumen ? "<p class=\"resumen\">" + esc(a.resumen) + "</p>" : "") +
       (limpia(a.observaciones) ? '<p class="obs">Nota: ' + esc(limpia(a.observaciones)) + "</p>" : "") +
       bloquePdf(a) +
+      (a.secciones ? '<div class="secciones"><b>Cómo está armado el artículo</b><ol>' +
+        a.secciones.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ol><p>" + esc(a.secciones_nota) + "</p></div>" : "") +
       '<div class="marcas">' +
       '<span class="marca m-neutra">' + ver(a.teoria) + ". " + esc(D.teoria[a.teoria]) + "</span>" +
       '<span class="marca ' + (a.acceso === "A" ? "m-abierta" : "m-pago") + '">' + (a.acceso === "A" ? "Abierto" : "De pago") + "</span>" +
@@ -209,6 +225,35 @@
     return h;
   }
 
+  var PRACTICO = [["espanol", "¿Recibe español?"], ["cobra", "¿Cobra por publicar?"], ["indices", "Índices"], ["formatos", "Formatos que recibe"], ["plazo", "Tiempo de respuesta"]];
+  function claseDato(k, v) {
+    if (v === "Sin dato" || v === "No lo indica") return "d-nd";
+    if (k === "espanol") return /^Sí/.test(v) ? "d-bien" : "d-mal";
+    if (k === "cobra") return /^No cobra/.test(v) ? "d-bien" : "d-mal";
+    return "";
+  }
+  function cajaPractica(r) {
+    var p = r.ficha.practico;
+    return '<section class="practico"><h3>Datos prácticos para enviar</h3><dl>' + PRACTICO.map(function (x) {
+      return "<div><dt>" + x[1] + '</dt><dd class="' + claseDato(x[0], p[x[0]]) + '">' + esc(p[x[0]]) + "</dd></div>";
+    }).join("") + "</dl></section>";
+  }
+
+  // ---------- Vista: datos prácticos ----------
+  function vistaPractico() {
+    var h = "<h2>¿Dónde puedo enviar?</h2>" +
+      '<p class="bajada">Lo que conviene saber antes de elegir revista. «No lo indica» quiere decir que la página de la revista no lo dice; «Sin dato», que no hay información disponible.</p>' +
+      '<div class="tabla-ancha"><table class="tabla-practico"><thead><tr><th>Revista</th>' +
+      PRACTICO.map(function (x) { return "<th>" + x[1] + "</th>"; }).join("") + "</tr></thead><tbody>" +
+      D.revistas.map(function (r) {
+        var p = r.ficha.practico;
+        return '<tr><th><a href="#revista/' + r.id + '">' + esc(r.nombre) + "</a></th>" + PRACTICO.map(function (x) {
+          return '<td class="' + claseDato(x[0], p[x[0]]) + '">' + esc(p[x[0]]) + "</td>";
+        }).join("") + "</tr>";
+      }).join("") + "</tbody></table></div>";
+    cont.innerHTML = h;
+  }
+
   // ---------- Vista: ficha de revista ----------
   function vistaRevista(id) {
     var r = porId[id];
@@ -225,7 +270,7 @@
       '<div class="caja"><small>Indexación</small><p>' + esc(limpia(r.indice_detalle)) + "</p></div>" +
       '<div class="caja"><small>Acceso e idiomas</small><p>' + esc(r.acceso_detalle) + "</p><p>" + esc(r.idiomas) + "</p></div>" +
       (limpia(r.observaciones) ? '<div class="caja"><small>Reparo</small><p>' + esc(limpia(r.observaciones)) + "</p></div>" : "") +
-      "</div>" + fichaAmpliada(r) +
+      "</div>" + cajaPractica(r) + fichaAmpliada(r) +
       "<h3>" + arts.length + (arts.length === 1 ? " artículo de ejemplo" : " artículos de ejemplo") + "</h3>" +
       barraTeoria(arts) +
       resumenExtension(arts) +
@@ -237,14 +282,18 @@
   // ---------- Vista: artículos ----------
   function vistaArticulos() {
     var lista = D.articulos.filter(function (a) {
-      return (!fa.teoria.length || fa.teoria.indexOf(a.teoria) >= 0) &&
+      return (!fa.uso || USO[a.teoria] === fa.uso) &&
+        (!fa.extra || (fa.extra === "idea" ? !!a.idea : !!a.secciones)) &&
+        (!fa.teoria.length || fa.teoria.indexOf(a.teoria) >= 0) &&
         (!fa.acceso || a.acceso === fa.acceso) &&
         (!fa.idioma || a.idioma.split("/").indexOf(fa.idioma) >= 0);
     });
     var h = "<h2>¿Qué artículos reciben?</h2>" +
-      '<p class="bajada">Artículos en los que los autores parten de su propia obra, oficio o proyecto. La letra indica cómo entra la teoría. Para el taller, A y B son los mejores ejemplos. Los que dicen «Leer PDF» están en la <a href="' + esc(D.carpeta_pdf) + '" target="_blank" rel="noopener">carpeta de PDF del taller</a>.</p>' +
+      '<p class="bajada">Artículos en los que los autores parten de su propia obra, oficio o proyecto. Cada tarjeta dice si la teoría opera en el hacer o si es un marco aplicado a lo ya hecho. Para el taller, los mejores ejemplos son los primeros. Los que dicen «Leer PDF» están en la <a href="' + esc(D.carpeta_pdf) + '" target="_blank" rel="noopener">carpeta de PDF del taller</a>.</p>' +
       '<div class="filtros">' +
-      chips("Cómo entra la teoría", fa, "teoria", LETRAS.map(function (l) { return [l, ver(l) + ". " + D.teoria[l]]; }), true) +
+      chips("Uso de la teoría", fa, "uso", Object.keys(USOS).map(function (k) { return [k, USOS[k][0]]; })) +
+      chips("Mostrar solo", fa, "extra", [["idea", "Con la idea que decidió algo"], ["secciones", "Con sus secciones en orden"]]) +
+      chips("Detalle por letra", fa, "teoria", LETRAS.map(function (l) { return [l, ver(l) + ". " + D.teoria[l]]; }), true) +
       chips("Acceso", fa, "acceso", [["A", "Abierto"], ["P", "De pago"]]) +
       chips("Idioma del artículo", fa, "idioma", [["ES", "Español"], ["EN", "Inglés"], ["PT", "Portugués"]]) +
       "</div>" +
@@ -270,7 +319,13 @@
       "<h3>Explícito o inferido</h3><ul>" +
       "<li><b>La revista lo declara</b>: su texto de enfoque y alcance nombra la investigación desde la práctica. La ficha cita las palabras.</li>" +
       "<li><b>Inferido</b>: la revista no lo nombra, pero publica artículos de este tipo. Es una lectura nuestra, no una política de la revista.</li></ul>" +
-      "<h3>Cómo entra la teoría</h3><table>" +
+      "<h3>Dos usos de la teoría</h3><table>" +
+      Object.keys(USOS).map(function (k) {
+        var n = D.articulos.filter(function (a) { return USO[a.teoria] === k; }).length;
+        return '<tr><td><span class="uso uso-' + k + '">' + USOS[k][0] + "</span></td><td>" + USOS[k][1] + "</td><td><b>" + n + "</b></td></tr>";
+      }).join("") + "</table>" +
+      "<p>El artículo de investigación-creación necesita el primer uso. En esos artículos, donde el texto lo permite, la tarjeta dice cuál fue la idea y qué decidió, o de qué trabajo salió.</p>" +
+      "<h3>Detalle por letra</h3><table>" +
       LETRAS.map(function (l) {
         return '<tr><td><span class="letra t' + l + '">' + ver(l) + "</span></td><td>" + esc(D.teoria[l]) + "</td><td><b>" + c[l] + "</b></td></tr>";
       }).join("") + "</table>" +
@@ -284,6 +339,7 @@
     var vista = h.split("/")[0];
     if (vista === "revista") vistaRevista(h.split("/")[1]);
     else if (vista === "articulos") vistaArticulos();
+    else if (vista === "practico") vistaPractico();
     else if (vista === "como-leer") vistaComoLeer();
     else { vista = "revistas"; vistaRevistas(); }
     document.querySelectorAll("nav a").forEach(function (a) {

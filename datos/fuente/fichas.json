@@ -29,7 +29,14 @@
         "Envíos",
         "https://journals.ucp.pt/index.php/jsta/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Solo inglés",
+      "cobra": "No cobra",
+      "indices": "Scopus (Q3)",
+      "formatos": "Artículo y ensayo audiovisual (video de hasta 15 minutos)",
+      "plazo": "No lo indica"
+    }
   },
   "conv": {
     "alcance": "Foro internacional para investigadores, académicos y practicantes de diseño, artes visuales y música. Recibe investigación teórica, metodológica, empírica y basada en la práctica.",
@@ -60,7 +67,14 @@
         "Envíos",
         "https://convergencias.ipcb.pt/index.php/convergences/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También portugués e inglés",
+      "cobra": "No cobra",
+      "indices": "Scopus (Q3) y SciELO Portugal",
+      "formatos": "Solo artículo, con imágenes dentro del texto",
+      "plazo": "Hasta cinco meses, con un máximo de tres rondas"
+    }
   },
   "form": {
     "alcance": "Investigación en diseño y educación en diseño, desde una idea amplia del diseño que une arte y oficio. Quiere ser el principal foro nórdico de investigación en diseño y didáctica del diseño.",
@@ -91,7 +105,14 @@
         "Envíos",
         "https://journals.oslomet.no/index.php/formakademisk/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Inglés y lenguas escandinavas",
+      "cobra": "No cobra, pero exige una corrección de idioma que paga el autor",
+      "indices": "Scopus (Q2)",
+      "formatos": "Solo artículo, con figuras y archivos complementarios",
+      "plazo": "No lo indica"
+    }
   },
   "craft": {
     "alcance": "Revista arbitrada que promueve la práctica y la teoría de la artesanía contemporánea mediante la investigación. Abarca materiales, procesos, métodos, conceptos, estética y enseñanza en las artes aplicadas y los oficios.",
@@ -118,7 +139,14 @@
         "Página de la revista",
         "https://www.intellectbooks.com/craft-research"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Solo inglés",
+      "cobra": "No lo indica",
+      "indices": "Scopus (Q2)",
+      "formatos": "Sin dato",
+      "plazo": "No lo indica"
+    }
   },
   "jcp": {
     "alcance": "Publica investigación arbitrada, en especial la que sale de trabajo basado en la práctica, junto con escritura nueva y ensayos visuales. Trata la pintura en sentido amplio, como contexto de discusión. Cada número combina un tema con convocatoria abierta.",
@@ -145,7 +173,14 @@
         "Página de la revista",
         "https://www.intellectbooks.com/journal-of-contemporary-painting"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Solo inglés",
+      "cobra": "Sin dato",
+      "indices": "Scopus (Q4)",
+      "formatos": "Artículo y ensayo visual",
+      "plazo": "Sin dato"
+    }
   },
   "jvap": {
     "alcance": "Se presenta como foro para los avances en las prácticas de arte visual y sus contextos críticos. Cubre prácticas artísticas, métodos y enfoques, teoría, crítica e historias del arte. Recibe formatos variados, entre ellos ensayos visuales y artículos de investigación desde la práctica.",
@@ -176,7 +211,14 @@
         "Editorial por los veinte años de la revista",
         "https://eprints.soton.ac.uk/474283/1/A_visual_journal_practice_Journal_of_Visual_Art_Practice_twenty_years_on.pdf"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Solo inglés",
+      "cobra": "Sin dato",
+      "indices": "Scopus (Q1)",
+      "formatos": "Publica artículos y ensayos visuales",
+      "plazo": "Sin dato"
+    }
   },
   "draw": {
     "alcance": "Difunde investigación sobre dibujo centrada en la práctica contemporánea y su teoría. Trata el dibujo como disciplina propia en arte, arquitectura, diseño y ciencia, e incluye trabajo tradicional y experimental.",
@@ -203,7 +245,14 @@
         "Página de la revista",
         "https://www.intellectbooks.com/drawing-research-theory-practice"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Solo inglés",
+      "cobra": "Sin dato",
+      "indices": "Scopus (Q3)",
+      "formatos": "Artículo, informe de proyecto y «dibujo destacado», una pieza breve centrada en la imagen",
+      "plazo": "Sin dato"
+    }
   },
   "disena": {
     "alcance": "Promueve la investigación en todas las áreas del diseño, con atención al examen crítico de métodos, herramientas y prácticas de investigación y de proyecto. Valora el pensamiento latinoamericano y los enfoques etnográficos, decoloniales, feministas y de estudios de ciencia y tecnología. Dice promover la experimentación textual.",
@@ -234,7 +283,14 @@
         "Envíos",
         "https://revistadisena.uc.cl/index.php/Disena/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También inglés",
+      "cobra": "No cobra",
+      "indices": "Scopus (Q2)",
+      "formatos": "Artículo, proyecto y contribución «más que textual», de base visual",
+      "plazo": "No lo indica"
+    }
   },
   "mavae": {
     "alcance": "Busca impulsar la investigación, la reflexión y la crítica sobre las expresiones artísticas, entendidas como espacios de pensamiento, creación y diálogo entre métodos y perspectivas diversas.",
@@ -265,7 +321,14 @@
         "Envíos",
         "https://revistas.javeriana.edu.co/index.php/cma/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También inglés y portugués",
+      "cobra": "No lo indica",
+      "indices": "Scopus (Q3) y Web of Science (ESCI)",
+      "formatos": "Solo artículo, por convocatoria de dossier temático",
+      "plazo": "No lo indica"
+    }
   },
   "ausart": {
     "alcance": "Se presenta como revista de investigación en arte contemporáneo que reúne trabajo teórico y procesos creativos, con atención a los cambios culturales y tecnológicos. Publica números monográficos.",
@@ -296,7 +359,14 @@
         "Ficha en DOAJ",
         "https://doaj.org/toc/2340-9134"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También euskera e inglés",
+      "cobra": "No cobra",
+      "indices": "Scopus (Q3) y Web of Science (ESCI)",
+      "formatos": "Artículo, dentro de números monográficos",
+      "plazo": "No lo indica"
+    }
   },
   "inmat": {
     "alcance": "Revista sobre diseño, arte y sociedad para investigadores, profesionales y docentes. Quiere cruzar fronteras entre disciplinas, entiende a artistas y diseñadores como actores materiales e intelectuales, y da la bienvenida a la innovación epistemológica y metodológica.",
@@ -327,7 +397,14 @@
         "Envíos",
         "https://www.inmaterialdesign.com/INM/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También inglés y catalán",
+      "cobra": "No cobra",
+      "indices": "Scopus (Q2)",
+      "formatos": "Artículo y proyecto con material visual o audiovisual",
+      "plazo": "No lo indica"
+    }
   },
   "cubic": {
     "alcance": "Plataforma académica de la Escuela de Diseño de PolyU para difundir investigación relacionada con el diseño. Organiza su contenido en tres ámbitos: Design Social, Design Economies y Design Making.",
@@ -358,7 +435,14 @@
         "Envíos",
         "https://cubicjournal.org/index.php/cubic/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Solo inglés",
+      "cobra": "No cobra",
+      "indices": "Scopus (Q3)",
+      "formatos": "Artículo, «pictorial» (pieza sobre todo visual) y video",
+      "plazo": "No lo indica"
+    }
   },
   "jvad": {
     "alcance": "Recibe investigación original, obra de arte visual y diseño, y discurso crítico sobre temas tradicionales y contemporáneos de diseño, arte visual y artesanía.",
@@ -389,7 +473,14 @@
         "Envíos",
         "https://journals.itb.ac.id/index.php/jvad/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "No. Solo inglés",
+      "cobra": "Sí: 150 dólares por artículo",
+      "indices": "Scopus (Q2) y Web of Science (ESCI)",
+      "formatos": "Artículo. También recibe obra de arte visual y diseño",
+      "plazo": "No lo indica"
+    }
   },
   "tercio": {
     "alcance": "Revista electrónica dedicada sobre todo a las artes visuales y plásticas. Cubre investigación artística, educación artística, gestión cultural y cruces con danza, música y literatura.",
@@ -419,7 +510,14 @@
         "Ficha en DOAJ",
         "https://doaj.org/toc/2340-9096"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. Recibe en cualquier lengua",
+      "cobra": "No cobra",
+      "indices": "Web of Science (ESCI). No está en Scopus",
+      "formatos": "Artículo, ensayo de imágenes, manifiesto visual y video",
+      "plazo": "No lo indica"
+    }
   },
   "calle14": {
     "alcance": "Medio de circulación del conocimiento de las comunidades académicas de las artes. Publica artículos originales e inéditos que dan cuenta de proyectos de investigación-creación.",
@@ -445,7 +543,14 @@
         "Envíos",
         "https://revistas.udistrital.edu.co/index.php/c14/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También inglés",
+      "cobra": "No cobra",
+      "indices": "Web of Science (ESCI). No está en Scopus",
+      "formatos": "Solo artículo, con imágenes",
+      "plazo": "Unas 10 semanas"
+    }
   },
   "reapi": {
     "alcance": "Revista de investigación sobre arte contemporáneo, estudios visuales, estudios de género y políticas de identidad cultural. Da peso a los métodos feministas y poscoloniales y a los estudios LGTBIQ+.",
@@ -471,7 +576,14 @@
         "Envíos",
         "https://revistas.um.es/reapi/about/submissions"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También inglés, portugués, francés e italiano",
+      "cobra": "No cobra",
+      "indices": "Web of Science (ESCI). No está en Scopus",
+      "formatos": "Artículo, intervención artística y residencia artística",
+      "plazo": "Entre 4 y 6 meses"
+    }
   },
   "ars": {
     "alcance": "Revista del posgrado en Artes Visuales de la USP. Publica trabajo sobre arte contemporáneo hecho dentro y fuera de la universidad, valora la teoría y la historia del arte y prioriza material original e inédito. Dice que cerca del 80 % de sus artículos y ensayos visuales viene de investigaciones nuevas de posgrado.",
@@ -506,6 +618,13 @@
         "Archivo de números",
         "https://www.revistas.usp.br/ars/issue/archive"
       ]
-    ]
+    ],
+    "practico": {
+      "espanol": "Sí. También portugués, inglés y francés",
+      "cobra": "No lo indica",
+      "indices": "Scopus (Q4) y SciELO Brasil",
+      "formatos": "Artículo, ensayo y ensayo visual",
+      "plazo": "No lo indica"
+    }
   }
 }

@@ -130,3 +130,27 @@ td, th { text-align: left; padding: .35rem .9rem .35rem 0; border-bottom: 1px so
 .articulo a.leer-pdf { font-weight: 700; }
 .articulo p.que { font-weight: 600; }
 .articulo p.resumen { margin-top: .4em; line-height: 1.5; }
+
+/* Uso de la teoría, idea, secciones y datos prácticos */
+.uso { display: inline-block; font-size: .82rem; font-weight: 700; padding: .12rem .5rem; border-radius: 4px; border: 1.5px solid #888; color: #444; background: #fff; }
+.articulo p.uso { margin: .1rem 0 .45rem; }
+.uso-hacer { border-color: #0b6b3a; color: #0b6b3a; background: #eaf6ee; }
+.uso-marco { border-color: #8a5a00; color: #8a5a00; background: #fdf4e0; }
+.idea { border-left: 4px solid #0b6b3a; padding: .15rem 0 .15rem .8rem; margin: .6rem 0; }
+.idea p { margin: .15rem 0; }
+.secciones { border: 1px solid var(--linea); border-radius: 6px; padding: .6rem .9rem; margin: .7rem 0; background: #fff; }
+.secciones ol { margin: .35rem 0 .35rem 1.3rem; padding: 0; }
+.secciones p { margin: .3rem 0 0; color: var(--gris); font-size: .92rem; }
+.practico { margin: 0 0 1.6rem; }
+.practico dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: .8rem; margin: .5rem 0 0; }
+.practico dl > div { border: 1px solid var(--linea); border-radius: 6px; padding: .55rem .75rem; background: #fff; }
+.practico dt { font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--gris); }
+.practico dd { margin: .2rem 0 0; font-weight: 600; }
+.d-bien { color: #0b6b3a; }
+.d-mal { color: #a3271d; }
+.d-nd { color: var(--gris); font-weight: 400 !important; font-style: italic; }
+.tabla-ancha { overflow-x: auto; }
+.tabla-practico { width: 100%; border-collapse: collapse; font-size: .92rem; }
+.tabla-practico th, .tabla-practico td { text-align: left; vertical-align: top; padding: .5rem .7rem; border-bottom: 1px solid var(--linea); }
+.tabla-practico thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--gris); }
+.tabla-practico tbody th { font-weight: 600; min-width: 11rem; }

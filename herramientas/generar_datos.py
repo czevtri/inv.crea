@@ -40,8 +40,9 @@ def leer(nombre):
 
 
 def escribir_csv(ruta, filas):
+    campos = list(dict.fromkeys(k for fila in filas for k in fila))
     with open(ruta, "w", encoding="utf-8", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=list(filas[0].keys()))
+        w = csv.DictWriter(f, fieldnames=campos, restval="")
         w.writeheader()
         w.writerows(filas)
 
@@ -102,8 +103,25 @@ for a in articulos:
         assert len(resumenes[a["titulo"]].split()) >= 120, a["titulo"]
         a["resumen"] = resumenes[a["titulo"]]
 
+# La idea que decidió algo (A) o que salió del hacer (B). Solo donde la lectura lo respalda.
+ideas = {x["titulo"]: x for x in leer("ideas.psv")}
+assert set(ideas) <= titulos, set(ideas) - titulos
+# Secciones en orden de algunos artículos modelo, tomadas de los PDF.
+estructuras = {x["titulo"]: x for x in leer("estructuras.psv")}
+assert set(estructuras) <= titulos, set(estructuras) - titulos
+for a in articulos:
+    if a["titulo"] in ideas:
+        assert a["teoria"] in "AB", a["titulo"]
+        a["idea"] = ideas[a["titulo"]]["idea"]
+        a["idea_efecto"] = ideas[a["titulo"]]["efecto"]
+    if a["titulo"] in estructuras:
+        a["secciones"] = estructuras[a["titulo"]]["secciones"].split(" > ")
+        a["secciones_nota"] = estructuras[a["titulo"]]["nota"]
+for r in revistas:
+    assert set(r["ficha"]["practico"]) == {"espanol", "cobra", "indices", "formatos", "plazo"}, r["id"]
+
 datos = {
-    "fecha": "14 de diciembre de 2026",
+    "fecha": "15 de diciembre de 2026",
     "teoria": TEORIA,
     "carpeta_pdf": CARPETA_PDF,
     "revistas": revistas,
@@ -123,7 +141,7 @@ escribir_csv(
     RAIZ / "datos" / "articulos.csv",
     [
         {
-            **{k: v for k, v in a.items() if k != "pdf"},
+            **{k: (" > ".join(v) if k == "secciones" else v) for k, v in a.items() if k != "pdf"},
             "revista": nombres[a["revista"]],
             "teoria": f'{a["teoria"]}. {TEORIA[a["teoria"]]}',
             "lectura": LECTURA[a["lectura"]],
