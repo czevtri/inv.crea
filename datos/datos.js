@@ -1506,7 +1506,8 @@ window.DATOS = {
    "lectura": "R",
    "acceso": "P",
    "observaciones": "Colaboración entre artista y científico. PDF en la carpeta Artículos del taller",
-   "pdf_url": "https://drive.google.com/file/d/1TAEHATFatKtnDNTJuLJr7WoXNDzx2H_B/view"
+   "pdf_url": "https://drive.google.com/file/d/1TAEHATFatKtnDNTJuLJr7WoXNDzx2H_B/view",
+   "resumen": "Un artista y un arqueólogo escriben juntos a partir de la experiencia compartida en las excavaciones de un castro de la Edad del Hierro en Bodfari, en el norte de Gales. Exploran cómo las prácticas de improvisación de la arqueología y del arte se enredan y se vuelven productivas a través de sus distintos modos de hacer marcas. Sostienen que las marcas y los recuerdos de ambos surgen de la interacción entre el objeto de estudio, las herramientas y quienes las usan, en actividades como prospectar, picar, raspar con paleta, dibujar, fotografiar o grabar sonido. Esas marcas llevan varias firmas a la vez: el gesto de practicantes muchas veces anónimos, la voz de los depósitos y la huella de las herramientas. Las ubican en la noción de «paradatos», el registro de cómo se produjo un dato. Concluyen que la teoría del dibujo pone en primer plano las acciones del excavador y muestra una paridad entre quien dibuja y quien excava: ambos comparten ritmos y gestos como vocabulario común."
   },
   {
    "revista": "jvap",
@@ -3067,7 +3068,8 @@ window.DATOS = {
    "lectura": "R",
    "acceso": "A",
    "observaciones": "Probable",
-   "pdf_url": "https://drive.google.com/file/d/1OIhagU81gM6olNvWHAz6P-aGOn7H83dV/view"
+   "pdf_url": "https://drive.google.com/file/d/1OIhagU81gM6olNvWHAz6P-aGOn7H83dV/view",
+   "resumen": "El artículo parte del auge de la vida seminómada en furgoneta camper y se pregunta cómo esa forma de vivir puede influir en el arte de contexto. Según los autores, estos hábitats permiten a quienes crean moverse con rapidez entre lugares, acercarse a los ritmos naturales, transportar sus piezas, vincularse con otras personas y dedicar tiempo a la introspección; los describen como un punto intermedio entre vivienda y estudio portátil. Relacionan esta manera de trabajar con la figura del flâneur y con las derivas del siglo XX, y con la idea de Irwin del arte como aprendizaje itinerante sobre uno mismo. El método es un estudio comparativo de dos proyectos artísticos hechos en comarcas rurales catalanas (Bages, Lluçanès, Moianès y Osona). A partir de él especulan sobre una «metodología errante» para crear arte sobre ruedas: un modo de trabajo inmersivo, respetuoso del entorno y de los imaginarios locales, más atento a los procesos que a los resultados, que usa performance, instalaciones efímeras, documentación y mediación."
   },
   {
    "revista": "tercio",
