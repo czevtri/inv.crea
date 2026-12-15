@@ -1021,7 +1021,17 @@ window.DATOS = {
     "referentes": "Latour, estudios sobre estándares y medición (Busch), Zuboff",
     "nota": "Cierra con una tesis sobre cuerpos locales atrapados en estándares globales."
    },
-   "resumen": "El autor presenta dos proyectos propios que examinan la relación entre los cuerpos humanos y la medición. Parte de la antropometría, la práctica histórica de medir cuerpos para fabricar objetos a escala humana, lograr economías de escala y sostener ideas sobre estados ideales de la humanidad. Scanning Hands explora el escaneo 3D de bajo costo, y Non-Standard Bodies es una pieza escultórica vestible e interactiva. Los dos proyectos, desarrollados con talleres, plantean el mismo problema: qué pasa cuando cuerpos locales, con prácticas y saberes individuales, quedan enlazados a redes globales de estándares compartidos. El texto se apoya en estudios sobre estándares y medición y en autores como Latour. Concluye que el cuerpo es nuestro ecosistema más local y que las interfaces entre los cuerpos y el mundo de los estándares son un terreno de disputa, porque convertir prácticas locales en rutina al servicio de la adopción global desplaza el saber de quien hace y lo vuelve más reemplazable."
+   "resumen": "El autor presenta dos proyectos propios que examinan la relación entre los cuerpos humanos y la medición. Parte de la antropometría, la práctica histórica de medir cuerpos para fabricar objetos a escala humana, lograr economías de escala y sostener ideas sobre estados ideales de la humanidad. Scanning Hands explora el escaneo 3D de bajo costo, y Non-Standard Bodies es una pieza escultórica vestible e interactiva. Los dos proyectos, desarrollados con talleres, plantean el mismo problema: qué pasa cuando cuerpos locales, con prácticas y saberes individuales, quedan enlazados a redes globales de estándares compartidos. El texto se apoya en estudios sobre estándares y medición y en autores como Latour. Concluye que el cuerpo es nuestro ecosistema más local y que las interfaces entre los cuerpos y el mundo de los estándares son un terreno de disputa, porque convertir prácticas locales en rutina al servicio de la adopción global desplaza el saber de quien hace y lo vuelve más reemplazable.",
+   "secciones": [
+    "Resumen",
+    "Introducción",
+    "Medir cuerpos",
+    "Una palabra breve sobre los estándares",
+    "Dos experimentos de medición del cuerpo",
+    "El reemplazo de la geografía por los estándares",
+    "Conclusión"
+   ],
+   "secciones_nota": "Los dos proyectos propios van en el medio, entre la historia del problema y el argumento."
   },
   {
    "revista": "jsta",
@@ -1069,7 +1079,17 @@ window.DATOS = {
    },
    "resumen": "El colectivo Cesar & Lois, formado por una artista de Estados Unidos y un artista de Brasil, presenta su obra Degenerative Cultures, hecha con el organismo Physarum polycephalum, un moho mucilaginoso. La obra cruza sistemas de conocimiento microbiológicos, tecnológicos y humanos: el organismo crece sobre libros mientras un sistema digital sigue y reproduce su avance, de modo que ambos van trazando y corrompiendo textos que expresan el afán humano de dominar la naturaleza. El artículo critica la idea moderna de la mente humana como algo separado de otras inteligencias y propone aprender de la lógica de los sistemas no humanos, que favorece el crecimiento del ecosistema. Para nombrar ese cruce acuñan un término propio, «bhiobrid», una inteligencia híbrida biológica y digital. Se apoyan en Haraway, Shaviro y Simondon. El texto expone el pensamiento que llevó a integrar esas inteligencias y presenta la obra como un método de trabajo entre saber humano, microbiológico y de máquina.",
    "idea": "«Bhiobrid»: una inteligencia híbrida, biológica y digital.",
-   "idea_efecto": "De la obra Degenerative Cultures, donde un moho crece sobre libros y un sistema digital sigue y reproduce su avance."
+   "idea_efecto": "De la obra Degenerative Cultures, donde un moho crece sobre libros y un sistema digital sigue y reproduce su avance.",
+   "secciones": [
+    "Resumen",
+    "Introducción",
+    "La metodología «bhiobrid» (una inteligencia integrada; sistemas basados en la naturaleza)",
+    "Discusiones",
+    "Resultados",
+    "Implicancias sociales",
+    "Conclusión"
+   ],
+   "secciones_nota": "El concepto propio da nombre a la sección de método."
   },
   {
    "revista": "jsta",
@@ -1147,13 +1167,16 @@ window.DATOS = {
    "titulo": "In search of the Lisbon Lazaretto",
    "idioma": "EN",
    "medio": "Ensayo audiovisual",
-   "que_hace": "Presenta su propio ensayo audiovisual; trabaja con textos de Catherine Malabou",
-   "teoria": "C",
+   "que_hace": "Un texto de Catherine Malabou sobre la cuarentena pone en marcha su cortometraje",
+   "teoria": "A",
    "enlace": "https://doi.org/10.34632/jsta.2022.11039",
    "lectura": "R",
    "acceso": "A",
    "observaciones": "",
-   "pdf_url": "https://drive.google.com/file/d/1GdYHw8ICHc4ghb0DAnnjRu_VV-ENZc1A/view"
+   "pdf_url": "https://drive.google.com/file/d/1GdYHw8ICHc4ghb0DAnnjRu_VV-ENZc1A/view",
+   "resumen": "Texto breve, de unas 1700 palabras, que acompaña a un cortometraje de la autora. La película se hizo durante el primer confinamiento por la pandemia, en 2020, dentro de una iniciativa de la Cinemateca Portuguesa que reunió «pequeñas películas». El punto de partida es un texto de la filósofa Catherine Malabou sobre la cuarentena, que recuerda un pasaje de las Confesiones de Rousseau: mientras sus compañeros de viaje eligieron quedarse encerrados juntos en un barco, él prefirió aislarse solo en un lazareto. Malabou lee ahí una cuarentena dentro de la cuarentena, y sostiene que la soledad es lo que vuelve soportable el encierro. La autora, que terminaba su tesis doctoral encerrada en casa con su familia, cuenta que ese texto le dio forma a su propia situación. Con las palabras de Malabou y una cámara sale a buscar el antiguo lazareto de Lisboa. El texto no desarrolla un argumento: declara de dónde salió la película y qué buscaba.",
+   "idea": "La cuarentena dentro de la cuarentena: Malabou lee en Rousseau que la soledad es lo que vuelve soportable el encierro.",
+   "idea_efecto": "Salir con una cámara, en pleno confinamiento, a buscar el antiguo lazareto de Lisboa, y hacer de esa búsqueda la película."
   },
   {
    "revista": "jsta",
@@ -1177,8 +1200,8 @@ window.DATOS = {
     "nota": "Texto corto (unas 2500 palabras) que acompaña una película-manifiesto; B se sostiene."
    },
    "resumen": "Cuatro cineastas que también son académicos presentan un ensayo audiovisual sobre la necesidad de reimaginar la producción audiovisual queer. Parten de que la narración heteronormativa domina la pantalla y de que hace falta crear relatos más diversos e inclusivos. Su método es hacer juntos una película-manifiesto: al escribirla y filmarla reflexionan sobre sus propias prácticas creativas, reúnen sus enfoques y formulan una visión compartida. El resultado defiende las prácticas sostenibles, hacer cine como forma de crear parentesco queer, las alternativas a las formas hegemónicas, la vergüenza y el fracaso queer, la adolescencia eterna y la interrupción del impulso de avanzar siempre. Sostienen que hacer un manifiesto como método anima a los creadores a cuestionar sus supuestos. El texto escrito es corto, acompaña a la película y remite a un artículo previo del mismo grupo donde desarrollan el manifiesto como método para la práctica de producción audiovisual queer.",
-   "idea": "Hacer un manifiesto como método para revisar los supuestos propios.",
-   "idea_efecto": "De escribir y filmar juntos una película-manifiesto sobre su práctica de cine queer."
+   "idea": "Hacer un manifiesto como método para revisar los supuestos propios. Se apoyan en Ahmed (la forma utópica) y en Halberstam (el fracaso).",
+   "idea_efecto": "De escribir y filmar juntos una película-manifiesto de catorce pasos sobre su práctica de cine queer."
   },
   {
    "revista": "jsta",
@@ -1193,7 +1216,8 @@ window.DATOS = {
    "lectura": "R",
    "acceso": "A",
    "observaciones": "Proyecto colectivo",
-   "pdf_url": "https://drive.google.com/file/d/1errdzW3PFDNLM4TuVGLzHSgx8N50Jhz-/view"
+   "pdf_url": "https://drive.google.com/file/d/1errdzW3PFDNLM4TuVGLzHSgx8N50Jhz-/view",
+   "resumen": "El artículo presenta los resultados de un proyecto exploratorio de las autoras, desarrollado en el Museo de Arte Contemporáneo de Lisboa entre noviembre de 2022 y febrero de 2023. El proyecto buscó acercar una pintura, «O Grupo do Leão», a personas ciegas y con baja visión mediante una experiencia de realidad virtual inmersiva combinada con actividades de teatro y con el tacto como estrategia de museo. El texto sigue el orden de un informe: revisa la relación entre museos, accesibilidad y nuevas tecnologías, expone los objetivos, la metodología y los materiales, y da los resultados de las entrevistas con los participantes. Las conclusiones sostienen que las tecnologías de apoyo dan más autonomía a las personas ciegas, que las barreras de un museo también son cognitivas y sensoriales, y que el mayor obstáculo es la falta de formación del personal. Piden entender la discapacidad visual como una condición que requiere otras formas de participar en el arte. No trabaja con un concepto que oriente el diseño: es un proyecto evaluado con métodos de las ciencias sociales."
   },
   {
    "revista": "jsta",
@@ -1202,13 +1226,25 @@ window.DATOS = {
    "titulo": "From concept to exhibition: on the creative process of an AI-driven stereoscopic video installation",
    "idioma": "EN",
    "medio": "Artes y tecnología",
-   "que_hace": "Describe el proceso creativo de una instalación propia y recoge respuestas del público",
-   "teoria": "E",
+   "que_hace": "La idea de mirar por una mirilla, tomada de Duchamp, decide cómo se ve su videoinstalación hecha con IA",
+   "teoria": "A",
    "enlace": "https://doi.org/10.34632/jsta.2025.17640",
    "lectura": "R",
    "acceso": "A",
    "observaciones": "",
-   "pdf_url": "https://drive.google.com/file/d/1e1D-VnIySL5VeLRR3gcdbPuVVnyai-Sh/view"
+   "pdf_url": "https://drive.google.com/file/d/1e1D-VnIySL5VeLRR3gcdbPuVVnyai-Sh/view",
+   "resumen": "Los autores cuentan el proceso de creación de «spectral spaces», una videoinstalación propia hecha con imágenes generadas por inteligencia artificial que retoma la estereoscopía, la vieja técnica que da ilusión de profundidad mostrando una imagen distinta a cada ojo. El artículo tiene un marco teórico declarado, con tres partes: los modos de consumo visual, el acto de mirar por una mirilla y el regreso a la materialidad. La segunda es la que decide: toman de «Étant donnés» de Duchamp la idea de una obra que solo se ve desde un punto fijo y de a una persona. Después detallan las decisiones de diseño: cómo adaptaron la estereoscopía, cómo usaron la rivalidad binocular para que la visión no se estabilice y cómo eligieron y ordenaron las imágenes generadas. Recogieron la respuesta del público con observación y entrevistas abiertas. Concluyen que la instalación vuelve el acto de ver un proceso activo e inestable, y que la IA participa en el proceso creativo y no es solo una herramienta.",
+   "idea": "Mirar por una mirilla, como en «Étant donnés» de Duchamp: ver es algo que se construye entre quien mira y las condiciones en que mira.",
+   "idea_efecto": "La instalación se ve de a una persona por vez, a través de un visor estereoscópico, y muestra a cada ojo una imagen distinta para que la visión no se estabilice.",
+   "secciones": [
+    "Resumen",
+    "Introducción",
+    "Marco teórico (modos de consumo visual; el acto de mirar por una mirilla; el regreso a la materialidad)",
+    "Diseño y montaje de la instalación (estereoscopía; rivalidad binocular; imágenes generadas con IA; selección)",
+    "Respuesta del público (observación; entrevistas)",
+    "Comentarios finales"
+   ],
+   "secciones_nota": "Cada parte del marco teórico tiene su decisión de diseño en la sección siguiente."
   },
   {
    "revista": "jsta",
@@ -1246,7 +1282,8 @@ window.DATOS = {
    "lectura": "R",
    "acceso": "A",
    "observaciones": "Probable",
-   "pdf_url": "https://drive.google.com/file/d/1L2onkWsQf2PWfGLKfWhh96k8zJhaqBrZ/view"
+   "pdf_url": "https://drive.google.com/file/d/1L2onkWsQf2PWfGLKfWhh96k8zJhaqBrZ/view",
+   "resumen": "El artículo trata de «Hands», una serie de objetos artísticos de las autoras que rinde homenaje a los oficios textiles y reúne piezas físicas y virtuales. Se apoya en la estética posdigital, y en particular en la idea de rematerialización: después de que lo digital volvió inmateriales muchas obras, se trata de devolverles presencia física sin nostalgia. El texto presenta primero ese marco (estética posdigital, arte textil en ese contexto, interacción con varios sentidos), luego describe el proyecto y cada pieza, explica el ciclo creativo y cierra con una discusión. En las obras hay manos esculpidas en telas con textura y patrones, pensadas para que el público las toque y las cambie de posición, y una capa de realidad aumentada que permite seguir interviniendo y compartir el resultado. Las autoras concluyen que el arte textil puede reimaginarse en la era digital sin perder sus raíces culturales y sensoriales, y dejan abiertas preguntas sobre la participación del público. El marco sirve sobre todo para situar y leer el proyecto."
   },
   {
    "revista": "jsta",
@@ -1261,7 +1298,10 @@ window.DATOS = {
    "lectura": "R",
    "acceso": "A",
    "observaciones": "",
-   "pdf_url": "https://drive.google.com/file/d/1QyGjXGKddBOanilFQcFQhrEZcS29s0ZN/view"
+   "pdf_url": "https://drive.google.com/file/d/1QyGjXGKddBOanilFQcFQhrEZcS29s0ZN/view",
+   "resumen": "Los autores parten de una preocupación de oficio: la inteligencia artificial generativa amenaza con desplazar el conocimiento de la perspectiva y la práctica del dibujo en la ilustración inmersiva, la que se recorre en 360 grados. Recuerdan que para muchos ilustradores ese dibujo técnico no es solo una herramienta, es un fin en sí mismo. Se preguntan qué flujos de trabajo podrían dar lugar a la IA y al dibujo hecho a mano, y lo ensayan con un caso propio, «MultipliCity», una instalación sobre el mito y la realidad de la ciudad de Venecia. El procedimiento tiene tres pasos: la artista dibuja a lápiz, en el lugar y en perspectiva esférica; esos dibujos se convierten en «imágenes de control» esquemáticas; y la IA genera una imagen panorámica a partir de la imagen de control y de un texto. El dibujo manda y la máquina sigue. El artículo forma parte de una tesis doctoral y termina con lo que falta: usar herramientas abiertas para controlar la configuración y los datos propios.",
+   "idea": "Un flujo de trabajo híbrido en el que el dibujo a mano manda y la IA genera a partir de él.",
+   "idea_efecto": "De la instalación MultipliCity: dibujos de 360 grados hechos a lápiz en el lugar, convertidos en «imágenes de control» que guían a la IA."
   },
   {
    "revista": "conv",
@@ -1473,7 +1513,15 @@ window.DATOS = {
    },
    "resumen": "La autora, diseñadora de patrones, presenta el «método del túnel», una técnica de diseño de papel tapiz que facilita el empalme de los rollos sin romper el patrón y que ella explora desde 2006. En este proyecto documentó cómo se usa en talleres suecos de papel tapiz, con entrevistas, y buscó sus antecedentes históricos en las condiciones de impresión y de cultura. Después probó en patrones propios qué efectos produce el método cuando el empalme se deja visible: quien instala el papel puede decidir cuánta variación tiene el patrón, por azar o por elección. Su propósito es promover patrones menos regulares y papeles de materiales sostenibles. No usa un marco teórico: el aporte es un método de oficio descrito, nombrado y clasificado. La conclusión reconoce un límite concreto, tomado de una entrevista con una jefa de diseño: la mayoría de clientes no quiere elegir entre varias formas de empalme, porque instalar ya les resulta difícil.",
    "idea": "El «método del túnel» para empalmar papel tapiz dejando variar el patrón.",
-   "idea_efecto": "De documentar el oficio en talleres suecos y de probar en patrones propios qué pasa cuando el empalme queda visible."
+   "idea_efecto": "De documentar el oficio en talleres suecos y de probar en patrones propios qué pasa cuando el empalme queda visible.",
+   "secciones": [
+    "Resumen",
+    "Introducción (terminología)",
+    "El método del túnel",
+    "Explorar el túnel (dos patrones propios: Montañas de Finse y Bordado)",
+    "Conclusión"
+   ],
+   "secciones_nota": "Describe el método y luego lo prueba en dos patrones propios. No tiene sección de teoría."
   },
   {
    "revista": "form",
@@ -1497,8 +1545,8 @@ window.DATOS = {
     "nota": "Unas 2000 palabras y cuatro referencias: muestra que basta una idea que haya decidido algo. A se sostiene."
    },
    "resumen": "Texto breve, de unas 2000 palabras y cuatro referencias, en el que una artista textil describe una instalación propia de «tejido performativo». La pieza se teje mientras se activa: una banda continua de seda pasa por un telar de cintura modificado, tecnología antigua que usa la resistencia muscular para dar tensión, rodea la cintura y los lizos, se conecta con los pies y queda anclada a una olla de tinte. Si un elemento pierde el equilibrio, el sistema se cae. La pregunta es cómo se adapta un cuerpo a un oficio y cómo cambia el oficio en respuesta. La idea que organiza la obra es que cuerpo, herramienta y material se vuelven uno la extensión del otro, y la autora la apoya en la mente extendida de Clark y Chalmers, en Ingold, Malafouris y Neimanis. El concepto decide el diseño de la instalación. Cierra proponiendo la pieza como una demostración tangible de esas teorías.",
-   "idea": "La mente extendida (Clark y Chalmers): cuerpo, herramienta y material son uno la extensión del otro.",
-   "idea_efecto": "El diseño de la instalación: un telar de cintura que une en un solo sistema la cintura, los pies, la banda de seda y la olla de tinte. Si un elemento cede, todo se cae.",
+   "idea": "Tejer es un «diálogo muscular» entre quien teje y el material (Ingold). La autora lo une a la mente extendida de Clark y Chalmers: cuerpo, herramienta y material son uno la extensión del otro.",
+   "idea_efecto": "Construir un sistema que haga visible esa fuerza de ida y vuelta: un telar de cintura que une la cintura, los pies, la banda de seda y la olla de tinte. Si un elemento cede, todo se cae.",
    "secciones": [
     "Resumen",
     "Introducción",
@@ -1643,7 +1691,9 @@ window.DATOS = {
    "acceso": "P",
    "observaciones": "Colaboración entre artista y científico. PDF en la carpeta Artículos del taller",
    "pdf_url": "https://drive.google.com/file/d/1TAEHATFatKtnDNTJuLJr7WoXNDzx2H_B/view",
-   "resumen": "Un artista y un arqueólogo escriben juntos a partir de la experiencia compartida en las excavaciones de un castro de la Edad del Hierro en Bodfari, en el norte de Gales. Exploran cómo las prácticas de improvisación de la arqueología y del arte se enredan y se vuelven productivas a través de sus distintos modos de hacer marcas. Sostienen que las marcas y los recuerdos de ambos surgen de la interacción entre el objeto de estudio, las herramientas y quienes las usan, en actividades como prospectar, picar, raspar con paleta, dibujar, fotografiar o grabar sonido. Esas marcas llevan varias firmas a la vez: el gesto de practicantes muchas veces anónimos, la voz de los depósitos y la huella de las herramientas. Las ubican en la noción de «paradatos», el registro de cómo se produjo un dato. Concluyen que la teoría del dibujo pone en primer plano las acciones del excavador y muestra una paridad entre quien dibuja y quien excava: ambos comparten ritmos y gestos como vocabulario común."
+   "resumen": "Un artista y un arqueólogo escriben juntos a partir de la experiencia compartida en las excavaciones de un castro de la Edad del Hierro en Bodfari, en el norte de Gales. Exploran cómo las prácticas de improvisación de la arqueología y del arte se enredan y se vuelven productivas a través de sus distintos modos de hacer marcas. Sostienen que las marcas y los recuerdos de ambos surgen de la interacción entre el objeto de estudio, las herramientas y quienes las usan, en actividades como prospectar, picar, raspar con paleta, dibujar, fotografiar o grabar sonido. Esas marcas llevan varias firmas a la vez: el gesto de practicantes muchas veces anónimos, la voz de los depósitos y la huella de las herramientas. Las ubican en la noción de «paradatos», el registro de cómo se produjo un dato. Concluyen que la teoría del dibujo pone en primer plano las acciones del excavador y muestra una paridad entre quien dibuja y quien excava: ambos comparten ritmos y gestos como vocabulario común.",
+   "idea": "Los «paradatos»: el registro de cómo se produjo un dato. Aquí, cada trazo de la paleta del excavador.",
+   "idea_efecto": "Traducir esos trazos a otros medios para estudiarlos como dibujo: tiras de cartón cortadas a la medida de cada trazo y apiladas en orden, e imágenes que permiten iluminar la superficie desde cualquier lado."
   },
   {
    "revista": "jvap",
@@ -1743,7 +1793,7 @@ window.DATOS = {
    },
    "resumen": "Los autores parten de su video Seed, Image, Ground (2020), encargado por el Fotomuseum Winterthur, que trata las superficies del crecimiento vegetal en relación con las superficies de los medios, como pantallas e imágenes. El ensayo visual trabaja con la noción de «montaje blando» de Harun Farocki, que describe la relación entre imágenes puestas una junto a otra en pantalla dividida. Advierten que su objetivo no es teorizar su propio video, sino presentar la serie de superficies y escalas que aparecen en él: superficies de territorio, de plantas, de cultivo, de datos. Las imágenes se construyen sobre otras imágenes, y en eso consiste, dicen, el enfoque guiado por la práctica. La pregunta que organiza video y texto es cómo se ven las imágenes del crecimiento. Usan también la idea de «espacio de problema» de Celia Lury para pensar el valor metodológico de la pantalla dividida. Cierran afirmando que componer imágenes y componer conceptos son parte del mismo trabajo de montaje.",
    "idea": "El «montaje blando» de Farocki: imágenes puestas una junto a otra.",
-   "idea_efecto": "Componer el video en pantalla dividida, con imágenes construidas sobre otras imágenes."
+   "idea_efecto": "Trabajar solo con imágenes que ya existían (archivos en línea, publicidad agrícola, registros científicos) y montarlas en pantalla dividida."
   },
   {
    "revista": "jvap",
@@ -1768,7 +1818,15 @@ window.DATOS = {
    },
    "resumen": "La autora, pintora, investiga cómo hacer pinturas en las que el entorno sea protagonista creativo y no objeto pasivo de representación. Primero analiza la obra de dos pintoras, Julie Mehretu e Ingrid Calame, para ver cómo registran la experiencia de un lugar. Luego usa lo que encuentra para guiar su propia investigación desde la práctica, que consiste en pintar directamente en los lugares y con ellos, atendiendo a la relación entre gesto y proceso. Todo se contextualiza con la teoría del nuevo materialismo. Sus hallazgos son tres: lo imprevisible del proceso permite registrar el lugar de un modo sensible a los materiales y al sitio; el gesto revela algo del mundo material e inmaterial; y el diálogo entre distintos modos de representación da una visión densa y compleja del lugar. Concluye que el entorno, los materiales y la artista pueden verse como actores, y que en sus negociaciones, visibles en el lienzo, aparece una imagen del lugar menos cargada de relatos previos.",
    "idea": "El entorno es un actor y no un tema (nuevo materialismo).",
-   "idea_efecto": "Pintar en los lugares y con ellos, dejando que lo imprevisible del sitio y de los materiales entre en el cuadro."
+   "idea_efecto": "Un método que la autora llama «envolver»: cubre rocas, troncos y suelo con tela suelta y pinta encima, en el lugar, volviendo muchas veces durante dos años. Así las formas del sitio deciden parte de las marcas.",
+   "secciones": [
+    "Territorios",
+    "Geografías",
+    "La práctica en su contexto (la participación de los entornos; modos y niveles de experiencia)",
+    "Proceso e investigaciones (el punto de partida; los espacios; lo imprevisible; perspectivas múltiples)",
+    "Desenterrar / conclusión"
+   ],
+   "secciones_nota": "Primero mira la obra de dos pintoras y la teoría. Después cuenta su proceso paso a paso."
   },
   {
    "revista": "jvap",
@@ -1851,7 +1909,19 @@ window.DATOS = {
    "pdf_url": "https://drive.google.com/file/d/1c4SwJFkb8OLl5gQp9BAz-WIpYSAI3Zg7/view",
    "resumen": "El artículo nace de una colaboración curatorial de los autores en Chicago en 2021. Aloi y Yang, educadores y artistas dedicados a la representación de la naturaleza en el arte, organizaron juntos «Earthly Observatory», una exposición con trabajos de treinta artistas y colaboradores en seis salas. Aquí reflexionan, después de la muestra, sobre su origen y sus ambiciones. Defienden el cruce entre disciplinas como la mejor manera de acercarse a lo no humano y explican cómo llegaron a los cinco ejes de la exposición, entre ellos «Condiciones de representación», «Visibilidades relativas» y «Vulnerabilidad y comunidad». Cada eje ordenó obras muy variadas y dio cohesión al conjunto, y cada uno aprovecha para la práctica una idea de Donna Haraway: las perspectivas parciales o saberes situados. Estar situado, en un lugar concreto, cuestiona la tradición que separa naturaleza y cultura y pretende verlo todo desde arriba. El concepto organiza decisiones: qué mostrar, cómo tratar lo vivo y qué objetos no artísticos poner junto a las obras.",
    "idea": "Los saberes situados de Haraway: toda mirada parte de un lugar concreto.",
-   "idea_efecto": "Los cinco ejes de la exposición: qué mostrar, cómo tratar lo vivo y qué objetos no artísticos poner junto a las obras."
+   "idea_efecto": "Pensar la exposición como un observatorio a ras de suelo y no desde el satélite. De ahí salen sus cinco ejes: qué mostrar, cómo tratar lo vivo y qué objetos no artísticos poner junto a las obras.",
+   "secciones": [
+    "Introducción",
+    "Condiciones de representación",
+    "Ver, hacer, rastrear",
+    "Visibilidades relativas",
+    "Vulnerabilidad y comunidad",
+    "A ras de tierra",
+    "Enfoques curatoriales",
+    "Curar lo que no es arte y a quienes no son artistas",
+    "Sin final feliz"
+   ],
+   "secciones_nota": "Las secciones siguen los ejes de la exposición. El concepto ordena el texto igual que ordenó las salas."
   },
   {
    "revista": "jvap",
@@ -2164,7 +2234,16 @@ window.DATOS = {
     "referentes": "Puig de la Bellacasa (cuidado), Haraway, Stengers",
     "nota": "Cierra con una «coda» narrativa, no con conclusiones. Práctica docente."
    },
-   "resumen": "El autor, profesor de arquitectura en la Universidad de Alicante, reflexiona sobre qué es educar y cómo incorporar asuntos ecológicos en la práctica de la arquitectura. Analiza un curso propio en el que los estudiantes simulan procesos de convivencia entre especies, pensados como intentos de biorremediación para territorios deteriorados. Cada artefacto diseñado se trata como una «materia vibrante» que coopera y responde dentro del grupo, no como un simple objeto. El método usa estrategias de codiseño e incorpora el juego como modo de «entrar» en el paisaje. Las ideas que acompañan el curso vienen de Puig de la Bellacasa, sobre el cuidado, de Haraway y de Stengers. No termina con conclusiones: cierra con una «coda» narrativa que cuenta cómo, días después de la evaluación, algunas de las piezas se llevaron al prado de montaña para el que se habían concebido. La práctica de la que parte es docente, lo que conviene tener presente al usarlo como ejemplo."
+   "resumen": "El autor, profesor de arquitectura en la Universidad de Alicante, reflexiona sobre qué es educar y cómo incorporar asuntos ecológicos en la práctica de la arquitectura. Analiza un curso propio en el que los estudiantes simulan procesos de convivencia entre especies, pensados como intentos de biorremediación para territorios deteriorados. Cada artefacto diseñado se trata como una «materia vibrante» que coopera y responde dentro del grupo, no como un simple objeto. El método usa estrategias de codiseño e incorpora el juego como modo de «entrar» en el paisaje. Las ideas que acompañan el curso vienen de Puig de la Bellacasa, sobre el cuidado, de Haraway y de Stengers. No termina con conclusiones: cierra con una «coda» narrativa que cuenta cómo, días después de la evaluación, algunas de las piezas se llevaron al prado de montaña para el que se habían concebido. La práctica de la que parte es docente, lo que conviene tener presente al usarlo como ejemplo.",
+   "secciones": [
+    "Introducción: una forma de educar",
+    "Conceptos (el parentesco; la ecopoiética)",
+    "Método (codiseño; el juego; los instrumentos de fabricación)",
+    "Resultados",
+    "Discusión",
+    "Coda"
+   ],
+   "secciones_nota": "Orden clásico, con una sección de conceptos separada del método."
   },
   {
    "revista": "disena",
@@ -2173,8 +2252,8 @@ window.DATOS = {
    "titulo": "Designing Shared Worlds: Reflections on a Decolonial Teaching Approach in Architectural Projects",
    "idioma": "ES/EN",
    "medio": "Diseño",
-   "que_hace": "Reflexiona sobre su enseñanza de proyectos con enfoque decolonial y los trabajos finales de estudiantes",
-   "teoria": "A",
+   "que_hace": "Nombra la «entremaqueta», un objeto de trabajo que salió de su encuentro con mujeres yawanawá y pasó a su docencia",
+   "teoria": "B",
    "enlace": "https://doi.org/10.7764/disena.27.Article.5",
    "lectura": "P",
    "acceso": "A",
@@ -2187,7 +2266,9 @@ window.DATOS = {
     "referentes": "Viveiros de Castro, Célia Xakriabá, pensamiento afro-indígena",
     "nota": "Práctica docente. Tiene «Reflexiones finales»."
    },
-   "resumen": "La autora, arquitecta y docente, reflexiona sobre cómo cambió su práctica de enseñanza universitaria a partir de su acercamiento al pensamiento afroindígena brasileño y a su relación con el pensamiento decolonial en el diseño. Relaciona su encuentro con un grupo de mujeres yawanawá, en la Amazonía brasileña, con giros personales y docentes dentro del campo de la arquitectura. Analiza las estrategias que aplicó como docente y los trabajos de fin de grado que acompañó en la Facultad de Arquitectura y Urbanismo de la Universidad Federal de Río de Janeiro, con apoyo de entrevistas. Los autores con los que piensa son Viveiros de Castro y Célia Xakriabá. En las reflexiones finales sostiene que estas prácticas docentes, al reconocer la conexión entre humanos y no humanos en la creación de mundos compartidos, desafían los modelos habituales de la academia de arquitectura y abren espacio para ensayar otras metodologías. La práctica de la que parte es docente, no obra propia."
+   "resumen": "La autora, arquitecta y docente, reflexiona sobre cómo cambió su práctica de enseñanza universitaria a partir de su acercamiento al pensamiento afroindígena brasileño y a su relación con el pensamiento decolonial en el diseño. Relaciona su encuentro con un grupo de mujeres yawanawá, en la Amazonía brasileña, con giros personales y docentes dentro del campo de la arquitectura. Analiza las estrategias que aplicó como docente y los trabajos de fin de grado que acompañó en la Facultad de Arquitectura y Urbanismo de la Universidad Federal de Río de Janeiro, con apoyo de entrevistas. Los autores con los que piensa son Viveiros de Castro y Célia Xakriabá. En las reflexiones finales sostiene que estas prácticas docentes, al reconocer la conexión entre humanos y no humanos en la creación de mundos compartidos, desafían los modelos habituales de la academia de arquitectura y abren espacio para ensayar otras metodologías. La práctica de la que parte es docente, no obra propia.",
+   "idea": "La «entremaqueta»: una maqueta sin escala, hecha con materiales del lugar, que todas las personas pueden manipular. La autora le puso nombre después.",
+   "idea_efecto": "Del trabajo con mujeres yawanawá, donde ese objeto activó relatos, gestos y cantos. Luego lo llevó a su docencia de proyectos en arquitectura."
   },
   {
    "revista": "disena",
@@ -2258,7 +2339,17 @@ window.DATOS = {
    },
    "resumen": "La autora, diseñadora y profesora, sostiene que las metodologías tradicionales del diseño sirven sobre todo a intereses occidentales y coloniales, y pide a quienes diseñan reconsiderar las bases de su práctica con teorías y métodos decoloniales. Trabaja un estudio de caso propio en el contexto de la migración entre México y Estados Unidos. Propone los textiles y los artefactos culturales como herramientas de diseño, con una metodología basada en historias orales, tradiciones y enfoques locales: usa faldas sin confeccionar como lienzos donde las participantes cuentan. Se apoya en Tuhiwai Smith, Rivera Cusicanqui y Sanders y Stappers. Lo más útil como modelo está en la discusión: cuenta que el prototipado repetido cambió la herramienta, que los problemas del primer prototipo llevaron a crear herramientas complementarias y que añadió elementos de juego para restar peso a la habilidad artística. Es una decisión de proceso bien contada, y el concepto de herramienta sale del trabajo mismo.",
    "idea": "Los textiles como herramienta de diseño: faldas sin confeccionar donde las participantes cuentan.",
-   "idea_efecto": "Del prototipado repetido: los problemas del primer prototipo llevaron a crear herramientas complementarias y a añadir elementos de juego."
+   "idea_efecto": "Del prototipado repetido: los problemas del primer prototipo llevaron a crear herramientas complementarias y a añadir elementos de juego.",
+   "secciones": [
+    "Descolonizar las herramientas de investigación",
+    "Metodología: contexto y herramientas (posición de la investigadora; teoría)",
+    "Antecedentes: una comunidad y una nación",
+    "Las faldas como lienzo",
+    "Encuentros con las cinco señoras (taller grupal; interacciones individuales)",
+    "Los artefactos como resultado",
+    "Discusión y conclusiones"
+   ],
+   "secciones_nota": "La autora declara desde dónde habla antes de contar el trabajo. Los cambios de la herramienta se cuentan en la discusión."
   },
   {
    "revista": "disena",
