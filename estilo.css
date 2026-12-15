@@ -154,3 +154,5 @@ td, th { text-align: left; padding: .35rem .9rem .35rem 0; border-bottom: 1px so
 .tabla-practico th, .tabla-practico td { text-align: left; vertical-align: top; padding: .5rem .7rem; border-bottom: 1px solid var(--linea); }
 .tabla-practico thead th { font-size: .75rem; text-transform: uppercase; letter-spacing: .04em; color: var(--gris); }
 .tabla-practico tbody th { font-weight: 600; min-width: 11rem; }
+
+.beta { font-size: .55em; font-weight: 400; color: var(--gris); vertical-align: super; letter-spacing: .03em; }
